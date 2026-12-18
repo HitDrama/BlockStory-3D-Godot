@@ -1,0 +1,509 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "Hoc Tieng Anh 30s - Goi Ca Phe Chuan Ban Xu",
+  "language": "vi",
+  "aspect": "9:16",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 2,
+  "voice_speed": 1.15
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 2.0,
+  "hero": "ari",
+  "auto_acting": true
+ },
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Host"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "STUDENT",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "BARISTA",
+   "voice": "voc_mina"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "Loi sai thuong gap khi goi ca phe",
+   "environment": "env_cafe_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_indoor_warm",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_restaurant_01",
+    "volume": 0.25
+   },
+   "bgm": {
+    "id": "bgm_light_comedy_01",
+    "volume": 0.22,
+    "fade_in": 0.3
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "counter_front",
+     "facing": {
+      "spot": "barista"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "barista",
+     "facing": {
+      "spot": "counter_front"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "camera_point": "front_wide",
+      "preset": "cam_establishing"
+     },
+     "min_duration": 2.5,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "Ra quán cà phê ở nước ngoài, đừng bao giờ nói: Give me a coffee!"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "ENGLISH 30S",
+       "subtext": "COFFEE SHOP",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "ari",
+       "text": "Give me an iced coffee!"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "ari",
+       "action": "act_point",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 0.1
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_comedy_hit_01",
+       "at": {
+        "line": "L0002",
+        "edge": "end",
+        "offset": -0.1
+       },
+       "volume": 0.65
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_exclaim",
+       "target": "ari",
+       "at": {
+        "line": "L0002",
+        "edge": "end",
+        "offset": -0.1
+       },
+       "duration": 1.1
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "mina"
+     },
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "mina",
+       "text": "Nghe vậy hơi giống ra lệnh đó bạn ơi!"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mina",
+       "action": "act_shake_head",
+       "at": {
+        "line": "L0003",
+        "edge": "start",
+        "offset": 0.1
+       }
+      },
+      {
+       "type": "expression",
+       "target": "mina",
+       "expression": "exp_surprised",
+       "at": {
+        "line": "L0003",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc002",
+   "title": "Hai mau cau chuan ban xu",
+   "environment": "env_cafe_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_indoor_warm",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_restaurant_01",
+    "volume": 0.25
+   },
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.22,
+    "fade_in": 0.25
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.2
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "counter_front",
+     "facing": {
+      "spot": "barista"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "barista",
+     "facing": {
+      "spot": "counter_front"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari"
+     },
+     "lines": [
+      {
+       "line_id": "L0004",
+       "speaker": "narrator",
+       "text": "Người bản xứ nói tự nhiên hơn nhiều. Thử ngay hai câu này!"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_idea",
+       "target": "ari",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.2
+       },
+       "duration": 1.3
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_pop_01",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.2
+       },
+       "volume": 0.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "ari",
+       "text": "Can I get an iced latte, please?"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "ari",
+       "action": "act_talk_gesture",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.1
+       }
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "CÂU 1",
+       "subtext": "Can I get ... please?",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.2
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh03",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari"
+     },
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "ari",
+       "text": "Hoặc lịch sự hơn: I'd like a cappuccino to go."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "ari",
+       "action": "act_nod",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_notification_01",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.4
+       },
+       "volume": 0.55
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "CÂU 2",
+       "subtext": "I'd like ... to go.",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.1
+       },
+       "duration": 2.3
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh04",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "mina"
+     },
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "mina",
+       "text": "Sure thing! Coming right up!"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mina",
+       "action": "act_cheer",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.1
+       }
+      },
+      {
+       "type": "expression",
+       "target": "mina",
+       "expression": "exp_very_happy",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_success_01",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.1
+       },
+       "volume": 0.65
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_heart",
+       "target": "mina",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.2
+       },
+       "duration": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "title": "Chot va luyen doc ngay",
+   "environment": "env_cafe_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_indoor_warm",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_restaurant_01",
+    "volume": 0.22
+   },
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.24
+   },
+   "transition_in": {
+    "id": "trn_dissolve",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "table_02",
+     "facing": {
+      "camera": true
+     },
+     "pose": "act_sit",
+     "expression": "exp_proud"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari",
+      "move": "pull_out"
+     },
+     "hold_after": 0.4,
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "narrator",
+       "text": "Nhớ ngay hai cụm: Can I get hoặc I'd like. Ngắn gọn mà chuẩn tây!"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "ari",
+       "action": "act_wave",
+       "at": {
+        "line": "L0008",
+        "edge": "end",
+        "offset": -0.6
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc003_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari"
+     },
+     "min_duration": 2.0,
+     "hold_after": 0.4,
+     "lines": [
+      {
+       "line_id": "L0009",
+       "speaker": "narrator",
+       "text": "Lưu lại và đọc to câu này ngay hôm nay nhé!"
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "ari",
+       "expression": "exp_very_happy",
+       "at": {
+        "line": "L0009",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

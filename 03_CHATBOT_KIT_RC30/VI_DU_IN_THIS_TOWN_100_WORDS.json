@@ -1,0 +1,1961 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "In This Town, Everyone Gets 100 Words a Day",
+  "language": "en",
+  "aspect": "9:16",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 2,
+  "voice_speed": 1.1
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 2.2,
+  "hero": "tim",
+  "auto_acting": true
+ },
+ "narrator": {
+  "voice": "voc_hero_fast_01",
+  "display_name": "Tim"
+ },
+ "cast": [
+  {
+   "cast_id": "tim",
+   "character": "chr_tim",
+   "display_name": "TIM",
+   "role": "ME (100 WORDS)",
+   "voice": "voc_hero_fast_01"
+  },
+  {
+   "cast_id": "mia",
+   "character": "chr_mia",
+   "display_name": "MIA",
+   "role": "MY LITTLE SISTER",
+   "voice": "voc_girl_02"
+  },
+  {
+   "cast_id": "dad",
+   "character": "chr_ben",
+   "display_name": "DAD",
+   "role": "NEVER WASTES A WORD",
+   "voice": "voc_man_01"
+  },
+  {
+   "cast_id": "tony",
+   "character": "chr_tony",
+   "display_name": "OFFICER TONY",
+   "role": "23 WORDS LEFT",
+   "voice": "voc_narrator_01"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "One hundred words",
+   "environment": "env_kitchen_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_rc12_home",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "dad",
+     "spot": "stove_front",
+     "facing": {
+      "spot": "kitchen_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "mia",
+     "spot": "kitchen_center",
+     "facing": {
+      "cast_id": "dad"
+     },
+     "pose": "act_idle",
+     "expression": "exp_very_happy"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "dining",
+     "facing": {
+      "cast_id": "dad"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim",
+      "move": "push_in"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "In this town, everyone gets one hundred words a day."
+      },
+      {
+       "line_id": "L0002",
+       "speaker": "narrator",
+       "text": "Say one more, and your voice is gone until midnight."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "100",
+       "at": {
+        "line": "L0001",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "duration": 3.0,
+       "scale": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0002",
+        "edge": "end",
+        "offset": -0.3
+       },
+       "volume": 0.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "dad",
+      "with": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "narrator",
+       "text": "Last night, I used all one hundred of mine yelling at my dad."
+      },
+      {
+       "line_id": "L0004",
+       "speaker": "narrator",
+       "text": "He didn't spend a single word to answer me."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "dad",
+       "text": "100",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.4,
+       "scale": 0.8
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_cook_stir",
+       "at": {
+        "line": "L0003",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "dad"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "narrator",
+       "text": "This morning, he just whistled two notes. Writing counts as words. Whistles and drawings don't."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_sparkle",
+       "target": "dad",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.5
+       },
+       "duration": 1.6
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_look_around",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.8
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mia"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "narrator",
+       "text": "My little sister Mia spent all of hers before breakfast. Singing."
+      },
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "When her words ran out, she drew Dad a birthday cake on the floor with her chalk."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_dance",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "mia",
+       "text": "37",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.4
+       },
+       "duration": 1.4,
+       "scale": 0.8
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "mia",
+       "text": "0",
+       "at": {
+        "line": "L0006",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "duration": 2.4,
+       "scale": 0.8
+      },
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_crouch_pickup",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.6
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_comedy_hit_01",
+       "at": {
+        "line": "L0006",
+        "edge": "end",
+        "offset": -0.4
+       },
+       "volume": 0.5
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh05",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "tim",
+       "text": "Mia. Save your words.",
+       "emotion": "exp_annoyed"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "96",
+       "at": {
+        "line": "L0008",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 2.0,
+       "scale": 0.8
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_point",
+       "at": {
+        "line": "L0008",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh06",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0009",
+       "speaker": "narrator",
+       "text": "I was saving mine. Tonight was Dad's birthday, and I had written him a speech."
+      },
+      {
+       "line_id": "L0010",
+       "speaker": "narrator",
+       "text": "Forty words. Just enough to say sorry properly."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_think_chin",
+       "at": {
+        "line": "L0009",
+        "edge": "start",
+        "offset": 0.5
+       }
+      },
+      {
+       "type": "expression",
+       "target": "tim",
+       "expression": "exp_determined",
+       "at": {
+        "line": "L0010",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_mystery_01",
+    "volume": 0.22,
+    "fade_in": 0.6
+   }
+  },
+  {
+   "scene_id": "sc002",
+   "title": "The pigeon",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_zoom",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "sidewalk_south",
+     "facing": {
+      "cast_id": "mia"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "mia",
+     "spot": "sidewalk_south",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mia",
+      "with": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0011",
+       "speaker": "narrator",
+       "text": "After school, I walked Mia home through the city."
+      },
+      {
+       "line_id": "L0012",
+       "speaker": "narrator",
+       "text": "She let go of my hand for one second. To look at a pigeon."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "BLOCKVILLE",
+       "subtext": "3:40 PM",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.8
+      },
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_point",
+       "at": {
+        "line": "L0012",
+        "edge": "start",
+        "offset": 0.6
+       }
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "pigeon",
+     "prop": "prp_pigeon_01",
+     "spot": "sidewalk_south",
+     "offset": [
+      2.2,
+      0.6
+     ]
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   }
+  },
+  {
+   "scene_id": "sc003",
+   "title": "Gone",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "sidewalk_south",
+     "facing": {
+      "spot": "crosswalk_south"
+     },
+     "pose": "act_idle",
+     "expression": "exp_shocked"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0013",
+       "speaker": "narrator",
+       "text": "When I turned around, she was gone."
+      },
+      {
+       "line_id": "L0014",
+       "speaker": "tim",
+       "text": "Mia!",
+       "emotion": "exp_scared"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_turn_around",
+       "at": {
+        "line": "L0013",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0013",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_shout",
+       "at": {
+        "line": "L0014",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "95",
+       "at": {
+        "line": "L0014",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 2.0,
+       "scale": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc003_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0015",
+       "speaker": "narrator",
+       "text": "Then I understood the worst part. Mia had zero words left."
+      },
+      {
+       "line_id": "L0016",
+       "speaker": "narrator",
+       "text": "She could hear me. She just couldn't answer."
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "tim",
+       "expression": "exp_terrified",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.8
+       }
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_hand_forehead",
+       "at": {
+        "line": "L0016",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   }
+  },
+  {
+   "scene_id": "sc004",
+   "title": "Officer Tony",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tony",
+     "spot": "police_door",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "police_door",
+     "facing": {
+      "cast_id": "tony"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim",
+      "with": "tony"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0017",
+       "speaker": "narrator",
+       "text": "So I ran to the police station."
+      },
+      {
+       "line_id": "L0018",
+       "speaker": "tim",
+       "text": "My sister. Six years old. Pink backpack.",
+       "emotion": "exp_worried"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "88",
+       "at": {
+        "line": "L0018",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 2.0,
+       "scale": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tony",
+      "with": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0019",
+       "speaker": "narrator",
+       "text": "Officer Tony only had twenty three words left. Police spend theirs fast."
+      },
+      {
+       "line_id": "L0020",
+       "speaker": "tony",
+       "text": "Where did you lose her?",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tony",
+       "text": "23",
+       "at": {
+        "line": "L0019",
+        "edge": "start",
+        "offset": 0.3
+       },
+       "duration": 2.4,
+       "scale": 0.8
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "OFFICER TONY",
+       "subtext": "23 WORDS LEFT",
+       "at": {
+        "line": "L0019",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.0
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc004_sh03",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0021",
+       "speaker": "narrator",
+       "text": "I didn't answer with words. I drew the bus stop, the pigeon, and Mia."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_write",
+       "at": {
+        "line": "L0021",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_paper_01",
+       "at": {
+        "line": "L0021",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "volume": 0.5
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh04",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tony"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0022",
+       "speaker": "tony",
+       "text": "Keep calling her. She'll follow your voice.",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tony",
+       "action": "act_point",
+       "at": {
+        "line": "L0022",
+        "edge": "start",
+        "offset": 0.3
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tony",
+       "text": "11",
+       "at": {
+        "line": "L0022",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 1.8,
+       "scale": 0.8
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   }
+  },
+  {
+   "scene_id": "sc005",
+   "title": "Every street",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "sidewalk_north",
+     "facing": {
+      "spot": "crosswalk_north"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc005_sh01",
+     "camera": {
+      "preset": "cam_low_angle",
+      "target": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0023",
+       "speaker": "narrator",
+       "text": "So I walked every street in Blockville, calling her name."
+      },
+      {
+       "line_id": "L0024",
+       "speaker": "tim",
+       "text": "Mia!",
+       "emotion": "exp_worried"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_shout",
+       "at": {
+        "line": "L0024",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "80",
+       "at": {
+        "line": "L0024",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 1.6,
+       "scale": 0.8
+      }
+     ]
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   }
+  },
+  {
+   "scene_id": "sc006",
+   "title": "Sixty-two",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "side_street_north",
+     "facing": {
+      "spot": "sidewalk_north"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc006_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0025",
+       "speaker": "narrator",
+       "text": "Every Mia cost one word."
+      },
+      {
+       "line_id": "L0026",
+       "speaker": "tim",
+       "text": "Mia!",
+       "emotion": "exp_scared"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_shout",
+       "at": {
+        "line": "L0026",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "62",
+       "at": {
+        "line": "L0026",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 1.6,
+       "scale": 0.8
+      }
+     ]
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   }
+  },
+  {
+   "scene_id": "sc007",
+   "title": "Forty-one",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "park_entrance",
+     "facing": {
+      "spot": "park_fountain"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc007_sh01",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0027",
+       "speaker": "tim",
+       "text": "Mia!",
+       "emotion": "exp_crying"
+      },
+      {
+       "line_id": "L0028",
+       "speaker": "narrator",
+       "text": "Forty one. One more, and the speech for Dad was gone."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_shout",
+       "at": {
+        "line": "L0027",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "41",
+       "at": {
+        "line": "L0027",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 3.0,
+       "scale": 0.8
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_cover_mouth",
+       "at": {
+        "line": "L0028",
+        "edge": "start",
+        "offset": 0.6
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc007_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0029",
+       "speaker": "narrator",
+       "text": "So I stopped shouting, and I started looking down."
+      },
+      {
+       "line_id": "L0030",
+       "speaker": "narrator",
+       "text": "On the path by the park, there was a chalk arrow. Then another. Mia couldn't talk, so she was drawing."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_crouch_pickup",
+       "at": {
+        "line": "L0029",
+        "edge": "end",
+        "offset": -0.3
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_direction_line",
+       "target": "tim",
+       "at": {
+        "line": "L0030",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "duration": 4.0,
+       "to": "crosswalk_south"
+      },
+      {
+       "type": "expression",
+       "target": "tim",
+       "expression": "exp_surprised",
+       "at": {
+        "line": "L0030",
+        "edge": "start",
+        "offset": 0.6
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_reveal_01",
+       "at": {
+        "line": "L0030",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "volume": 0.5
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_tension_01",
+    "volume": 0.26,
+    "fade_in": 0.5
+   },
+   "background": {
+    "pedestrians": 3,
+    "birds": 6
+   }
+  },
+  {
+   "scene_id": "sc008",
+   "title": "Across the road",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "toy_door",
+     "facing": {
+      "cast_id": "mia"
+     },
+     "pose": "act_idle",
+     "expression": "exp_shocked"
+    },
+    {
+     "cast_id": "mia",
+     "spot": "sidewalk_south",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc008_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mia"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0031",
+       "speaker": "narrator",
+       "text": "The arrows led to the main road. Mia was on the other side, and she was stepping toward the cars."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_wave",
+       "at": {
+        "line": "L0031",
+        "edge": "start",
+        "offset": 1.2
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_highlight",
+       "target": "mia",
+       "at": {
+        "line": "L0031",
+        "edge": "start",
+        "offset": 0.4
+       },
+       "duration": 2.0
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc008_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0032",
+       "speaker": "narrator",
+       "text": "I whistled Dad's two notes. A bus horn swallowed them."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_car_horn_01",
+       "at": {
+        "line": "L0032",
+        "edge": "start",
+        "offset": 1.6
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_bus_pass_01",
+       "at": {
+        "line": "L0032",
+        "edge": "start",
+        "offset": 1.4
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "expression",
+       "target": "tim",
+       "expression": "exp_terrified",
+       "at": {
+        "line": "L0032",
+        "edge": "end",
+        "offset": -0.4
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc008_sh03",
+     "camera": {
+      "preset": "cam_extreme_close",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0033",
+       "speaker": "narrator",
+       "text": "I had forty one words. The speech needed forty."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "41",
+       "at": {
+        "line": "L0033",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.4,
+       "scale": 0.8
+      },
+      {
+       "type": "camera_shake",
+       "at": {
+        "line": "L0033",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "intensity": 0.25,
+       "duration": 0.4
+      }
+     ]
+    },
+    {
+     "shot_id": "sc008_sh04",
+     "camera": {
+      "preset": "cam_low_angle",
+      "target": "tim"
+     },
+     "min_duration": 1.4,
+     "lines": [
+      {
+       "line_id": "L0034",
+       "speaker": "tim",
+       "text": "Mia, STOP!",
+       "emotion": "exp_furious"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_shout",
+       "at": {
+        "line": "L0034",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "39",
+       "at": {
+        "line": "L0034",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "duration": 2.4,
+       "scale": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_impact_01",
+       "at": {
+        "line": "L0034",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.5
+      }
+     ]
+    },
+    {
+     "shot_id": "sc008_sh05",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mia"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0035",
+       "speaker": "narrator",
+       "text": "She froze. A taxi rushed past, right where she would have been."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_startled",
+       "at": {
+        "line": "L0035",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "expression",
+       "target": "mia",
+       "expression": "exp_scared",
+       "at": {
+        "line": "L0035",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_car_pass_01",
+       "at": {
+        "line": "L0035",
+        "edge": "start",
+        "offset": 0.8
+       },
+       "volume": 0.8
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "background": {
+    "traffic": 6,
+    "pedestrians": 4
+   }
+  },
+  {
+   "scene_id": "sc009",
+   "title": "Thirty-nine",
+   "environment": "env_city_01",
+   "time_of_day": "evening",
+   "lighting": "lgt_evening_warm",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "sidewalk_south",
+     "facing": {
+      "cast_id": "mia"
+     },
+     "pose": "act_idle",
+     "expression": "exp_crying"
+    },
+    {
+     "cast_id": "mia",
+     "spot": "sidewalk_south",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_crying"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc009_sh01",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "tim",
+      "with": "mia"
+     },
+     "min_duration": 2.2,
+     "lines": [
+      {
+       "line_id": "L0036",
+       "speaker": "narrator",
+       "text": "I waited for the green light, crossed, and held her until the light turned red again."
+      },
+      {
+       "line_id": "L0037",
+       "speaker": "narrator",
+       "text": "She couldn't say anything. So she drew a heart on my shoe."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_hug",
+       "at": {
+        "line": "L0036",
+        "edge": "start",
+        "offset": 1.2
+       }
+      },
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_crouch_pickup",
+       "at": {
+        "line": "L0037",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_heart",
+       "target": "mia",
+       "at": {
+        "line": "L0037",
+        "edge": "start",
+        "offset": 1.0
+       },
+       "duration": 2.2
+      }
+     ]
+    },
+    {
+     "shot_id": "sc009_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0038",
+       "speaker": "narrator",
+       "text": "Thirty nine words. The speech was gone."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "39",
+       "at": {
+        "line": "L0038",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.4,
+       "scale": 0.8
+      },
+      {
+       "type": "expression",
+       "target": "tim",
+       "expression": "exp_sad",
+       "at": {
+        "line": "L0038",
+        "edge": "end",
+        "offset": -0.3
+       }
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_touching_01",
+    "volume": 0.26,
+    "fade_in": 0.8
+   },
+   "background": {
+    "traffic": 3,
+    "pedestrians": 4
+   }
+  },
+  {
+   "scene_id": "sc010",
+   "title": "Five words",
+   "environment": "env_birthday_party_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_home",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.25
+   },
+   "transition_in": {
+    "id": "trn_fade_black",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "dad",
+     "spot": "door",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_tired"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "party_center",
+     "facing": {
+      "cast_id": "dad"
+     },
+     "pose": "act_idle",
+     "expression": "exp_nervous"
+    },
+    {
+     "cast_id": "mia",
+     "spot": "party_table",
+     "facing": {
+      "cast_id": "dad"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc010_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "dad"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0039",
+       "speaker": "narrator",
+       "text": "That night, Dad came home with no voice at all."
+      },
+      {
+       "line_id": "L0040",
+       "speaker": "narrator",
+       "text": "Officer Tony had called him. He had run through the city too, shouting our names, until there was nothing left."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_open_01",
+       "at": {
+        "shot_time": 0.1
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "dad",
+       "text": "0",
+       "at": {
+        "line": "L0039",
+        "edge": "start",
+        "offset": 0.8
+       },
+       "duration": 2.6,
+       "scale": 0.8
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_tired",
+       "at": {
+        "line": "L0040",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc010_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "tim",
+      "with": "dad"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0041",
+       "speaker": "narrator",
+       "text": "I stood in front of him with thirty nine words and a forty word speech."
+      },
+      {
+       "line_id": "L0042",
+       "speaker": "narrator",
+       "text": "And I realized I didn't need forty."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_think_chin",
+       "at": {
+        "line": "L0041",
+        "edge": "start",
+        "offset": 0.6
+       }
+      },
+      {
+       "type": "expression",
+       "target": "tim",
+       "expression": "exp_determined",
+       "at": {
+        "line": "L0042",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc010_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0043",
+       "speaker": "tim",
+       "text": "I'm sorry, Dad. Happy birthday.",
+       "emotion": "exp_crying"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_text_3d",
+       "target": "tim",
+       "text": "34",
+       "at": {
+        "line": "L0043",
+        "edge": "end",
+        "offset": 0.2
+       },
+       "duration": 2.0,
+       "scale": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc010_sh04",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "dad",
+      "with": "tim"
+     },
+     "min_duration": 2.4,
+     "hold_after": 0.4,
+     "lines": [
+      {
+       "line_id": "L0044",
+       "speaker": "narrator",
+       "text": "Dad couldn't answer. So he whistled two notes."
+      },
+      {
+       "line_id": "L0045",
+       "speaker": "narrator",
+       "text": "Come here."
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "dad",
+       "expression": "exp_smile",
+       "at": {
+        "line": "L0044",
+        "edge": "start",
+        "offset": 0.6
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_sparkle",
+       "target": "dad",
+       "at": {
+        "line": "L0044",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "duration": 1.6
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_hug",
+       "at": {
+        "line": "L0045",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_reveal_01",
+       "at": {
+        "line": "L0045",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.5
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc010_sh05",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mia"
+     },
+     "min_duration": 2.2,
+     "lines": [
+      {
+       "line_id": "L0046",
+       "speaker": "narrator",
+       "text": "Then Mia started singing. No sound came out. She sang anyway."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mia",
+       "action": "act_dance",
+       "at": {
+        "line": "L0046",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "expression",
+       "target": "mia",
+       "expression": "exp_very_happy",
+       "at": {
+        "line": "L0046",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_laugh",
+       "at": {
+        "line": "L0046",
+        "edge": "end",
+        "offset": -0.6
+       }
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "cake",
+     "prop": "prp_cake_01",
+     "slot": "table_top"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc011",
+   "title": "Midnight",
+   "environment": "env_city_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_street",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_day_to_night",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "sidewalk_north",
+     "facing": {
+      "spot": "crosswalk_north"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc011_sh01",
+     "camera": {
+      "camera_point": "city_aerial",
+      "preset": "cam_establishing"
+     },
+     "min_duration": 2.4,
+     "lines": [
+      {
+       "line_id": "L0047",
+       "speaker": "narrator",
+       "text": "At midnight, everyone in Blockville got one hundred new words."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "BLOCKVILLE",
+       "subtext": "12:00 AM",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc011_sh02",
+     "camera": {
+      "camera_point": "skyline_low",
+      "preset": "cam_establishing"
+     },
+     "min_duration": 3.0,
+     "hold_after": 0.8,
+     "lines": [
+      {
+       "line_id": "L0048",
+       "speaker": "narrator",
+       "text": "This time, I didn't tell Mia to save hers."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_success_01",
+       "at": {
+        "line": "L0048",
+        "edge": "end",
+        "offset": 0.1
+       },
+       "volume": 0.4
+      }
+     ]
+    }
+   ],
+   "background": {
+    "traffic": 2,
+    "birds": 0
+   }
+  }
+ ]
+}

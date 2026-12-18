@@ -1,0 +1,219 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "blockstory.asset_pack/1",
+ "title": "BlockStory asset pack (addon) - V1.0",
+ "type": "object",
+ "required": [
+  "schema",
+  "pack",
+  "assets"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema": {
+   "const": "blockstory.asset_pack/1"
+  },
+  "pack": {
+   "type": "object",
+   "required": [
+    "pack_id",
+    "name"
+   ],
+   "properties": {
+    "pack_id": {
+     "type": "string",
+     "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$"
+    },
+    "name": {
+     "type": "object",
+     "properties": {
+      "vi": {
+       "type": "string"
+      },
+      "en": {
+       "type": "string"
+      }
+     }
+    },
+    "version": {
+     "type": "string"
+    },
+    "author": {
+     "type": "string"
+    },
+    "description": {
+     "type": "string"
+    }
+   }
+  },
+  "assets": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "name",
+     "license"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^(chr|prp)_usr_[a-z0-9]+(_[a-z0-9]+)*$"
+     },
+     "type": {
+      "enum": [
+       "character",
+       "prop"
+      ]
+     },
+     "name": {
+      "type": "object"
+     },
+     "file": {
+      "type": "string",
+      "description": ".glb/.gltf (.fbx/.obj/.dae/.blend chi khi co Blender)"
+     },
+     "license": {
+      "type": "object",
+      "required": [
+       "spdx"
+      ],
+      "properties": {
+       "spdx": {
+        "enum": [
+         "CC0-1.0",
+         "CC-BY-4.0",
+         "CC-BY-3.0",
+         "MIT",
+         "Apache-2.0",
+         "LicenseRef-Own"
+        ]
+       },
+       "author": {
+        "type": "string"
+       },
+       "source": {
+        "type": "string"
+       }
+      }
+     },
+     "ai_hint": {
+      "type": "string"
+     },
+     "tags": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "height_m": {
+      "type": "number",
+      "minimum": 0.05,
+      "maximum": 30
+     },
+     "forward": {
+      "enum": [
+       "+Z",
+       "-Z"
+      ]
+     },
+     "anim": {
+      "type": "string"
+     },
+     "rig_map": {
+      "const": "blockstory_parts"
+     },
+     "keep_face": {
+      "type": "boolean"
+     },
+     "appearance": {
+      "type": "object"
+     },
+     "import_scale": {
+      "type": "number"
+     },
+     "generator": {
+      "type": "object",
+      "required": [
+       "kind",
+       "parts"
+      ],
+      "properties": {
+       "kind": {
+        "const": "blockstory_parts"
+       },
+       "parts": {
+        "type": "array",
+        "maxItems": 400,
+        "items": {
+         "type": "object",
+         "required": [
+          "shape",
+          "color"
+         ],
+         "properties": {
+          "shape": {
+           "enum": [
+            "box",
+            "cylinder",
+            "sphere",
+            "cone"
+           ]
+          },
+          "size": {
+           "type": "array",
+           "items": {
+            "type": "number"
+           },
+           "minItems": 3,
+           "maxItems": 3
+          },
+          "radius": {
+           "type": "number"
+          },
+          "height": {
+           "type": "number"
+          },
+          "center": {
+           "type": "array",
+           "items": {
+            "type": "number"
+           },
+           "minItems": 3,
+           "maxItems": 3
+          },
+          "axis": {
+           "enum": [
+            "x",
+            "y",
+            "z"
+           ]
+          },
+          "color": {
+           "type": "string",
+           "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "oneOf": [
+     {
+      "required": [
+       "file"
+      ]
+     },
+     {
+      "required": [
+       "generator"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

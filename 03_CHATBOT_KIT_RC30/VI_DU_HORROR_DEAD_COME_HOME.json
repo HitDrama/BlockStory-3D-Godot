@@ -1,0 +1,1382 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "In This Town, The Dead Come Home For Supper",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 3,
+  "voice_speed": 1.0,
+  "target_wpm": 230,
+  "text_style": "kinh_di"
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 2.0,
+  "hero": "kit",
+  "auto_acting": true
+ },
+ "narrator": {
+  "voice": "voc_hero_fast_01",
+  "display_name": "Kit"
+ },
+ "cast": [
+  {
+   "cast_id": "kit",
+   "character": "chr_hz_kit",
+   "display_name": "KIT",
+   "role": "ME",
+   "voice": "voc_hero_fast_01"
+  },
+  {
+   "cast_id": "poppy",
+   "character": "chr_hz_poppy",
+   "display_name": "POPPY",
+   "role": "MY LITTLE SISTER",
+   "voice": "voc_girl_02"
+  },
+  {
+   "cast_id": "gran",
+   "character": "chr_hz_gran",
+   "display_name": "GRANNY EDDA",
+   "role": "",
+   "voice": "voc_woman_01"
+  },
+  {
+   "cast_id": "mom",
+   "character": "chr_hz_mom",
+   "display_name": "MOM",
+   "role": "BURNS THE BREAD",
+   "voice": "voc_woman_01"
+  },
+  {
+   "cast_id": "dad",
+   "character": "chr_hz_dad",
+   "display_name": "DAD",
+   "role": "",
+   "voice": "voc_man_01"
+  },
+  {
+   "cast_id": "girl",
+   "character": "chr_hz_hollow_girl",
+   "display_name": "THE GIRL",
+   "role": "",
+   "voice": "voc_girl_02"
+  },
+  {
+   "cast_id": "warden",
+   "character": "chr_hz_warden",
+   "display_name": "NIGHT WARDEN",
+   "role": "",
+   "voice": "voc_man_01"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "One night a year",
+   "environment": "env_old_town_01",
+   "time_of_day": "evening",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.5
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "warden",
+     "spot": "under_tower",
+     "facing": {
+      "spot": "square_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "camera_point": "town_aerial",
+      "preset": "cam_establishing"
+     },
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "In this town, the dead come home for supper once a year."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "HOLLOWMERE",
+       "subtext": "LAST NIGHT OF AUTUMN",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.4
+      }
+     ],
+     "min_duration": 2.6,
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "camera_point": "square_wide",
+      "preset": "cam_wide"
+     },
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "narrator",
+       "text": "On the last night of autumn, the fog rolls in, and every family sets one extra plate."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_distant_wail_01",
+       "at": {
+        "line": "L0002",
+        "edge": "end",
+        "offset": -1.0
+       },
+       "volume": 0.35
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "warden",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "narrator",
+       "text": "There are three rules. Set the plate. Don't ask how they died. And when the bell rings twelve, they have to go back."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "warden",
+       "action": "act_ual2_idle_lantern_loop",
+       "at": {
+        "line": "L0003",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "loop": true
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "bgm": {
+    "id": "bgm_creepy_lullaby_01",
+    "volume": 0.22,
+    "fade_in": 0.8
+   }
+  },
+  {
+   "scene_id": "sc002",
+   "title": "Grandpa's plate",
+   "environment": "env_old_house_dining_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_night",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "mom",
+     "spot": "dining_side",
+     "facing": {
+      "spot": "dining_table"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "dining_side",
+     "facing": {
+      "cast_id": "mom"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mom",
+      "with": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0004",
+       "speaker": "narrator",
+       "text": "Every year, we set a plate for Grandpa. He never shows up. Mom says he was always late."
+      },
+      {
+       "line_id": "L0005",
+       "speaker": "narrator",
+       "text": "Mom burns the bread every year too. Nobody ever minds."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mom",
+       "action": "act_wipe_table",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "action",
+       "target": "mom",
+       "action": "act_laugh",
+       "at": {
+        "line": "L0005",
+        "edge": "end",
+        "offset": -0.8
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "narrator",
+       "text": "But this year, somebody knocked."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_creak_01",
+       "at": {
+        "line": "L0006",
+        "edge": "end",
+        "offset": -0.4
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_surprised",
+       "at": {
+        "line": "L0006",
+        "edge": "end",
+        "offset": -0.2
+       }
+      },
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_turn_around",
+       "at": {
+        "line": "L0006",
+        "edge": "end",
+        "offset": -0.2
+       }
+      }
+     ],
+     "hold_after": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "candle",
+     "prop": "prp_candle_01",
+     "slot": "table_top"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "title": "The girl at the door",
+   "environment": "env_old_town_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.5
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "girl",
+     "spot": "home_path",
+     "facing": {
+      "spot": "home_door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "home_door",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    },
+    {
+     "cast_id": "poppy",
+     "spot": "home_door",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "girl",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "A girl I had never seen stood on our porch. Pale skin. Wet hair. Eyes like two holes in the snow."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.7
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "camera_shake",
+       "intensity": 0.25,
+       "duration": 0.4,
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.7
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc003_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "kit",
+      "with": "poppy"
+     },
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "narrator",
+       "text": "Poppy hid behind me. I wanted to slam the door."
+      },
+      {
+       "line_id": "L0009",
+       "speaker": "narrator",
+       "text": "But Granny Edda just smiled and said, set her a plate."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "poppy",
+       "action": "act_shield",
+       "at": {
+        "line": "L0008",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_back_away",
+       "at": {
+        "line": "L0008",
+        "edge": "start",
+        "offset": 0.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc004",
+   "title": "She didn't eat",
+   "environment": "env_old_house_dining_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_night",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "girl",
+     "spot": "dining_table",
+     "facing": {
+      "spot": "dining_side"
+     },
+     "pose": "act_sit",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "gran",
+     "spot": "dining_table",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_sit",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "poppy",
+     "spot": "dining_side",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "dining_side",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_idle",
+     "expression": "exp_suspicious"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "girl",
+      "with": "gran"
+     },
+     "lines": [
+      {
+       "line_id": "L0010",
+       "speaker": "narrator",
+       "text": "She sat in Grandpa's chair. She didn't touch her soup. She didn't touch anything."
+      },
+      {
+       "line_id": "L0011",
+       "speaker": "narrator",
+       "text": "She just kept looking at us, like she felt sorry for us."
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "girl",
+       "expression": "exp_sad",
+       "at": {
+        "line": "L0011",
+        "edge": "start",
+        "offset": 0.4
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "poppy"
+     },
+     "lines": [
+      {
+       "line_id": "L0012",
+       "speaker": "narrator",
+       "text": "Rule two. Don't ask how they died. But Poppy is six."
+      },
+      {
+       "line_id": "L0013",
+       "speaker": "poppy",
+       "text": "How did you die?",
+       "emotion": "exp_curious"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "poppy",
+       "action": "act_point",
+       "at": {
+        "line": "L0013",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc004_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "girl",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0014",
+       "speaker": "narrator",
+       "text": "The girl tilted her head and whispered. I didn't. Did you?"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_whisper_01",
+       "at": {
+        "line": "L0014",
+        "edge": "start",
+        "offset": 1.0
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0014",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "volume": 0.75
+      },
+      {
+       "type": "camera_shake",
+       "intensity": 0.3,
+       "duration": 0.4,
+       "at": {
+        "line": "L0014",
+        "edge": "end",
+        "offset": -0.2
+       }
+      }
+     ],
+     "pace": "normal",
+     "hold_after": 0.5
+    }
+   ],
+   "bgm": {
+    "id": "bgm_dread_01",
+    "volume": 0.22,
+    "fade_in": 0.5
+   },
+   "props": [
+    {
+     "prop_id": "candle",
+     "prop": "prp_candle_01",
+     "slot": "table_top"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc005",
+   "title": "Little things",
+   "environment": "env_old_house_dining_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_night",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "dining_side",
+     "facing": {
+      "spot": "dining_table"
+     },
+     "pose": "act_idle",
+     "expression": "exp_shocked"
+    },
+    {
+     "cast_id": "mom",
+     "spot": "dining_table",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_sit",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "dad",
+     "spot": "dining_table",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_sit",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc005_sh01",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0015",
+       "speaker": "narrator",
+       "text": "That's when I noticed the little things."
+      },
+      {
+       "line_id": "L0016",
+       "speaker": "narrator",
+       "text": "Nobody at our table was eating. Not Mom. Not Dad. Not me."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_look_around",
+       "at": {
+        "line": "L0016",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_heartbeat_01",
+       "at": {
+        "line": "L0016",
+        "edge": "end",
+        "offset": -1.0
+       },
+       "volume": 0.7
+      }
+     ]
+    },
+    {
+     "shot_id": "sc005_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "mom",
+      "with": "dad"
+     },
+     "lines": [
+      {
+       "line_id": "L0017",
+       "speaker": "narrator",
+       "text": "Mom burns the bread every year, and nobody minds, because nobody has eaten it in forty years."
+      },
+      {
+       "line_id": "L0018",
+       "speaker": "narrator",
+       "text": "Our candles weren't melting. They never had."
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "mom",
+       "expression": "exp_neutral",
+       "at": {
+        "line": "L0017",
+        "edge": "end",
+        "offset": -0.4
+       }
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "candle",
+     "prop": "prp_candle_01",
+     "slot": "table_top"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc006",
+   "title": "We were hers",
+   "environment": "env_old_house_dining_01",
+   "time_of_day": "night",
+   "lighting": "lgt_cinematic_moody",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "gran",
+     "spot": "dining_side",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "door",
+     "facing": {
+      "cast_id": "gran"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc006_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "gran",
+      "with": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0019",
+       "speaker": "narrator",
+       "text": "Granny took my hand. Her hand was cold. It was always cold. I'd just never thought about it."
+      },
+      {
+       "line_id": "L0020",
+       "speaker": "gran",
+       "text": "Every year, this girl sets a plate for us. And every year, we come home.",
+       "emotion": "exp_sad"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "gran",
+       "action": "act_pat_shoulder",
+       "at": {
+        "line": "L0019",
+        "edge": "start",
+        "offset": 0.4
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc006_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0021",
+       "speaker": "narrator",
+       "text": "The girl wasn't our guest. We were hers."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0021",
+        "edge": "end",
+        "offset": -0.3
+       },
+       "volume": 0.85
+      },
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_terrified",
+       "at": {
+        "line": "L0021",
+        "edge": "end",
+        "offset": -0.3
+       }
+      },
+      {
+       "type": "camera_shake",
+       "intensity": 0.4,
+       "duration": 0.4,
+       "at": {
+        "line": "L0021",
+        "edge": "end",
+        "offset": -0.3
+       }
+      }
+     ],
+     "hold_after": 0.6
+    },
+    {
+     "shot_id": "sc006_sh03",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "gran"
+     },
+     "lines": [
+      {
+       "line_id": "L0022",
+       "speaker": "narrator",
+       "text": "She lives in our house now. Her family moved in after the fire."
+      },
+      {
+       "line_id": "L0023",
+       "speaker": "narrator",
+       "text": "And once a year, she sets out plates for the people who used to live here. Five plates. One small one for Poppy."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "gran",
+       "action": "act_nod",
+       "at": {
+        "line": "L0023",
+        "edge": "end",
+        "offset": -0.8
+       }
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "bgm": {
+    "id": "bgm_creepy_lullaby_01",
+    "volume": 0.2,
+    "fade_in": 0.6
+   }
+  },
+  {
+   "scene_id": "sc007",
+   "title": "Twelve bells",
+   "environment": "env_old_town_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.55
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "mom",
+     "spot": "graveyard_gate",
+     "facing": {
+      "spot": "graveyard"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "dad",
+     "spot": "graveyard_gate",
+     "facing": {
+      "spot": "graveyard"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "gran",
+     "spot": "graveyard_gate",
+     "facing": {
+      "spot": "graveyard"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "graveyard",
+     "facing": {
+      "spot": "graveyard_gate"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    },
+    {
+     "cast_id": "poppy",
+     "spot": "graveyard",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc007_sh01",
+     "camera": {
+      "camera_point": "tower_low",
+      "preset": "cam_establishing"
+     },
+     "lines": [
+      {
+       "line_id": "L0024",
+       "speaker": "narrator",
+       "text": "Then the bell started ringing. One. Two. Three."
+      },
+      {
+       "line_id": "L0025",
+       "speaker": "narrator",
+       "text": "Rule three. When the bell rings twelve, the dead go back."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0024",
+        "edge": "start",
+        "offset": 1.0
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0024",
+        "edge": "start",
+        "offset": 2.2
+       },
+       "volume": 0.7
+      }
+     ],
+     "min_duration": 2.0,
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc007_sh02",
+     "camera": {
+      "camera_point": "graveyard_view",
+      "preset": "cam_wide"
+     },
+     "lines": [
+      {
+       "line_id": "L0026",
+       "speaker": "narrator",
+       "text": "Mom stood up first. Then Dad. Then Granny. We walked through the fog to the graveyard."
+      },
+      {
+       "line_id": "L0027",
+       "speaker": "narrator",
+       "text": "And I finally read the stone I had walked past my whole life."
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "target": "mom",
+       "to": "graveyard",
+       "gait": "act_walk",
+       "at": {
+        "line": "L0026",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "move",
+       "target": "dad",
+       "to": "graveyard",
+       "gait": "act_walk",
+       "at": {
+        "line": "L0026",
+        "edge": "start",
+        "offset": 1.4
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc007_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0028",
+       "speaker": "narrator",
+       "text": "It had five names on it. Mine was the fourth."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "THE ASHWORTH FAMILY",
+       "subtext": "EDDA · TOM · MARA · KIT · POPPY",
+       "at": {
+        "line": "L0028",
+        "edge": "start",
+        "offset": 0.2
+       },
+       "duration": 3.0
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_music_box_01",
+       "at": {
+        "line": "L0028",
+        "edge": "start",
+        "offset": 0.4
+       },
+       "volume": 0.5
+      },
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_very_sad",
+       "at": {
+        "line": "L0028",
+        "edge": "end",
+        "offset": -0.6
+       }
+      }
+     ],
+     "hold_after": 0.6
+    }
+   ]
+  },
+  {
+   "scene_id": "sc008",
+   "title": "Next year",
+   "environment": "env_old_town_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.45
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "girl",
+     "spot": "graveyard_gate",
+     "facing": {
+      "cast_id": "poppy"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    },
+    {
+     "cast_id": "poppy",
+     "spot": "graveyard",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "graveyard",
+     "facing": {
+      "cast_id": "girl"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc008_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "girl",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0029",
+       "speaker": "narrator",
+       "text": "The girl followed us all the way to the gate, holding a lantern."
+      },
+      {
+       "line_id": "L0030",
+       "speaker": "narrator",
+       "text": "Poppy turned around and asked her one more question."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "girl",
+       "action": "act_ual2_idle_lantern_loop",
+       "at": {
+        "line": "L0029",
+        "edge": "start",
+        "offset": 0.4
+       },
+       "loop": true
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc008_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "poppy",
+      "with": "girl"
+     },
+     "lines": [
+      {
+       "line_id": "L0031",
+       "speaker": "poppy",
+       "text": "Will you set our plates next year?",
+       "emotion": "exp_sad"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "poppy",
+       "action": "act_wave",
+       "at": {
+        "line": "L0031",
+        "edge": "end",
+        "offset": -0.4
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc008_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "girl"
+     },
+     "lines": [
+      {
+       "line_id": "L0032",
+       "speaker": "narrator",
+       "text": "She nodded. And for the first time all night, she smiled."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "girl",
+       "action": "act_nod",
+       "at": {
+        "line": "L0032",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "expression",
+       "target": "girl",
+       "expression": "exp_smile",
+       "at": {
+        "line": "L0032",
+        "edge": "end",
+        "offset": -1.0
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_heart",
+       "target": "girl",
+       "at": {
+        "line": "L0032",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "duration": 1.4
+      }
+     ],
+     "pace": "normal"
+    }
+   ],
+   "bgm": {
+    "id": "bgm_creepy_lullaby_01",
+    "volume": 0.22
+   },
+   "props": [
+    {
+     "prop_id": "lamp",
+     "prop": "prp_lantern_01",
+     "held_by": "girl",
+     "hand": "right"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc009",
+   "title": "Home by midnight",
+   "environment": "env_old_town_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.5
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "street_south",
+     "facing": {
+      "angle_deg": 0
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc009_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0033",
+       "speaker": "narrator",
+       "text": "So now I never miss a single supper."
+      },
+      {
+       "line_id": "L0034",
+       "speaker": "narrator",
+       "text": "And if you live in an old house, set one extra plate tonight. We're always home by midnight."
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_smile",
+       "at": {
+        "line": "L0034",
+        "edge": "end",
+        "offset": -1.4
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0034",
+        "edge": "end",
+        "offset": -0.3
+       },
+       "volume": 0.7
+      }
+     ],
+     "hold_after": 0.8
+    },
+    {
+     "shot_id": "sc009_sh02",
+     "camera": {
+      "camera_point": "town_aerial",
+      "preset": "cam_establishing",
+      "move": "pull_out"
+     },
+     "min_duration": 2.4,
+     "hold_after": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1980 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://blockstory.local/schema/scenes-1.json",
+ "title": "BlockStory scenes.json (do chatbot tạo) — phiên bản 1",
+ "description": "File đạo diễn. Không chứa thời lượng thoại cuối cùng: mọi mốc thời gian neo vào line_id, sau khi có audio thật mới tính ra scenes_synced.json. Không có trường nào được thực thi như mã.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "project",
+  "cast",
+  "scenes"
+ ],
+ "properties": {
+  "schema": {
+   "const": "blockstory.scenes/1"
+  },
+  "project": {
+   "$ref": "#/$defs/project"
+  },
+  "narrator": {
+   "$ref": "#/$defs/narrator"
+  },
+  "cast": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 40,
+   "items": {
+    "$ref": "#/$defs/cast_member"
+   }
+  },
+  "scenes": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 2000,
+   "items": {
+    "$ref": "#/$defs/scene"
+   }
+  },
+  "audio": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "V0.13 Audio Director (tùy chọn): bật/tắt âm thanh tự động và mức ha nhạc khi có thoại",
+   "properties": {
+    "auto_ambient": {
+     "type": "boolean",
+     "default": true,
+     "description": "tự phát âm nền theo bối cảnh + thời tiết + giờ khi scene không ghi ambient"
+    },
+    "auto_foley": {
+     "type": "boolean",
+     "default": true,
+     "description": "tự phát bước chân, ngồi, hành động, động cơ xe, con vật"
+    },
+    "auto_sfx": {
+     "type": "boolean",
+     "default": true,
+     "description": "tự phát âm thanh cho chuyển cảnh và hiệu ứng VFX"
+    },
+    "music_duck_db": {
+     "type": "number",
+     "minimum": -30,
+     "maximum": 0,
+     "default": -10,
+     "description": "nhạc nền giảm bao nhiêu dB khi có thoại"
+    },
+    "master_volume": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1.5,
+     "default": 1.0
+    },
+    "auto_contacts": {
+     "type": "boolean",
+     "default": true,
+     "description": "Add Foley at actual prop contact/landing states."
+    },
+    "auto_traffic": {
+     "type": "boolean",
+     "default": true,
+     "description": "Plan passing-car cues from actual background traffic."
+    },
+    "normalize_voice": {
+     "type": "boolean",
+     "default": true,
+     "description": "Bounded RMS matching of dialogue; not LUFS normalization."
+    },
+    "auto_music": {
+     "type": "boolean",
+     "default": false,
+     "description": "Choose a music bed when no explicit BGM exists; explicit null disables music."
+    }
+   }
+  },
+  "director": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "RC14 opt-in automatic camera scoring, sampled advisory review and final stereo mastering.",
+   "properties": {
+    "camera_safety": {
+     "type": "boolean",
+     "default": false
+    },
+    "quality_review": {
+     "type": "boolean",
+     "default": false
+    },
+    "master_audio": {
+     "type": "boolean",
+     "default": false
+    },
+    "protect_action_time": {
+     "type": "boolean",
+     "default": false
+    },
+    "pace": {
+     "enum": [
+      "normal",
+      "fast"
+     ],
+     "default": "normal",
+     "description": "RC22: fast = automatic coverage cuts inside shots (speaker, reaction, over-shoulder)"
+    },
+    "cut_every": {
+     "type": "number",
+     "minimum": 1.1,
+     "maximum": 6.0,
+     "default": 1.9
+    },
+    "hero": {
+     "type": "string",
+     "maxLength": 64,
+     "description": "RC22: cast_id framed during narration"
+    },
+    "auto_acting": {
+     "type": "boolean",
+     "default": true,
+     "description": "RC22.1: characters act during narration, listeners react; authored actions win"
+    }
+   }
+  }
+ },
+ "$defs": {
+  "asset_ref": {
+   "type": "string",
+   "pattern": "^(chr|env|prp|act|exp|cam|trn|sfx|amb|bgm|voc|lgt|wth|ovl|vfx)_[a-z0-9]+(_[a-z0-9]+)*$",
+   "maxLength": 64
+  },
+  "chr_ref": {
+   "type": "string",
+   "pattern": "^chr_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "env_ref": {
+   "type": "string",
+   "pattern": "^env_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "prp_ref": {
+   "type": "string",
+   "pattern": "^prp_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "act_ref": {
+   "type": "string",
+   "pattern": "^act_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "exp_ref": {
+   "type": "string",
+   "pattern": "^exp_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "cam_ref": {
+   "type": "string",
+   "pattern": "^cam_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "trn_ref": {
+   "type": "string",
+   "pattern": "^trn_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "sfx_ref": {
+   "type": "string",
+   "pattern": "^sfx_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "amb_ref": {
+   "type": "string",
+   "pattern": "^amb_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "bgm_ref": {
+   "type": "string",
+   "pattern": "^bgm_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "voc_ref": {
+   "type": "string",
+   "pattern": "^voc_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "lgt_ref": {
+   "type": "string",
+   "pattern": "^lgt_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "wth_ref": {
+   "type": "string",
+   "pattern": "^wth_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "ovl_ref": {
+   "type": "string",
+   "pattern": "^ovl_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "cast_id": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9_]{1,31}$",
+   "not": {
+    "const": "narrator"
+   }
+  },
+  "speaker_id": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9_]{1,31}$"
+  },
+  "local_id": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9_]{0,47}$"
+  },
+  "scene_id": {
+   "type": "string",
+   "pattern": "^sc[0-9]{3,4}$"
+  },
+  "shot_id": {
+   "type": "string",
+   "pattern": "^sc[0-9]{3,4}_sh[0-9]{2,3}$"
+  },
+  "line_id": {
+   "type": "string",
+   "pattern": "^L[0-9]{4,5}$"
+  },
+  "hex_color": {
+   "type": "string",
+   "pattern": "^#[0-9a-fA-F]{6}$"
+  },
+  "vec3": {
+   "type": "array",
+   "items": {
+    "type": "number",
+    "minimum": -1000,
+    "maximum": 1000
+   },
+   "minItems": 3,
+   "maxItems": 3
+  },
+  "volume": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1.5
+  },
+  "seconds": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 600
+  },
+  "project": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "title",
+    "language"
+   ],
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "language": {
+     "type": "string",
+     "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
+     "description": "Ngôn ngữ lời thoại, vd en, vi, en-US"
+    },
+    "aspect": {
+     "enum": [
+      "16:9",
+      "9:16"
+     ],
+     "default": "16:9"
+    },
+    "resolution": {
+     "enum": [
+      "720p",
+      "1080p",
+      "1440p"
+     ],
+     "default": "1080p"
+    },
+    "fps": {
+     "enum": [
+      24,
+      30,
+      60
+     ],
+     "default": 30
+    },
+    "subtitles": {
+     "enum": [
+      "none",
+      "word",
+      "group",
+      "line"
+     ],
+     "default": "word"
+    },
+    "notes": {
+     "type": "string",
+     "maxLength": 2000
+    },
+    "caption_style": {
+     "enum": [
+      "classic",
+      "punch"
+     ],
+     "default": "classic"
+    },
+    "caption_words": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 4,
+     "default": 2
+    },
+    "voice_speed": {
+     "type": "number",
+     "minimum": 0.7,
+     "maximum": 1.6,
+     "default": 1.0,
+     "description": "RC22: default TTS speed for lines without delivery.speed"
+    },
+    "text_style": {
+     "enum": [
+      "mac_dinh",
+      "roblox_vang",
+      "neon_hong",
+      "toi_gian",
+      "truyen_tranh",
+      "kinh_di",
+      "the_thao",
+      "pastel"
+     ],
+     "default": "mac_dinh",
+     "description": "RC25 text style preset (Pro; Free renders mac_dinh)"
+    },
+    "scene_speed": {
+     "type": "number",
+     "minimum": 0.7,
+     "maximum": 1.6,
+     "default": 1.0,
+     "description": "RC28: nhịp cảnh — khoảng nghỉ giữa câu, giữ hình, shot không lời, mốc shot_time, nhịp cắt máy chia cho hệ số này (1.2 = nhanh hơn 20%)"
+    },
+    "target_wpm": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 400,
+     "default": 0,
+     "description": "RC28: tốc độ mục tiêu (từ/phút, chỉ tính lúc nói). 0 = tắt. Tool tự tính tốc độ giọng để đạt mức này"
+    }
+   }
+  },
+  "narrator": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "voice"
+   ],
+   "properties": {
+    "voice": {
+     "$ref": "#/$defs/voc_ref"
+    },
+    "display_name": {
+     "type": "string",
+     "maxLength": 60
+    }
+   }
+  },
+  "appearance": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "Ghi đè ngoại hình. Mỗi khóa phải là slot mà nhân vật khai báo trong registry; giá trị kiểu màu hoặc option_id.",
+   "properties": {
+    "skin": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "hair_style": {
+     "$ref": "#/$defs/local_id"
+    },
+    "hair_color": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "shirt": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "shirt_style": {
+     "$ref": "#/$defs/local_id"
+    },
+    "pants": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "shoes": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "eyes": {
+     "$ref": "#/$defs/local_id"
+    },
+    "eye_color": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "accessories": {
+     "type": "array",
+     "maxItems": 6,
+     "items": {
+      "$ref": "#/$defs/local_id"
+     }
+    },
+    "height_scale": {
+     "type": "number",
+     "minimum": 0.6,
+     "maximum": 1.3
+    },
+    "body_type": {
+     "enum": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder"
+     ]
+    },
+    "facial_hair": {
+     "enum": [
+      "none",
+      "mustache"
+     ]
+    },
+    "sleeves": {
+     "enum": [
+      "long",
+      "short"
+     ]
+    }
+   }
+  },
+  "cast_member": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "cast_id",
+    "character",
+    "voice"
+   ],
+   "properties": {
+    "cast_id": {
+     "$ref": "#/$defs/cast_id"
+    },
+    "character": {
+     "$ref": "#/$defs/chr_ref"
+    },
+    "display_name": {
+     "type": "string",
+     "maxLength": 60
+    },
+    "role": {
+     "type": "string",
+     "maxLength": 60,
+     "description": "Hiện trên thẻ tên, vd THE LEADER"
+    },
+    "voice": {
+     "$ref": "#/$defs/voc_ref"
+    },
+    "appearance": {
+     "$ref": "#/$defs/appearance"
+    }
+   }
+  },
+  "facing": {
+   "description": "Hướng nhìn: góc (độ, 0 = nhìn -Z, theo chiều kim đồng hồ nhìn từ trên), hoặc nhìn về một nhân vật, một spot, hoặc camera.",
+   "oneOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "angle_deg"
+     ],
+     "properties": {
+      "angle_deg": {
+       "type": "number",
+       "minimum": -360,
+       "maximum": 360
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "cast_id"
+     ],
+     "properties": {
+      "cast_id": {
+       "$ref": "#/$defs/cast_id"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "spot"
+     ],
+     "properties": {
+      "spot": {
+       "$ref": "#/$defs/local_id"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "camera"
+     ],
+     "properties": {
+      "camera": {
+       "const": true
+      }
+     }
+    }
+   ]
+  },
+  "anchor": {
+   "description": "Mốc thời gian. Không dùng giây tuyệt đối cho lời thoại: neo vào line_id, từ trong câu, hoặc thời gian tính từ đầu shot.",
+   "oneOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "$ref": "#/$defs/line_id"
+      },
+      "edge": {
+       "enum": [
+        "start",
+        "end"
+       ],
+       "default": "start"
+      },
+      "offset": {
+       "type": "number",
+       "minimum": -5,
+       "maximum": 5
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "line",
+      "word"
+     ],
+     "properties": {
+      "line": {
+       "$ref": "#/$defs/line_id"
+      },
+      "word": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 200
+      },
+      "offset": {
+       "type": "number",
+       "minimum": -5,
+       "maximum": 5
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "shot_time"
+     ],
+     "properties": {
+      "shot_time": {
+       "$ref": "#/$defs/seconds"
+      }
+     }
+    }
+   ]
+  },
+  "camera": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "preset"
+   ],
+   "properties": {
+    "preset": {
+     "$ref": "#/$defs/cam_ref"
+    },
+    "target": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]{1,47}$",
+     "description": "cast_id, spot của bối cảnh, hoặc prop_id (V0.12: cam_insert / cam_object_close)"
+    },
+    "with": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]{1,47}$",
+     "description": "người/đồ vật thứ hai: người nghe (qua vai), người cùng khung (two-shot), nơi nhìn tới (POV)"
+    },
+    "camera_point": {
+     "$ref": "#/$defs/local_id",
+     "description": "Điểm camera đặt sẵn trong bối cảnh (ưu tiên hơn preset tính toán)"
+    },
+    "side": {
+     "type": "number",
+     "minimum": -1,
+     "maximum": 1
+    },
+    "move": {
+     "enum": [
+      "static",
+      "locked",
+      "push_in",
+      "pull_out",
+      "dolly_in",
+      "dolly_out",
+      "orbit_left",
+      "orbit_right",
+      "pan_left",
+      "pan_right",
+      "tilt_up",
+      "tilt_down",
+      "crane_up",
+      "crane_down",
+      "track_left",
+      "track_right",
+      "pan_follow",
+      "handheld",
+      "punch_zoom",
+      "rack_focus",
+      "reveal"
+     ],
+     "default": "static",
+     "description": "V0.12: static = khung bám theo nhân vật; locked = máy đứng yên hoàn toàn; pan_follow = máy đứng yên, quay theo nhân vật"
+    },
+    "fov": {
+     "type": "number",
+     "minimum": 15,
+     "maximum": 100
+    },
+    "depth_of_field": {
+     "type": "boolean"
+    },
+    "keyframes": {
+     "type": "array",
+     "maxItems": 16,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "at"
+      ],
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "position": {
+        "$ref": "#/$defs/vec3"
+       },
+       "look_at": {
+        "oneOf": [
+         {
+          "$ref": "#/$defs/vec3"
+         },
+         {
+          "$ref": "#/$defs/cast_id"
+         }
+        ]
+       },
+       "fov": {
+        "type": "number",
+        "minimum": 15,
+        "maximum": 100
+       },
+       "ease": {
+        "enum": [
+         "linear",
+         "in",
+         "out",
+         "in_out"
+        ],
+        "default": "in_out"
+       }
+      }
+     }
+    },
+    "group": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 6,
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/cast_id"
+     },
+     "description": "V0.12: các nhân vật cùng khung (cam_three_shot)"
+    },
+    "move_amount": {
+     "type": "number",
+     "minimum": 0.2,
+     "maximum": 4,
+     "description": "độ mạnh chuyển động máy (mặc định 1)"
+    },
+    "roll": {
+     "type": "number",
+     "minimum": -45,
+     "maximum": 45,
+     "description": "nghiêng khung hình (độ)"
+    },
+    "punch_at": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "punch_zoom: thời điểm zoom (tỷ lệ của shot, mặc định 0.3)"
+    }
+   }
+  },
+  "line": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "line_id",
+    "speaker",
+    "text"
+   ],
+   "properties": {
+    "line_id": {
+     "$ref": "#/$defs/line_id"
+    },
+    "speaker": {
+     "$ref": "#/$defs/speaker_id",
+     "description": "\"narrator\" hoặc cast_id"
+    },
+    "text": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 600
+    },
+    "emotion": {
+     "$ref": "#/$defs/exp_ref"
+    },
+    "delivery": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "speed": {
+       "type": "number",
+       "minimum": 0.6,
+       "maximum": 1.5
+      },
+      "pause_before": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 5
+      },
+      "pause_after": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 5
+      },
+      "style": {
+       "type": "string",
+       "maxLength": 40,
+       "description": "Gợi ý cho TTS nếu adapter hỗ trợ (whisper, shout…)"
+      }
+     }
+    },
+    "subtitle": {
+     "type": "boolean",
+     "default": true
+    }
+   }
+  },
+  "bgm_setting": {
+   "oneOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "id"
+     ],
+     "properties": {
+      "id": {
+       "$ref": "#/$defs/bgm_ref"
+      },
+      "volume": {
+       "$ref": "#/$defs/volume"
+      },
+      "fade_in": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 10
+      },
+      "fade_out": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 10
+      },
+      "continue": {
+       "type": "boolean",
+       "description": "true = giữ bài đang phát nếu cùng id"
+      }
+     }
+    }
+   ]
+  },
+  "ambient_setting": {
+   "oneOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "id"
+     ],
+     "properties": {
+      "id": {
+       "$ref": "#/$defs/amb_ref"
+      },
+      "volume": {
+       "$ref": "#/$defs/volume"
+      }
+     }
+    }
+   ]
+  },
+  "transition": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id"
+   ],
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/trn_ref"
+    },
+    "duration": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 3
+    },
+    "match_from": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]{1,47}$",
+     "description": "trn_match_cut: cast_id/prop_id/spot ở shot TRƯỚC"
+    },
+    "match_to": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]{1,47}$",
+     "description": "trn_match_cut: cast_id/prop_id/spot ở shot NÀY"
+    }
+   }
+  },
+  "event": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "type",
+    "at"
+   ],
+   "properties": {
+    "event_id": {
+     "$ref": "#/$defs/local_id"
+    },
+    "type": {
+     "enum": [
+      "action",
+      "expression",
+      "look_at",
+      "move",
+      "sit",
+      "stand",
+      "prop_attach",
+      "prop_detach",
+      "sfx",
+      "overlay",
+      "camera_cut",
+      "camera_shake",
+      "light_change",
+      "bgm_change",
+      "ambient_change",
+      "prop_move",
+      "vfx",
+      "animal",
+      "prop_throw",
+      "prop_use"
+     ]
+    },
+    "at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "target": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]{1,47}$",
+     "not": {
+      "const": "narrator"
+     },
+     "description": "cast_id (hành động, biểu cảm...); với vfx: cast_id, prop_id hoặc spot"
+    },
+    "action": {
+     "$ref": "#/$defs/act_ref"
+    },
+    "loop": {
+     "type": "boolean"
+    },
+    "speed": {
+     "type": "number",
+     "minimum": 0.25,
+     "maximum": 3
+    },
+    "until": {
+     "$ref": "#/$defs/anchor"
+    },
+    "expression": {
+     "$ref": "#/$defs/exp_ref"
+    },
+    "intensity": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "look": {
+     "$ref": "#/$defs/facing"
+    },
+    "to": {
+     "$ref": "#/$defs/local_id",
+     "description": "spot đích (move, prop_move); với prop_detach: prop_slot của bối cảnh hoặc prop_id thùng chứa (xe đẩy, giỏ, túi) (V0.10); vfx_direction_line: spot/cast_id/prop_id đích"
+    },
+    "path": {
+     "$ref": "#/$defs/local_id",
+     "description": "đường đi đặt sẵn trong bối cảnh"
+    },
+    "gait": {
+     "$ref": "#/$defs/act_ref"
+    },
+    "spot": {
+     "$ref": "#/$defs/local_id"
+    },
+    "prop_id": {
+     "$ref": "#/$defs/local_id",
+     "description": "prop_attach/prop_detach/prop_move; sit + prop_id = lên xe (V0.10)"
+    },
+    "hand": {
+     "enum": [
+      "left",
+      "right",
+      "both"
+     ]
+    },
+    "sound": {
+     "$ref": "#/$defs/sfx_ref"
+    },
+    "volume": {
+     "$ref": "#/$defs/volume"
+    },
+    "spatial": {
+     "type": "boolean",
+     "description": "sfx: true = đặt trái/phải theo vị trí của target trên khung hình"
+    },
+    "overlay": {
+     "$ref": "#/$defs/ovl_ref"
+    },
+    "text": {
+     "type": "string",
+     "maxLength": 200,
+     "description": "chữ của overlay / vfx"
+    },
+    "subtext": {
+     "type": "string",
+     "maxLength": 200
+    },
+    "duration": {
+     "type": "number",
+     "minimum": 0.1,
+     "maximum": 30
+    },
+    "camera": {
+     "$ref": "#/$defs/camera"
+    },
+    "lighting": {
+     "$ref": "#/$defs/lgt_ref"
+    },
+    "fade": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 10
+    },
+    "bgm": {
+     "$ref": "#/$defs/bgm_setting"
+    },
+    "ambient": {
+     "$ref": "#/$defs/ambient_setting"
+    },
+    "vfx": {
+     "$ref": "#/$defs/vfx_ref"
+    },
+    "item": {
+     "type": "string",
+     "pattern": "^prp_[a-z0-9]+(_[a-z0-9]+)*$",
+     "description": "vfx_thought_bubble: đồ vật hiện trong bong bóng (asset prop của registry)"
+    },
+    "lines": {
+     "type": "array",
+     "maxItems": 8,
+     "items": {
+      "type": "string",
+      "maxLength": 80
+     },
+     "description": "vfx_phone_screen / vfx_computer_screen: các dòng tin nhắn"
+    },
+    "values": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 8,
+     "items": {
+      "type": "number"
+     },
+     "description": "vfx_chart: giá trị các cột"
+    },
+    "labels": {
+     "type": "array",
+     "maxItems": 8,
+     "items": {
+      "type": "string",
+      "maxLength": 24
+     }
+    },
+    "value_from": {
+     "type": "number"
+    },
+    "value_to": {
+     "type": "number"
+    },
+    "offset": {
+     "$ref": "#/$defs/vec3"
+    },
+    "scale": {
+     "type": "number",
+     "minimum": 0.2,
+     "maximum": 4
+    },
+    "anim": {
+     "enum": [
+      "pop",
+      "fade",
+      "bounce",
+      "float",
+      "pulse",
+      "none"
+     ],
+     "description": "cách hiệu ứng xuất hiện (mặc định pop)"
+    },
+    "position": {
+     "enum": [
+      "center",
+      "top_left",
+      "top_center",
+      "top_right",
+      "left",
+      "right",
+      "bottom_left",
+      "bottom_center",
+      "bottom_right"
+     ],
+     "description": "vị trí trên màn hình (hiệu ứng HUD)"
+    },
+    "pitch": {
+     "type": "number",
+     "minimum": 0.5,
+     "maximum": 2.0,
+     "description": "sfx: cao độ (1 = gốc)"
+    },
+    "behavior": {
+     "enum": [
+      "eat",
+      "sleep",
+      "sit",
+      "look",
+      "startle",
+      "flap",
+      "fly",
+      "swim",
+      "rest"
+     ],
+     "description": "V0.15: hành vi con vật (type animal); phải có trong motion.behaviors của con vật"
+    },
+    "fly": {
+     "type": "boolean",
+     "description": "V0.15: prop_move của chim — true = bay (vòng cung), false = đi bộ. Mặc định: bay khi xa hơn 4 m; côn trùng luôn bay"
+    },
+    "use_kind": {
+     "enum": [
+      "drink",
+      "eat"
+     ]
+    },
+    "layer": {
+     "enum": [
+      "upper",
+      "arm_l",
+      "arm_r",
+      "head",
+      "torso",
+      "legs",
+      "additive"
+     ],
+     "description": "RC19: action plays as a concurrent layer on these joints (e.g. walk + wave). Without layer the action replaces the main action as before."
+    },
+    "blend_in": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 2,
+     "description": "RC19: fade-in seconds of a layered action (default 0.25)"
+    },
+    "blend_out": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 2,
+     "description": "RC19: fade-out seconds of a layered action (default 0.3)"
+    },
+    "weight": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "RC19: strength of a layered action (default 1)"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "action"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "action"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "expression"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "expression"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "look_at"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "look"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "move"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "to"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "sit"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target"
+      ],
+      "anyOf": [
+       {
+        "required": [
+         "spot"
+        ]
+       },
+       {
+        "required": [
+         "prop_id"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "stand"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "prop_attach"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "prop_id",
+       "hand"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "prop_detach"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "prop_id"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "sfx"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "sound"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "overlay"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "overlay"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "camera_cut"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "camera"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "camera_shake"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "intensity",
+       "duration"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "light_change"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "lighting"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "bgm_change"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "bgm"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "ambient_change"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "ambient"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "prop_move"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "prop_id",
+       "to"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "vfx"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "vfx"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "animal"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "prop_id",
+       "behavior"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "prop_throw"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "prop_id",
+       "to",
+       "duration"
+      ],
+      "properties": {
+       "duration": {
+        "type": "number",
+        "minimum": 0.4,
+        "maximum": 1.5
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "type": {
+        "const": "prop_use"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "target",
+       "prop_id",
+       "use_kind",
+       "duration"
+      ],
+      "properties": {
+       "duration": {
+        "type": "number",
+        "minimum": 1.8,
+        "maximum": 5
+       }
+      }
+     }
+    }
+   ]
+  },
+  "shot": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "shot_id",
+    "camera"
+   ],
+   "properties": {
+    "shot_id": {
+     "$ref": "#/$defs/shot_id"
+    },
+    "camera": {
+     "$ref": "#/$defs/camera"
+    },
+    "transition_in": {
+     "$ref": "#/$defs/transition"
+    },
+    "lines": {
+     "type": "array",
+     "maxItems": 40,
+     "items": {
+      "$ref": "#/$defs/line"
+     }
+    },
+    "min_duration": {
+     "type": "number",
+     "minimum": 0.3,
+     "maximum": 60,
+     "description": "Bắt buộc với shot không có lời thoại"
+    },
+    "hold_after": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 10,
+     "default": 0.3
+    },
+    "events": {
+     "type": "array",
+     "maxItems": 100,
+     "items": {
+      "$ref": "#/$defs/event"
+     }
+    },
+    "wardrobe": {
+     "type": "array",
+     "maxItems": 16,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "cast_id",
+       "appearance"
+      ],
+      "properties": {
+       "cast_id": {
+        "$ref": "#/$defs/cast_id"
+       },
+       "appearance": {
+        "$ref": "#/$defs/wardrobe_patch"
+       }
+      }
+     },
+     "description": "RC15: apply at start of shot; persists to later shots and scenes. Only clothing fields, arrays replace. No identity/body change."
+    },
+    "pace": {
+     "enum": [
+      "normal",
+      "fast"
+     ]
+    },
+    "hold": {
+     "type": "boolean",
+     "default": false
+    }
+   },
+   "if": {
+    "properties": {
+     "lines": {
+      "maxItems": 0
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "min_duration"
+    ]
+   }
+  },
+  "placement": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "cast_id",
+    "spot"
+   ],
+   "properties": {
+    "cast_id": {
+     "$ref": "#/$defs/cast_id"
+    },
+    "spot": {
+     "$ref": "#/$defs/local_id"
+    },
+    "facing": {
+     "$ref": "#/$defs/facing"
+    },
+    "pose": {
+     "$ref": "#/$defs/act_ref",
+     "description": "Tư thế ban đầu, vd act_idle, act_sit"
+    },
+    "expression": {
+     "$ref": "#/$defs/exp_ref"
+    }
+   }
+  },
+  "prop_placement": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "prop_id",
+    "prop"
+   ],
+   "properties": {
+    "prop_id": {
+     "$ref": "#/$defs/local_id"
+    },
+    "prop": {
+     "$ref": "#/$defs/prp_ref"
+    },
+    "slot": {
+     "$ref": "#/$defs/local_id",
+     "description": "prop_slot của bối cảnh"
+    },
+    "held_by": {
+     "$ref": "#/$defs/cast_id"
+    },
+    "hand": {
+     "enum": [
+      "left",
+      "right",
+      "both"
+     ]
+    },
+    "color": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "spot": {
+     "$ref": "#/$defs/local_id",
+     "description": "đặt đồ vật (xe, con vật…) đứng tại spot của bối cảnh (V0.7)"
+    },
+    "facing_deg": {
+     "type": "number",
+     "minimum": -360,
+     "maximum": 360
+    },
+    "offset": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 2,
+     "items": {
+      "type": "number",
+      "minimum": -15,
+      "maximum": 15
+     },
+     "description": "V0.15: lệch [x, z] mét so với spot (vd đặt nhiều chim quanh một chỗ)"
+    }
+   },
+   "oneOf": [
+    {
+     "required": [
+      "slot"
+     ]
+    },
+    {
+     "required": [
+      "held_by",
+      "hand"
+     ]
+    },
+    {
+     "required": [
+      "spot"
+     ]
+    }
+   ]
+  },
+  "scene": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "scene_id",
+    "environment",
+    "placements",
+    "shots"
+   ],
+   "properties": {
+    "scene_id": {
+     "$ref": "#/$defs/scene_id"
+    },
+    "title": {
+     "type": "string",
+     "maxLength": 120
+    },
+    "environment": {
+     "$ref": "#/$defs/env_ref"
+    },
+    "time_of_day": {
+     "enum": [
+      "dawn",
+      "morning",
+      "noon",
+      "afternoon",
+      "sunset",
+      "evening",
+      "night"
+     ],
+     "default": "noon",
+     "description": "V0.11: dawn/sunset mới; không ghi lighting thì tự chọn ánh sáng theo giờ"
+    },
+    "lighting": {
+     "$ref": "#/$defs/lgt_ref"
+    },
+    "weather": {
+     "$ref": "#/$defs/wth_ref"
+    },
+    "ambient": {
+     "$ref": "#/$defs/ambient_setting"
+    },
+    "bgm": {
+     "$ref": "#/$defs/bgm_setting"
+    },
+    "transition_in": {
+     "$ref": "#/$defs/transition"
+    },
+    "continuity": {
+     "enum": [
+      "continue",
+      "reset"
+     ],
+     "default": "reset",
+     "description": "continue = nhân vật giữ vị trí/đồ cầm/biểu cảm từ scene trước nếu cùng bối cảnh"
+    },
+    "placements": {
+     "type": "array",
+     "maxItems": 20,
+     "items": {
+      "$ref": "#/$defs/placement"
+     }
+    },
+    "props": {
+     "type": "array",
+     "maxItems": 40,
+     "items": {
+      "$ref": "#/$defs/prop_placement"
+     }
+    },
+    "shots": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 200,
+     "items": {
+      "$ref": "#/$defs/shot"
+     }
+    },
+    "background": {
+     "type": "object",
+     "additionalProperties": false,
+     "description": "V0.11: hoạt động nền (có seed — xem trước và render lại giống hệt)",
+     "properties": {
+      "pedestrians": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 12,
+       "description": "người đi đường / khách nền"
+      },
+      "traffic": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 8,
+       "description": "xe chạy nền trên làn đường trống (chỉ bối cảnh có đường)"
+      },
+      "birds": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 20
+      },
+      "wind": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1,
+       "description": "ghi đè sức gió của thời tiết"
+      },
+      "seed": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "waterbirds": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 6,
+       "description": "RC11: ducks swimming on registered water areas; default 0; ignored indoors or with no water area."
+      },
+      "water_ripples": {
+       "type": "boolean",
+       "description": "RC11: deterministic stylized water ripples on registered water areas; default false."
+      }
+     }
+    },
+    "world": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "floor_color": {
+       "$ref": "#/$defs/hex_color"
+      },
+      "wall_color": {
+       "$ref": "#/$defs/hex_color"
+      },
+      "items": {
+       "type": "array",
+       "maxItems": 40,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "id",
+         "piece",
+         "position"
+        ],
+        "properties": {
+         "id": {
+          "type": "string",
+          "pattern": "^world_[a-z0-9_]{1,40}$"
+         },
+         "piece": {
+          "enum": [
+           "world_table",
+           "world_sign",
+           "balloons",
+           "gift_pile",
+           "banner_sign",
+           "bunting",
+           "plant_pot",
+           "rug",
+           "bookshelf",
+           "floor_lamp",
+           "chair",
+           "tree_pine",
+           "tree_round",
+           "tree_autumn",
+           "bush",
+           "rock",
+           "fallen_log",
+           "mushrooms",
+           "wood_fence",
+           "haystack",
+           "bamboo",
+           "banana_tree",
+           "red_lanterns",
+           "flower_bed",
+           "picket_fence",
+           "bench"
+          ]
+         },
+         "position": {
+          "$ref": "#/$defs/vec3"
+         },
+         "rotation_deg": {
+          "type": "number",
+          "minimum": -360,
+          "maximum": 360
+         },
+         "color": {
+          "$ref": "#/$defs/hex_color"
+         },
+         "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 48
+         },
+         "surfaces": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "id",
+            "offset"
+           ],
+           "properties": {
+            "id": {
+             "type": "string",
+             "pattern": "^world_[a-z0-9_]{1,40}$"
+            },
+            "offset": {
+             "type": "array",
+             "minItems": 2,
+             "maxItems": 2,
+             "items": {
+              "type": "number",
+              "minimum": -0.3,
+              "maximum": 0.3
+             }
+            }
+           }
+          }
+         }
+        },
+        "allOf": [
+         {
+          "if": {
+           "properties": {
+            "piece": {
+             "const": "world_sign"
+            }
+           }
+          },
+          "then": {
+           "required": [
+            "text"
+           ]
+          }
+         },
+         {
+          "if": {
+           "properties": {
+            "piece": {
+             "const": "world_table"
+            }
+           }
+          },
+          "else": {
+           "not": {
+            "required": [
+             "surfaces"
+            ]
+           }
+          }
+         }
+        ]
+       }
+      },
+      "stand_spots": {
+       "type": "array",
+       "maxItems": 12,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "id",
+         "position"
+        ],
+        "properties": {
+         "id": {
+          "type": "string",
+          "pattern": "^world_[a-z0-9_]{1,40}$"
+         },
+         "position": {
+          "$ref": "#/$defs/vec3"
+         },
+         "facing_deg": {
+          "type": "number",
+          "minimum": -360,
+          "maximum": 360
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "vfx_ref": {
+   "type": "string",
+   "pattern": "^vfx_[a-z0-9]+(_[a-z0-9]+)*$"
+  },
+  "wardrobe_patch": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "shirt": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "shirt_style": {
+     "$ref": "#/$defs/local_id"
+    },
+    "pants": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "shoes": {
+     "$ref": "#/$defs/hex_color"
+    },
+    "accessories": {
+     "type": "array",
+     "maxItems": 6,
+     "items": {
+      "$ref": "#/$defs/local_id"
+     }
+    },
+    "sleeves": {
+     "enum": [
+      "long",
+      "short"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {"title": "The Lost Puppy of Blockville", "language": "en", "aspect": "9:16", "resolution": "720p", "fps": 30,
+  "subtitles": "word", "caption_style": "punch", "caption_words": 2, "voice_speed": 1.15},
+ "director": {"pace": "fast", "cut_every": 2.0, "hero": "tim", "auto_acting": true},
+ "narrator": {"voice": "voc_hero_fast_01", "display_name": "Tim"},
+ "cast": [
+  {"cast_id": "tim", "character": "chr_tim", "display_name": "TIM", "role": "ME", "voice": "voc_hero_fast_01"}
+ ],
+ "scenes": [
+  {"scene_id": "sc001", "title": "A note on the bench", "environment": "env_city_01", "time_of_day": "afternoon",
+   "lighting": "lgt_day_soft", "weather": "wth_clear", "ambient": {"id": "amb_street_day_01", "volume": 0.3},
+   "bgm": {"id": "bgm_mystery_01", "volume": 0.22, "fade_in": 0.4},
+   "transition_in": {"id": "trn_fade_in", "duration": 0.25},
+   "background": {"traffic": 3, "pedestrians": 5, "birds": 4},
+   "placements": [{"cast_id": "tim", "spot": "park_bench_1", "facing": {"camera": true}, "pose": "act_sit", "expression": "exp_neutral"}],
+   "shots": [
+    {"shot_id": "sc001_sh01", "camera": {"camera_point": "city_aerial", "preset": "cam_establishing"}, "min_duration": 2.4,
+     "lines": [{"line_id": "L0001", "speaker": "narrator", "text": "Someone left a note on my bench."}],
+     "events": [{"type": "overlay", "overlay": "ovl_location_tag", "text": "BLOCKVILLE", "subtext": "CITY PARK", "at": {"shot_time": 0.2}, "duration": 1.8}]},
+    {"shot_id": "sc001_sh02", "camera": {"preset": "cam_medium_close", "target": "tim", "move": "push_in"},
+     "lines": [{"line_id": "L0002", "speaker": "narrator", "text": "It said: find my puppy before sunset."}],
+     "events": [{"type": "vfx", "vfx": "vfx_question", "target": "tim", "at": {"line": "L0002", "edge": "end", "offset": 0.0}, "duration": 1.4},
+                {"type": "sfx", "sound": "sfx_suspense_hit_01", "at": {"line": "L0002", "edge": "end", "offset": -0.2}, "volume": 0.55}]}
+   ]},
+  {"scene_id": "sc002", "title": "Searching", "environment": "env_city_01", "time_of_day": "sunset",
+   "lighting": "lgt_day_soft", "weather": "wth_clear", "ambient": {"id": "amb_street_day_01", "volume": 0.3},
+   "bgm": {"id": "bgm_mystery_01", "volume": 0.22},
+   "transition_in": {"id": "trn_whip", "duration": 0.25},
+   "background": {"traffic": 4, "pedestrians": 6, "birds": 2},
+   "placements": [{"cast_id": "tim", "spot": "hotdog_stand", "facing": {"spot": "park_fountain"}, "pose": "act_idle", "expression": "exp_worried"}],
+   "shots": [
+    {"shot_id": "sc002_sh01", "camera": {"preset": "cam_medium", "target": "tim", "move": "handheld"},
+     "lines": [{"line_id": "L0003", "speaker": "narrator", "text": "I checked the fountain, the playground, the hot dog stand."}],
+     "events": [{"type": "action", "target": "tim", "action": "act_look_around", "at": {"line": "L0003", "edge": "start", "offset": 0.3}}]},
+    {"shot_id": "sc002_sh02", "camera": {"preset": "cam_close_up", "target": "tim"},
+     "lines": [{"line_id": "L0004", "speaker": "narrator", "text": "Then I heard barking. From the toy store."}],
+     "events": [{"type": "sfx", "sound": "sfx_dog_bark_01", "at": {"line": "L0004", "edge": "start", "offset": 0.4}, "volume": 0.7},
+                {"type": "vfx", "vfx": "vfx_exclaim", "target": "tim", "at": {"line": "L0004", "edge": "start", "offset": 0.5}, "duration": 1.2}]}
+   ]},
+  {"scene_id": "sc003", "title": "Found", "environment": "env_city_01", "time_of_day": "sunset",
+   "lighting": "lgt_day_soft", "weather": "wth_clear", "ambient": {"id": "amb_street_day_01", "volume": 0.3},
+   "bgm": {"id": "bgm_light_comedy_01", "volume": 0.24, "fade_in": 0.3},
+   "transition_in": {"id": "trn_whip", "duration": 0.25},
+   "background": {"traffic": 0, "pedestrians": 4, "birds": 2},
+   "placements": [{"cast_id": "tim", "spot": "toy_door", "facing": {"camera": true}, "pose": "act_idle", "expression": "exp_very_happy"}],
+   "shots": [
+    {"shot_id": "sc003_sh01", "camera": {"preset": "cam_medium", "target": "tim", "move": "pull_out"}, "hold_after": 0.4,
+     "lines": [{"line_id": "L0005", "speaker": "narrator", "text": "The puppy was inside. And the note? It was written by the shop owner."}],
+     "events": [{"type": "action", "target": "tim", "action": "act_cheer", "at": {"line": "L0005", "edge": "start", "offset": 0.4}},
+                {"type": "vfx", "vfx": "vfx_heart", "target": "tim", "at": {"line": "L0005", "edge": "start", "offset": 0.6}, "duration": 1.4}]},
+    {"shot_id": "sc003_sh02", "camera": {"camera_point": "skyline_low", "preset": "cam_establishing"}, "min_duration": 2.0, "hold_after": 0.5,
+     "lines": [{"line_id": "L0006", "speaker": "narrator", "text": "He wanted someone to find the puppy a new home."}]}
+   ]}
+ ]
+}

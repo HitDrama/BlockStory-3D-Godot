@@ -1,0 +1,29 @@
+# KỊCH BẢN MẪU HỌC TIẾNG ANH (~30 GIÂY · KHỔ DỌC 9:16)
+# Chủ đề: Gọi cà phê chuẩn bản xứ (Việt - Anh song ngữ)
+
+[L0001 | Host]
+Ra quán cà phê ở nước ngoài, đừng bao giờ nói: Give me a coffee!
+
+[L0002 | ARI]
+Give me an iced coffee!
+
+[L0003 | MINA]
+Nghe vậy hơi giống ra lệnh đó bạn ơi!
+
+[L0004 | Host]
+Người bản xứ nói tự nhiên hơn nhiều. Thử ngay hai câu này!
+
+[L0005 | ARI]
+Can I get an iced latte, please?
+
+[L0006 | ARI]
+Hoặc lịch sự hơn: I'd like a cappuccino to go.
+
+[L0007 | MINA]
+Sure thing! Coming right up!
+
+[L0008 | Host]
+Nhớ ngay hai cụm: Can I get hoặc I'd like. Ngắn gọn mà chuẩn tây!
+
+[L0009 | Host]
+Lưu lại và đọc to câu này ngay hôm nay nhé!

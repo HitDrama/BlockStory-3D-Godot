@@ -1,0 +1,30 @@
+; BlockStory 3D Studio V0.4 - Foundation
+; Godot 4.3 stable - Forward+
+config_version=5
+
+[application]
+
+config/name="BlockStory 3D Studio V1.0 RC30"
+config/description="BlockStory 3D Studio - xuong phim hoat hinh khoi tu dong"
+config/version="1.0.30"
+config/icon="res://brand/logo_256.png"
+config/windows_native_icon="res://brand/blockstory.ico"
+boot_splash/image="res://brand/splash.png"
+boot_splash/bg_color=Color(0.067, 0.082, 0.106, 1)
+config/use_custom_user_dir=true
+config/custom_user_dir="BlockStory3D_Studio_RC"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.07, 0.08, 0.12, 1)

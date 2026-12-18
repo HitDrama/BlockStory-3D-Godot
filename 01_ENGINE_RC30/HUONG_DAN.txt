@@ -1,0 +1,7 @@
+BLOCKSTORY RC30 - DUNG CANH 3D KHI CAN (HET LAG KHI CHINH TOC DO)
+1. Chay CAI_DAT_VA_MO_STUDIO_RC30.bat. Cai vao C:\BlockStory3D_Dev\studio-rc\engine-v1.0-rc30 (RC29 giu nguyen).
+2. Mo Studio bang loi tat Desktop "BlockStory Studio" (goc tren trai phai ghi RC30).
+3. Them Scene JSON: khung xem truoc hien "Canh 3D chua dung" - day la binh thuong.
+4. Nap giong, keo thanh toc do / doi tu-phut / doi 16:9-9:16: phai muot, khong dung hinh.
+5. Bam "DUNG XEM TRUOC" hoac nut Phat neu muon xem; bam CHAY SAN XUAT de render (tu dung canh).
+6. Gui lai BAO_CAO_BLOCKSTORY_RC30_*.zip.

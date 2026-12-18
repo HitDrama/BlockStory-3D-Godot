@@ -1,0 +1,2468 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blockstory.local/schema/pack-1.json",
+  "title": "BlockStory Asset Pack manifest (pack.json) — Asset Registry V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "pack",
+    "assets"
+  ],
+  "properties": {
+    "schema": {
+      "const": "blockstory.pack/1"
+    },
+    "pack": {
+      "$ref": "#/$defs/pack_info"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      }
+    }
+  },
+  "$defs": {
+    "semver": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$"
+    },
+    "local_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{0,47}$"
+    },
+    "asset_id": {
+      "type": "string",
+      "pattern": "^(chr|env|prp|act|exp|cam|trn|sfx|amb|bgm|voc|lgt|wth|ovl|vfx)_[a-z0-9]+(_[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "vec3": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "hex_color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^(res://|packs/)[^\\\\:*?\"<>|]+$",
+      "description": "Đường dẫn trong gói, không cho phép đường dẫn tuyệt đối hay ra ngoài gói",
+      "not": {
+        "pattern": "\\.\\."
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "spdx",
+        "redistributable"
+      ],
+      "properties": {
+        "spdx": {
+          "type": "string",
+          "description": "SPDX id (CC0-1.0, CC-BY-4.0, MIT…) hoặc LicenseRef-Own cho tài sản tự làm"
+        },
+        "source": {
+          "type": "string"
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "redistributable": {
+          "type": "boolean",
+          "description": "true = được đóng gói kèm tool để bán/phân phối"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "pack_info": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pack_id",
+        "name",
+        "version",
+        "license",
+        "compat"
+      ],
+      "properties": {
+        "pack_id": {
+          "$ref": "#/$defs/local_id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "$ref": "#/$defs/semver"
+        },
+        "author": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "license": {
+          "$ref": "#/$defs/license"
+        },
+        "compat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "engine",
+            "blockstory_min"
+          ],
+          "properties": {
+            "engine": {
+              "const": "godot-4.3"
+            },
+            "blockstory_min": {
+              "$ref": "#/$defs/semver"
+            },
+            "rigs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "face_systems": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pack_id",
+              "min_version"
+            ],
+            "properties": {
+              "pack_id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "min_version": {
+                "$ref": "#/$defs/semver"
+              }
+            }
+          }
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "name",
+        "version",
+        "status",
+        "license",
+        "ai_hint"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "type": {
+          "enum": [
+            "character",
+            "environment",
+            "prop",
+            "action",
+            "expression",
+            "camera",
+            "transition",
+            "sfx",
+            "ambient",
+            "bgm",
+            "voice",
+            "lighting",
+            "weather",
+            "overlay",
+            "vfx"
+          ]
+        },
+        "name": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "vi",
+            "en"
+          ],
+          "properties": {
+            "vi": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        },
+        "version": {
+          "$ref": "#/$defs/semver"
+        },
+        "status": {
+          "enum": [
+            "stable",
+            "experimental",
+            "planned",
+            "deprecated"
+          ],
+          "description": "planned = chưa có file, validator chặn khi dùng để render"
+        },
+        "license": {
+          "$ref": "#/$defs/license"
+        },
+        "path": {
+          "$ref": "#/$defs/path"
+        },
+        "ai_hint": {
+          "type": "string",
+          "maxLength": 220,
+          "description": "Một câu cho chatbot biết khi nào dùng"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          }
+        },
+        "replaced_by": {
+          "$ref": "#/$defs/asset_id"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "character"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/character"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "environment"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/environment"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "prop"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/prop"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "action"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/action"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "expression"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/expression"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "camera"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/camera"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "transition"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/transition"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "sfx",
+                  "ambient",
+                  "bgm"
+                ]
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/audio"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "voice"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/voice"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "lighting"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/lighting"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "weather"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/weather"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "overlay"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/overlay"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "vfx"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/vfx"
+          }
+        }
+      ]
+    },
+    "character": {
+      "required": [
+        "rig",
+        "height_m",
+        "face_system",
+        "appearance_slots",
+        "expressions",
+        "actions"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^chr_"
+        },
+        "rig": {
+          "const": "blocky_v1"
+        },
+        "height_m": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 2.6
+        },
+        "face_system": {
+          "enum": [
+            "texture_face_v1",
+            "block_face_v1",
+            "screen_face_v1"
+          ]
+        },
+        "appearance_slots": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "default"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "color",
+                  "option",
+                  "options_multi",
+                  "number"
+                ]
+              },
+              "default": {},
+              "options": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/local_id"
+                }
+              },
+              "palette": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/hex_color"
+                }
+              },
+              "min": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "expressions": {
+          "oneOf": [
+            {
+              "const": "face_system"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^exp_"
+              }
+            }
+          ]
+        },
+        "actions": {
+          "oneOf": [
+            {
+              "const": "rig"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^act_"
+              }
+            }
+          ]
+        },
+        "default_voice": {
+          "type": "string",
+          "pattern": "^voc_"
+        },
+        "age_group": {
+          "enum": [
+            "child",
+            "teen",
+            "adult",
+            "senior",
+            "robot",
+            "animal"
+          ]
+        },
+        "personality": {
+          "type": "string",
+          "maxLength": 160
+        }
+      }
+    },
+    "spot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "position"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/local_id"
+        },
+        "kind": {
+          "enum": [
+            "stand",
+            "sit",
+            "door",
+            "window",
+            "board",
+            "desk",
+            "counter",
+            "bed",
+            "enter",
+            "exit",
+            "lookout",
+            "stage"
+          ]
+        },
+        "position": {
+          "$ref": "#/$defs/vec3"
+        },
+        "facing_deg": {
+          "type": "number"
+        },
+        "capacity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "default": 1
+        },
+        "sit_height": {
+          "type": "number"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "seats": {
+          "type": "array",
+          "description": "V0.9: cho ngoi cu the cua spot (vd ban 4 ghe dau): nguoi thu n ngoi o seats[n]",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "position",
+              "facing_deg"
+            ],
+            "properties": {
+              "position": {
+                "$ref": "#/$defs/vec3"
+              },
+              "facing_deg": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "environment": {
+      "required": [
+        "bounds",
+        "spots",
+        "camera_points"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^env_"
+        },
+        "bounds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max"
+          ],
+          "properties": {
+            "min": {
+              "$ref": "#/$defs/vec3"
+            },
+            "max": {
+              "$ref": "#/$defs/vec3"
+            }
+          }
+        },
+        "interior": {
+          "type": "boolean"
+        },
+        "spots": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/spot"
+          }
+        },
+        "paths": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "points"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "points": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "$ref": "#/$defs/vec3"
+                }
+              },
+              "connects": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/local_id"
+                }
+              }
+            }
+          }
+        },
+        "camera_points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "position",
+              "look_at",
+              "shot"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "position": {
+                "$ref": "#/$defs/vec3"
+              },
+              "look_at": {
+                "$ref": "#/$defs/vec3"
+              },
+              "fov": {
+                "type": "number"
+              },
+              "shot": {
+                "enum": [
+                  "establishing",
+                  "wide",
+                  "medium",
+                  "close"
+                ]
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "prop_slots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "position"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "position": {
+                "$ref": "#/$defs/vec3"
+              },
+              "rotation_deg": {
+                "type": "number"
+              },
+              "accepts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "obstacles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "center",
+              "size"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "center": {
+                "$ref": "#/$defs/vec3"
+              },
+              "size": {
+                "$ref": "#/$defs/vec3"
+              },
+              "view_h": {
+                "type": "number",
+                "description": "V0.10: độ cao phần đặc chính (bỏ cột/biển mảnh) — camera dùng để biết có bị che không"
+              },
+              "poles": {
+                "type": "array",
+                "maxItems": 6,
+                "description": "V0.14: chi tiết mảnh đứng cao [x, z, y0, y1, bán kính] (cột biển, cột đèn) — camera tránh để không che mặt",
+                "items": {
+                  "type": "array",
+                  "minItems": 5,
+                  "maxItems": 5,
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "defaults": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "lighting": {
+              "type": "string",
+              "pattern": "^lgt_"
+            },
+            "ambient": {
+              "type": "string",
+              "pattern": "^amb_"
+            },
+            "time_of_day": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "morning",
+                  "noon",
+                  "afternoon",
+                  "evening",
+                  "night"
+                ]
+              }
+            }
+          }
+        },
+        "vram_mb_estimate": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "builder": {
+          "$ref": "#/$defs/set_builder"
+        },
+        "derived": {
+          "type": "boolean",
+          "description": "true = spots/camera_points/prop_slots/obstacles do Set Builder sinh ra từ layout (không sửa tay)"
+        },
+        "ambience": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^amb_"
+          },
+          "description": "V0.13: các lớp âm nền mặc định của bối cảnh (Audio Director tự phát)"
+        },
+        "surface": {
+          "enum": [
+            "tile",
+            "wood",
+            "grass",
+            "dirt",
+            "sand",
+            "snow"
+          ],
+          "description": "V0.13: mặt nền cho tiếng bước chân tự động"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "path"
+          ],
+          "not": {
+            "required": [
+              "builder"
+            ]
+          }
+        },
+        {
+          "required": [
+            "builder"
+          ],
+          "not": {
+            "required": [
+              "path"
+            ]
+          }
+        }
+      ]
+    },
+    "prop": {
+      "required": [
+        "size_m"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^prp_"
+        },
+        "size_m": {
+          "$ref": "#/$defs/vec3"
+        },
+        "grip_points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "hand",
+              "position"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "hand": {
+                "enum": [
+                  "left",
+                  "right",
+                  "both",
+                  "any"
+                ]
+              },
+              "position": {
+                "$ref": "#/$defs/vec3"
+              },
+              "rotation_deg": {
+                "$ref": "#/$defs/vec3"
+              }
+            }
+          }
+        },
+        "place_points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "position"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "position": {
+                "$ref": "#/$defs/vec3"
+              }
+            }
+          }
+        },
+        "interactions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "action"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/local_id"
+              },
+              "action": {
+                "type": "string",
+                "pattern": "^act_"
+              },
+              "sfx": {
+                "type": "string",
+                "pattern": "^sfx_"
+              }
+            }
+          }
+        },
+        "recolorable": {
+          "type": "boolean"
+        },
+        "builder": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "model"
+          ],
+          "properties": {
+            "model": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$",
+              "description": "Mẫu đồ vật dựng sẵn bằng code trong tool (V0.6)"
+            }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "speed_m_s"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "vehicle",
+                "animal"
+              ]
+            },
+            "speed_m_s": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 60
+            },
+            "class": {
+              "enum": [
+                "quadruped",
+                "bird",
+                "fish",
+                "insect"
+              ],
+              "description": "V0.15: lớp động vật → cách hành động"
+            },
+            "behaviors": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "eat",
+                  "sleep",
+                  "sit",
+                  "look",
+                  "startle",
+                  "flap",
+                  "fly",
+                  "swim",
+                  "rest"
+                ]
+              },
+              "description": "V0.15: hành vi dùng được trong sự kiện animal"
+            },
+            "fly_speed_m_s": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 60
+            },
+            "fly_height_m": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 50
+            },
+            "react_m": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20,
+              "description": "V0.15: người tới gần hơn khoảng này → con vật bỏ đi"
+            },
+            "flee": {
+              "enum": [
+                "fly",
+                "run",
+                "dart"
+              ]
+            }
+          },
+          "description": "Đồ vật tự di chuyển được bằng sự kiện prop_move (V0.7)"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "path"
+          ],
+          "not": {
+            "required": [
+              "builder"
+            ]
+          }
+        },
+        {
+          "required": [
+            "builder"
+          ],
+          "not": {
+            "required": [
+              "path"
+            ]
+          }
+        }
+      ]
+    },
+    "action": {
+      "required": [
+        "rig",
+        "loop",
+        "natural_duration"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^act_"
+        },
+        "rig": {
+          "const": "blocky_v1"
+        },
+        "category": {
+          "enum": [
+            "idle",
+            "locomotion",
+            "gesture",
+            "emote",
+            "interaction",
+            "pose",
+            "transition",
+            "conversation",
+            "daily",
+            "emotion"
+          ]
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "natural_duration": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 30
+        },
+        "root_motion": {
+          "type": "boolean"
+        },
+        "speed_m_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "interruptible": {
+          "type": "boolean",
+          "default": true
+        },
+        "blend_in": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "blend_out": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "requires": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "spot_kind": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "prop_tag": {
+              "type": "string"
+            }
+          }
+        },
+        "contact_events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "t",
+              "event"
+            ],
+            "properties": {
+              "t": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "vị trí trong 1 chu kỳ (0..1)"
+              },
+              "event": {
+                "enum": [
+                  "footstep_l",
+                  "footstep_r",
+                  "clap",
+                  "impact",
+                  "grab",
+                  "release",
+                  "sit_down",
+                  "stand_up",
+                  "land"
+                ]
+              },
+              "foley_tag": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "end_pose": {
+          "enum": [
+            "stand",
+            "sit",
+            "lie",
+            "same"
+          ]
+        },
+        "source": {
+          "enum": [
+            "procedural",
+            "keyframed",
+            "imported"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "full",
+            "upper"
+          ],
+          "description": "upper = chỉ thân trên, chồng được lên đi/ngồi (V0.8)"
+        }
+      }
+    },
+    "expression": {
+      "required": [
+        "face_systems"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^exp_"
+        },
+        "face_systems": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "texture_face_v1",
+              "block_face_v1",
+              "screen_face_v1"
+            ]
+          }
+        },
+        "params": {
+          "type": "object",
+          "description": "Tham số mặt: eye_scale, pupil_scale, lid, brow, mouth, blush, sweat, tears…"
+        },
+        "blend_time": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "body_hint": {
+          "type": "string",
+          "pattern": "^act_",
+          "description": "Động tác gợi ý đi kèm (không bắt buộc)"
+        }
+      }
+    },
+    "camera": {
+      "required": [
+        "shot_size",
+        "fov"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^cam_"
+        },
+        "shot_size": {
+          "enum": [
+            "establishing",
+            "extreme_wide",
+            "wide",
+            "full",
+            "medium",
+            "medium_close",
+            "close",
+            "extreme_close",
+            "two_shot",
+            "three_shot",
+            "over_shoulder",
+            "pov",
+            "birds_eye",
+            "worms_eye",
+            "tracking",
+            "follow",
+            "insert",
+            "object"
+          ]
+        },
+        "distance_factor": {
+          "type": "number",
+          "description": "Khoảng cách = distance_factor × 1.9 m (người) hoặc × kích thước đồ vật (insert/object)"
+        },
+        "height_ratio": {
+          "type": "number"
+        },
+        "look_ratio": {
+          "type": "number"
+        },
+        "fov": {
+          "type": "number",
+          "minimum": 15,
+          "maximum": 100
+        },
+        "requires_with": {
+          "type": "boolean"
+        },
+        "default_move": {
+          "enum": [
+            "static",
+            "locked",
+            "push_in",
+            "pull_out",
+            "dolly_in",
+            "dolly_out",
+            "orbit_left",
+            "orbit_right",
+            "pan_left",
+            "pan_right",
+            "tilt_up",
+            "tilt_down",
+            "crane_up",
+            "crane_down",
+            "track_left",
+            "track_right",
+            "pan_follow",
+            "handheld",
+            "punch_zoom",
+            "rack_focus",
+            "reveal"
+          ]
+        },
+        "dof": {
+          "type": "boolean"
+        },
+        "dist_m": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 60,
+          "description": "V0.12: khoảng cách cố định (m), thay cho distance_factor"
+        },
+        "height_m": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 30,
+          "description": "V0.12: độ cao máy cố định (m) so với chân target"
+        },
+        "roll_deg": {
+          "type": "number",
+          "minimum": -45,
+          "maximum": 45,
+          "description": "V0.12: nghiêng khung hình (dutch)"
+        },
+        "angle": {
+          "enum": [
+            "eye",
+            "low",
+            "high",
+            "top",
+            "worm"
+          ]
+        },
+        "move_amount": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 4
+        },
+        "requires_group": {
+          "type": "boolean"
+        }
+      }
+    },
+    "transition": {
+      "required": [
+        "kind",
+        "default_duration"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^trn_"
+        },
+        "kind": {
+          "enum": [
+            "cut",
+            "fade_in",
+            "fade_out",
+            "fade_black",
+            "fade_white",
+            "dissolve",
+            "slide",
+            "wipe",
+            "zoom",
+            "whip",
+            "blur",
+            "match_cut",
+            "flashback",
+            "dream",
+            "day_night",
+            "timelapse",
+            "iris",
+            "motion",
+            "dip_color",
+            "glitch"
+          ]
+        },
+        "default_duration": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "sfx": {
+          "type": "string",
+          "pattern": "^sfx_"
+        },
+        "dir": {
+          "enum": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "audio": {
+      "required": [
+        "path",
+        "duration",
+        "loudness_lufs"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^(sfx|amb|bgm)_"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0.01
+        },
+        "loudness_lufs": {
+          "type": "number",
+          "minimum": -70,
+          "maximum": 0,
+          "description": "Độ to trung bình (V0.13: ước lượng bằng RMS dBFS của file tự tổng hợp)"
+        },
+        "category": {
+          "type": "string"
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "loop_start": {
+          "type": "number"
+        },
+        "loop_end": {
+          "type": "number"
+        },
+        "mood": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bpm": {
+          "type": "number"
+        },
+        "intensity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "environments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/path"
+          },
+          "description": "Các file thay thế ngẫu nhiên (bước chân…)"
+        },
+        "peak_db": {
+          "type": "number",
+          "maximum": 0,
+          "description": "Đỉnh tín hiệu (dBFS), luôn < 0 để không méo"
+        },
+        "surface": {
+          "enum": [
+            "tile",
+            "wood",
+            "grass",
+            "dirt",
+            "sand",
+            "snow"
+          ],
+          "description": "Bước chân: loại mặt nền"
+        },
+        "env_tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Loại bối cảnh hợp với âm nền này"
+        }
+      }
+    },
+    "voice": {
+      "required": [
+        "adapter",
+        "adapter_voice_key",
+        "language"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^voc_"
+        },
+        "adapter": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "description": "Tên adapter trong Voice Adapter (vd folder_drop, tts_studio_vip)"
+        },
+        "adapter_voice_key": {
+          "type": "string",
+          "description": "Tên/ID giọng bên trong tool TTS"
+        },
+        "language": {
+          "type": "string"
+        },
+        "gender": {
+          "enum": [
+            "male",
+            "female",
+            "neutral"
+          ]
+        },
+        "age_group": {
+          "enum": [
+            "child",
+            "teen",
+            "adult",
+            "senior",
+            "robot"
+          ]
+        },
+        "sample": {
+          "$ref": "#/$defs/path"
+        },
+        "speed_default": {
+          "type": "number",
+          "minimum": 0.6,
+          "maximum": 1.5
+        }
+      }
+    },
+    "lighting": {
+      "required": [
+        "params"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^lgt_"
+        },
+        "params": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "sun_energy": {
+              "type": "number"
+            },
+            "sun_color": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "sun_pitch_deg": {
+              "type": "number"
+            },
+            "sun_yaw_deg": {
+              "type": "number"
+            },
+            "sky": {
+              "enum": [
+                "procedural",
+                "hdri",
+                "color"
+              ]
+            },
+            "sky_color": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "hdri": {
+              "$ref": "#/$defs/path"
+            },
+            "ambient_energy": {
+              "type": "number"
+            },
+            "fog_density": {
+              "type": "number"
+            },
+            "sdfgi": {
+              "type": "boolean"
+            },
+            "ssao": {
+              "type": "boolean"
+            },
+            "glow": {
+              "type": "boolean"
+            },
+            "tonemap": {
+              "enum": [
+                "filmic",
+                "aces",
+                "agx",
+                "linear"
+              ]
+            },
+            "exposure": {
+              "type": "number"
+            },
+            "ambient_color": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "sky_top": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "sky_horizon": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "fog_color": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "lamps": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "V0.11: độ sáng đèn đường/đèn trong nhà (0 tắt, 1 bật hẳn)"
+            },
+            "fill_energy": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.6
+            },
+            "rim_energy": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.4
+            },
+            "fill_pitch_deg": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "fill_yaw_deg": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360
+            },
+            "rim_pitch_deg": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "rim_yaw_deg": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360
+            },
+            "contrast": {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 1.3
+            },
+            "saturation": {
+              "type": "number",
+              "minimum": 0.65,
+              "maximum": 1.3
+            },
+            "brightness": {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 1.2
+            },
+            "white_point": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 4
+            },
+            "ao_radius": {
+              "type": "number",
+              "minimum": 0.15,
+              "maximum": 2
+            },
+            "ao_intensity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "ao_direct": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.5
+            },
+            "shadow_angle": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "fog_scale": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.5
+            },
+            "fog_energy": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 2
+            },
+            "rain_exposure": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.65
+            },
+            "rain_ambient": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.8
+            },
+            "fill_color": {
+              "$ref": "#/$defs/hex_color"
+            },
+            "rim_color": {
+              "$ref": "#/$defs/hex_color"
+            }
+          }
+        }
+      }
+    },
+    "weather": {
+      "required": [
+        "particles"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^wth_"
+        },
+        "particles": {
+          "enum": [
+            "none",
+            "rain",
+            "snow",
+            "leaves",
+            "dust"
+          ]
+        },
+        "intensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "ambient_add": {
+          "type": "string",
+          "pattern": "^amb_"
+        },
+        "cloud": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "wind": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "darken": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "fog_density": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.2
+        },
+        "lightning": {
+          "type": "boolean"
+        }
+      }
+    },
+    "overlay": {
+      "required": [
+        "kind",
+        "fields"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^ovl_"
+        },
+        "kind": {
+          "enum": [
+            "name_tag",
+            "location_tag",
+            "time_tag",
+            "mission_panel",
+            "system_panel",
+            "title",
+            "subtitle"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "text",
+              "subtext",
+              "buttons"
+            ]
+          }
+        },
+        "default_duration": {
+          "type": "number"
+        }
+      }
+    },
+    "set_builder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kit",
+        "layout"
+      ],
+      "properties": {
+        "kit": {
+          "enum": [
+            "school_v1",
+            "town_v1",
+            "home_v1",
+            "shop_v1",
+            "park_v1"
+          ]
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "layout": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "size"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "interior",
+                "exterior"
+              ]
+            },
+            "size": {
+              "$ref": "#/$defs/vec3"
+            },
+            "floor": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "material": {
+                  "enum": [
+                    "wood",
+                    "tile",
+                    "carpet",
+                    "concrete",
+                    "grass",
+                    "asphalt",
+                    "pavers",
+                    "checker",
+                    "sand",
+                    "dirt",
+                    "snow",
+                    "mud"
+                  ]
+                },
+                "color": {
+                  "$ref": "#/$defs/hex_color"
+                },
+                "color2": {
+                  "$ref": "#/$defs/hex_color"
+                }
+              }
+            },
+            "walls": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "north": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": {
+                      "enum": [
+                        "paint",
+                        "brick",
+                        "wood",
+                        "tile",
+                        "glass",
+                        "concrete",
+                        "none"
+                      ]
+                    },
+                    "color": {
+                      "$ref": "#/$defs/hex_color"
+                    },
+                    "openings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "kind",
+                          "offset",
+                          "width"
+                        ],
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "door",
+                              "window",
+                              "board",
+                              "arch"
+                            ]
+                          },
+                          "offset": {
+                            "type": "number",
+                            "description": "tâm lỗ, mét tính từ đầu tường (trái khi đứng trong phòng nhìn vào tường)"
+                          },
+                          "width": {
+                            "type": "number",
+                            "minimum": 0.3
+                          },
+                          "height": {
+                            "type": "number"
+                          },
+                          "sill": {
+                            "type": "number"
+                          },
+                          "walkthrough": {
+                            "type": "boolean",
+                            "description": "V0.16: di xuyen qua lo (ban cong) - vat can tuong bi cat"
+                          },
+                          "spot": {
+                            "$ref": "#/$defs/local_id"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "south": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": {
+                      "enum": [
+                        "paint",
+                        "brick",
+                        "wood",
+                        "tile",
+                        "glass",
+                        "concrete",
+                        "none"
+                      ]
+                    },
+                    "color": {
+                      "$ref": "#/$defs/hex_color"
+                    },
+                    "openings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "kind",
+                          "offset",
+                          "width"
+                        ],
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "door",
+                              "window",
+                              "board",
+                              "arch"
+                            ]
+                          },
+                          "offset": {
+                            "type": "number",
+                            "description": "tâm lỗ, mét tính từ đầu tường (trái khi đứng trong phòng nhìn vào tường)"
+                          },
+                          "width": {
+                            "type": "number",
+                            "minimum": 0.3
+                          },
+                          "height": {
+                            "type": "number"
+                          },
+                          "sill": {
+                            "type": "number"
+                          },
+                          "walkthrough": {
+                            "type": "boolean",
+                            "description": "V0.16: di xuyen qua lo (ban cong) - vat can tuong bi cat"
+                          },
+                          "spot": {
+                            "$ref": "#/$defs/local_id"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "east": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": {
+                      "enum": [
+                        "paint",
+                        "brick",
+                        "wood",
+                        "tile",
+                        "glass",
+                        "concrete",
+                        "none"
+                      ]
+                    },
+                    "color": {
+                      "$ref": "#/$defs/hex_color"
+                    },
+                    "openings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "kind",
+                          "offset",
+                          "width"
+                        ],
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "door",
+                              "window",
+                              "board",
+                              "arch"
+                            ]
+                          },
+                          "offset": {
+                            "type": "number",
+                            "description": "tâm lỗ, mét tính từ đầu tường (trái khi đứng trong phòng nhìn vào tường)"
+                          },
+                          "width": {
+                            "type": "number",
+                            "minimum": 0.3
+                          },
+                          "height": {
+                            "type": "number"
+                          },
+                          "sill": {
+                            "type": "number"
+                          },
+                          "walkthrough": {
+                            "type": "boolean",
+                            "description": "V0.16: di xuyen qua lo (ban cong) - vat can tuong bi cat"
+                          },
+                          "spot": {
+                            "$ref": "#/$defs/local_id"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "west": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": {
+                      "enum": [
+                        "paint",
+                        "brick",
+                        "wood",
+                        "tile",
+                        "glass",
+                        "concrete",
+                        "none"
+                      ]
+                    },
+                    "color": {
+                      "$ref": "#/$defs/hex_color"
+                    },
+                    "openings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "kind",
+                          "offset",
+                          "width"
+                        ],
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "door",
+                              "window",
+                              "board",
+                              "arch"
+                            ]
+                          },
+                          "offset": {
+                            "type": "number",
+                            "description": "tâm lỗ, mét tính từ đầu tường (trái khi đứng trong phòng nhìn vào tường)"
+                          },
+                          "width": {
+                            "type": "number",
+                            "minimum": 0.3
+                          },
+                          "height": {
+                            "type": "number"
+                          },
+                          "sill": {
+                            "type": "number"
+                          },
+                          "walkthrough": {
+                            "type": "boolean",
+                            "description": "V0.16: di xuyen qua lo (ban cong) - vat can tuong bi cat"
+                          },
+                          "spot": {
+                            "$ref": "#/$defs/local_id"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "ceiling": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "color": {
+                  "$ref": "#/$defs/hex_color"
+                },
+                "lights": {
+                  "enum": [
+                    "panel",
+                    "bulb",
+                    "none"
+                  ]
+                }
+              }
+            },
+            "street": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "axis": {
+                  "enum": [
+                    "x",
+                    "z"
+                  ]
+                },
+                "road_width": {
+                  "type": "number"
+                },
+                "sidewalk_width": {
+                  "type": "number"
+                },
+                "lanes": {
+                  "type": "integer"
+                },
+                "crosswalks": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "side",
+                  "pieces"
+                ],
+                "properties": {
+                  "side": {
+                    "enum": [
+                      "north",
+                      "south",
+                      "east",
+                      "west"
+                    ]
+                  },
+                  "pieces": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    }
+                  },
+                  "spacing": {
+                    "type": "number"
+                  },
+                  "setback": {
+                    "type": "number"
+                  },
+                  "start": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "piece"
+                ],
+                "properties": {
+                  "piece": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_]*$"
+                  },
+                  "position": {
+                    "$ref": "#/$defs/vec3"
+                  },
+                  "rotation_deg": {
+                    "type": "number"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/hex_color"
+                  },
+                  "scale": {
+                    "type": "number"
+                  },
+                  "grid": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "rows",
+                      "cols",
+                      "origin",
+                      "spacing"
+                    ],
+                    "properties": {
+                      "rows": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "cols": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "origin": {
+                        "$ref": "#/$defs/vec3"
+                      },
+                      "spacing": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "minItems": 2,
+                        "maxItems": 2
+                      }
+                    }
+                  },
+                  "spot": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_{}:]*$",
+                    "description": "mẫu tên spot, vd desk_{n:02}"
+                  },
+                  "slot": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_{}:]*$"
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "text": {
+                    "type": "string",
+                    "maxLength": 120,
+                    "description": "Chữ trên biển/bảng (chỉ là dữ liệu hiển thị). Nhiều khung ảnh: ngăn bằng |"
+                  }
+                }
+              }
+            },
+            "extra_spots": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/spot"
+              }
+            },
+            "extra_camera_points": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "extend_bounds": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "V0.16: mo rong bien phong noi that ra ngoai tuong (ban cong) - [x, z]",
+              "properties": {
+                "min": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "max": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              }
+            },
+            "drop_camera_points": {
+              "type": "array",
+              "description": "V0.16: bo camera tu dong theo id (vd establishing_back khi bi day hang ghe che)",
+              "items": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "paths": {
+              "type": "array",
+              "description": "Đường đi Set Builder tự tính (A* tránh vật cản) giữa hai spot",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "from",
+                  "to"
+                ],
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/local_id"
+                  },
+                  "from": {
+                    "$ref": "#/$defs/local_id"
+                  },
+                  "to": {
+                    "$ref": "#/$defs/local_id"
+                  }
+                }
+              }
+            },
+            "areas": {
+              "type": "array",
+              "description": "Vùng mặt đất ngoài trời (V0.6)",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "material",
+                  "center"
+                ],
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/local_id"
+                  },
+                  "material": {
+                    "enum": [
+                      "pavers",
+                      "grass",
+                      "sand",
+                      "water",
+                      "court",
+                      "path",
+                      "asphalt",
+                      "dirt",
+                      "stone"
+                    ]
+                  },
+                  "shape": {
+                    "enum": [
+                      "rect",
+                      "circle"
+                    ]
+                  },
+                  "center": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "size": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "radius": {
+                    "type": "number",
+                    "minimum": 0.1
+                  },
+                  "rotation_deg": {
+                    "type": "number"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/hex_color"
+                  },
+                  "layer": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 5
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "vfx": {
+      "required": [
+        "kind",
+        "layer"
+      ],
+      "properties": {
+        "id": {
+          "pattern": "^vfx_"
+        },
+        "kind": {
+          "enum": [
+            "thought_bubble",
+            "speech_bubble",
+            "question",
+            "exclaim",
+            "idea",
+            "heart",
+            "sweat",
+            "tears",
+            "surprise",
+            "speed_lines",
+            "direction_line",
+            "arrow",
+            "highlight",
+            "sparkle",
+            "zzz",
+            "anger",
+            "text_3d",
+            "flashback",
+            "imagination",
+            "text_overlay",
+            "countdown",
+            "progress_bar",
+            "chart",
+            "money",
+            "phone_screen",
+            "computer_screen"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "world",
+            "screen",
+            "hud"
+          ],
+          "description": "world = vật thể 3D trong cảnh gắn với target; screen = lọc màu cả khung hình; hud = đồ họa 2D trên màn hình"
+        },
+        "default_duration": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 30
+        },
+        "needs_target": {
+          "type": "boolean"
+        },
+        "needs_to": {
+          "type": "boolean"
+        },
+        "needs_text": {
+          "type": "boolean"
+        },
+        "needs_values": {
+          "type": "boolean"
+        },
+        "needs_lines": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

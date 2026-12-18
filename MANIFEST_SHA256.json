@@ -1,0 +1,1605 @@
+{
+ "package": "BlockStory3D_RC30_20261215",
+ "files": [
+  {
+   "path": "00_BAO_CAO_RC30.md",
+   "sha256": "5614e54c51bdc2270ce6d13fffb039e5b2be32fbc906432ef347b54e722de2da"
+  },
+  {
+   "path": "01_ENGINE_RC30/HUONG_DAN.txt",
+   "sha256": "1241b3a2886152abe0c5d736bbcc5d3560888accdb5f48e65b0de6e78a6d02cf"
+  },
+  {
+   "path": "01_ENGINE_RC30/manifest.json",
+   "sha256": "b4d82a7a232c109595215f8cb4b8849c650d19cbc338d7e11278c6540ea7786a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/00_BAO_CAO_RC30.md",
+   "sha256": "5614e54c51bdc2270ce6d13fffb039e5b2be32fbc906432ef347b54e722de2da"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/LICENSE.txt",
+   "sha256": "2e3f0c381a0c2543c21da56c67a5c59303e141a92746eb43f5ae18405ee66d55"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/canned_food.png",
+   "sha256": "382ea191e82d71a08b085490e938a8b5ed6b210c93b5b3aa1f5468e0893db97f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/cereal_box.png",
+   "sha256": "0ce5a82abe1a75684b6914d6de211b8337845f056639a93b59316f6465ad5370"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/chips_bag.png",
+   "sha256": "38a97c46e1603bac4ec785e8f2960398d2ee896d891cfc424a3a2b23ffcbd20c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/cookie_box.png",
+   "sha256": "0ba710ac68c83cfa1a4e61885021c9fec0ff21d1c62dc96dc3d9baa548267387"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/instant_noodles.png",
+   "sha256": "25b8902eae195cc3dbe22b81afabd9b726a2c16779a831eeecfb24251de90342"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/juice_bottle.png",
+   "sha256": "598eece16d82caa583539aae4ac7f037bacfdb8368cb553133cbfff212981e0c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/milk_carton.png",
+   "sha256": "09d1c44a198ba3119866c15e755d23e79570df1a4a5880728fdcb78ab7587ae1"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/art/packaging/water_bottle.png",
+   "sha256": "33438ebeef7d3c239710b9f43c6203964769508e854c4e6431fb2c57349b99b4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/blender/.gdignore",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/blender/bs_convert.py",
+   "sha256": "5ae42fa77af3633149aec565c92b6f5d696b4f9f18c62c97c596b940336f2220"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/brand/blockstory.ico",
+   "sha256": "2d502014e3f5393b6a466a6a46c8b77bfb2509a5238c664a31e2d9423dc7ca8b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/brand/logo_1024.png",
+   "sha256": "742243292b4f7e3604081b1a7de0f276d2d58298333808a9a66438b99abf609e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/brand/logo_256.png",
+   "sha256": "e748616c9961e6938e44aa4c94bbf1f13a3af67809d8bc186c8ae1307e4c9a43"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/brand/splash.png",
+   "sha256": "bf1faeb1bc93ebabad7f0d95aba5ec077250dcf0c2c288e54292b4e986a4e810"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/export_presets.cfg",
+   "sha256": "3194dc3b89ab30caa4c4b5ac1c80849ea209d1cffb8f6a94f7be088fe5cf7d07"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/integrations/README.md",
+   "sha256": "d11b25725ce184563328db19ecd1833334b5b3966b22da3582bb4aafbe616677"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/integrations/batch_setup.py",
+   "sha256": "60de974cbf14416a55ba7b578ae6f55a37cf40da60e21fd321387ff2012257e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/integrations/blender_bvh_probe.py",
+   "sha256": "a679b4e212361da2fb2e14f1805327e2d878c253c8f55593b8c5b5fed6b61c22"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/integrations/fcl_audit.py",
+   "sha256": "bb31da47d1eb3009038896407c5bb564b436e7846d3041665815757228c3cb16"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/integrations/jolt_probe.gd.txt",
+   "sha256": "de4497d0f481ea8bb91a7719e2c4982c55551aab86f5556a6d69a4d23b635831"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/integrations/mink_probe.py",
+   "sha256": "4228720832d8d4d8ab5c1d5541d16dd22f376c27a6f51068e6331aef2a1ff50a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/motion/upper_body_clips.json",
+   "sha256": "d3db74ca4dab98e4bf311b380b4ed275e1c5e1769d680cb608303e6210e77119"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/cast_horror_rc29/pack.json",
+   "sha256": "e0d721115696187ef201a28f81b3934974f5a9a430fa6006351396365ad3aa82"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/cast_rc23/pack.json",
+   "sha256": "8b14fe4caa47ddc1bacf3649f825ae0a3f9cc388538345c91a1209e56c8a3c64"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/city_rc26/pack.json",
+   "sha256": "f8ecc7e71026817b0100611044bfff0360e2d33ab0580df442d50c9a48cc140b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_classroom_01.wav",
+   "sha256": "8fae40f393259877b2f9c96ab417fbaa48cb594adb09969473d168c63d27f8c9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_construction_01.wav",
+   "sha256": "b7c7f0b535b447c72fa8a936c7b3c5d2212f37d1faed6cb4682a2358a5f1e951"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_cooking_01.wav",
+   "sha256": "36f38c55db4cdeb9430f9c663dca080ca08a4be661a914f9aeff3c001f05fe9f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_crowd_01.wav",
+   "sha256": "958080afb9b18866a4927dcc4f6db414bc541d641f0f1efbf30846e69c053808"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_engine_idle_01.wav",
+   "sha256": "355ad8b3af50d108bffd3f0fe310e2516fa11089dbdfe0bd4a10e81fcfe345a8"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_hospital_01.wav",
+   "sha256": "049f824682ed9a981f2dd3e9d76d10b2d991ac9de393a4888d2bd24bdf443306"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_market_01.wav",
+   "sha256": "ee1196adc9beda85b5bef66563579fc18782d9eebc004bae5fc6081a7da2f4d6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_pedestrians_01.wav",
+   "sha256": "86bb4fc1c490f02b8b6adee7d888415f572244839e924d35b103599406cdb8f7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_restaurant_01.wav",
+   "sha256": "05e9de262d1c8908b3631bbf4cfb4e3ff15552cc7cb71bf8014389166ff206db"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_room_tone_01.wav",
+   "sha256": "a2c49811c4a38e5e4ec276f0752acad16bcd276d947db6d46d28780052ec2fc5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_school_01.wav",
+   "sha256": "916c1624d746c3dec0701fe760df464dae04cec86a3ef71b3d5f37521d2a7396"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/amb_street_day_01.wav",
+   "sha256": "5cb681476cbec7ce77493676ac3c5286085f334fb80162668d541530c5d329ea"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_airplane_pass_01.wav",
+   "sha256": "980d1f70b143c72a48b3f003bce7fc7e9e5e8463756cca29af0eb7baf7060f55"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_bus_pass_01.wav",
+   "sha256": "7ea9625b59fd607240eb588f4d79e78eb6facc74bb48a4f384eff8f6496469e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_car_horn_01.wav",
+   "sha256": "d10671d6019e5eeed3afc39ad16c31d80a2fe0a8fdccbe3dafccb099a16bdcbc"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_car_pass_01.wav",
+   "sha256": "5b5627936cddbe9722c1179c95cc8edd8893f0c2993b5bad81cb9aad902c42fc"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_motorbike_pass_01.wav",
+   "sha256": "75ba91d2d34922a4b1a5a1bc28e007d360252ef10e8247443f4d5ff0b9e45ae0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_school_bell_01.wav",
+   "sha256": "cd90ecf89ab2e593bc1a0d169c75d8791a069df1ac1337949ad2292adf39a905"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_train_pass_01.wav",
+   "sha256": "d6f1774c7f7c57b376d704d1aa34de96c1ecc9ba6bd6fde18a9dff2d063992ee"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/city/sfx_truck_pass_01.wav",
+   "sha256": "7801dfb3581b652bd10f65027a3bd698a9ae2d138e6a7b43951eaf0ae2375a65"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_bag_open_01.wav",
+   "sha256": "408506f45cefbd49bd0f93560b82aebad1e591d892695ddf79219b76f54e2f32"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_ball_bounce_01.wav",
+   "sha256": "968cf70d68262033ddef565fa9a4adc1a50d571dc79dc60316518c98f9db7400"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_ball_kick_01.wav",
+   "sha256": "917d40a5a95feb6d675309238a9af4671da9983476afa04e9ae7fa9c7b5e85f2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_barcode_beep_01.wav",
+   "sha256": "09be913be74d323ccf1d636820c46d2b85e18c6e7584a26f933205aba3696f98"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_bicycle_01.wav",
+   "sha256": "d9c34cefad99727ae1f6e2bd3437d2a086fd956c0a2bd1f0293d10dfa6dc4933"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_bicycle_bell_01.wav",
+   "sha256": "f0dd668c305915a7a65eb5b792adddb291d13f79536251129e76482baf261bf8"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_book_drop_01.wav",
+   "sha256": "92115d8d3b10929a90a7e07f4aedfa0e5885814fb7cf9ca0dcd3afa8dfdd0007"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_bottle_open_01.wav",
+   "sha256": "fe21e6124e6c9bffd2728478db5de1afa77bc4bd702307a9cab411be57be3fb9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_box_open_01.wav",
+   "sha256": "ded8715393d34b7fe187c71a8a2df1b2311170a0a0544bb7e0f7ad9df03078d9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_cash_register_01.wav",
+   "sha256": "7b33ee75fd8c17b7571c2660b5d71cfadd418edf9629d76420f7dfd7b429fd5e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_chair_01.wav",
+   "sha256": "23891c4899520ebbc491c14788216120ff898c16242aa5ffb8ce227ff95d6a22"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_door_close_01.wav",
+   "sha256": "199e3f2fb8c84f99e3786c92e59924850ff2d151012d13786934bbfa424e40c1"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_door_open_01.wav",
+   "sha256": "e487f1a2105a5290c67f4c660ee720d357d74b80bb64130febb0e9b81e21ac42"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_eating_01.wav",
+   "sha256": "8e79a97f4cb19208ea157e21a31ddc12bf447a26180339f59e264c32e6bdec2b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_footstep_shoe_01.wav",
+   "sha256": "b4821e55aa9bef61c9c7c6e34469c587a439c5d147a4d0197c34d1ef14e8b9c5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_keyboard_01.wav",
+   "sha256": "b341e0ab1fb21689caae2c76caea1a2d3c1f95628ef9586d25a1454a5ee02568"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_notification_01.wav",
+   "sha256": "40cf05088581fe22da91cb4f608a058efa6ac373073423b221fe982551f30a34"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_object_drop_01.wav",
+   "sha256": "601a13f840a413ec0f884adacf25d3239260746cd9f57cd3cc35976db01e4810"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_paper_01.wav",
+   "sha256": "fecd48342e0d2d215c882d1ed5d251c5f79e0738e09d73ac6ff6e754c6efce4a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_phone_ring_01.wav",
+   "sha256": "2d95fffbfa674a3a574b4ad1c121b0568a4f2e0701da1b31dbb8e7b755ef6b54"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_pour_water_01.wav",
+   "sha256": "8fb282e47f5a1e632d9bf98a1bab48a31f07205ee5e4671e5cb7e329e6086219"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_rc13_ball_land_01.wav",
+   "sha256": "f7f86b52463e3c607b32009d3dce578d63980b5abd491a461ad8900e9f737bbd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_rc13_plastic_grip_01.wav",
+   "sha256": "f08e0854c05bb4880db2eab2921540baec76abf89eed64d4007adf6d9bc386c1"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_rc13_plastic_set_01.wav",
+   "sha256": "b95fd8e24378358d7265cd1ed3c1358d6b6bfde10f3e259587e24cf047158d93"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_run_step_01.wav",
+   "sha256": "698ee25b06eba45b691b6ce4016f69be1753ff9107dcc41adf75afad13751fca"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_sit_down_01.wav",
+   "sha256": "6a0e3c1c44de99ad60f5d630a294d7ed6d3a19eefb5f5da967157eef337bb9c6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_step_dirt_01.wav",
+   "sha256": "8846bba4fb31d30d6fb903d6f3d7465bda1049b8aa725e8ecc16ddbae84de28b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_step_grass_01.wav",
+   "sha256": "395062344544df946d519a1ebc3eaa5d4e3f466d2c0a754d017db826ee1315fb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_step_sand_01.wav",
+   "sha256": "00663114c6b0ce4a3d794b8e33cce69e838e10bb02acc4887299006d19e2fe9d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_step_snow_01.wav",
+   "sha256": "f679b742dc5cf2a58f8c790d2b06f6534b4c5e7607919c7526c51fd5305b2d47"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_step_tile_01.wav",
+   "sha256": "e9e92c4e20de88d06f80fb754c6d273262031a949ea3ac064d7aed0b0e40c383"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/foley/sfx_step_wood_01.wav",
+   "sha256": "60c06f241c69d67470f405d0d441f671543540a8cbb2704c2fb1ce95ca639ec6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_adventure_01.wav",
+   "sha256": "a590f5c4605d8f44b568953d80a4659381d9519c3f1e9730ffb8729d3177aa24"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_daily_life_01.wav",
+   "sha256": "75d6f5494cd8e2548c91f2b417113b637cd2c255c680f80295536999b8b31498"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_defeat_01.wav",
+   "sha256": "7e91cb83eaea9dc82eb2162fd319043070bd9c0bd09f6567a188bd3871a7b607"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_happy_01.wav",
+   "sha256": "15974e1543adc70c6936163e239fec9f4a220e9320ae628bf48eb0f6ba80d84a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_horror_01.wav",
+   "sha256": "55e894e517f4ad64879d7c90e7eb008f3bc47bbfdcc7617a789cf5a57f223910"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_light_comedy_01.wav",
+   "sha256": "c6f4c348a4605813192bf8613dae8f7e335ad0406241c1453185741636c570e5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_mystery_01.wav",
+   "sha256": "980bf86ddfcfcf751b051977e7ef0c6da36265fdb32655ceb5d9f502536d341c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_romantic_01.wav",
+   "sha256": "46a8f536a8ecc934ba51b2d3e4cd30a188539b15545acc1e7243e05158be738c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_sad_01.wav",
+   "sha256": "c7de521d43f65f4a728c7d1322fd967b4e4bc7c61cf4c3d46f10d5094c0936b4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_suspense_01.wav",
+   "sha256": "6e587a66f1a617665696ec6025454fef7b1fe214f6107e7b49d477e5c3cbbeb1"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_tension_01.wav",
+   "sha256": "d77d78dbe4fc6f656efa50b0fefb75bed616d4e25ba30d0e3d8c0a9c79ab0d4b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_touching_01.wav",
+   "sha256": "97130cb4398bfba4aef8c18a10264a79051a442ca39a730c40ec0710207be4aa"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/music/bgm_victory_01.wav",
+   "sha256": "c2bd7ae5f3795d061cefbb329de5ff28597fd73f7fd42bd8b4135a5405f33a9e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_birds_01.wav",
+   "sha256": "2fa99e1b4557b7d41a32dd1e3087ab378f8d79d46835edad737ef1ae5199d70d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_fire_01.wav",
+   "sha256": "68b1274f73d130edf2bbba691cdabea7396e2d775c07840d2e357b223470b56c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_insects_01.wav",
+   "sha256": "782852e8a33b6cbc984bfbfbd50090ddb33ea447bb530e148fc3cebbc688102e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_leaves_01.wav",
+   "sha256": "e00563b3edf19904be8bceaf0e05a188ee8c5ee2bf4b08ab64ad402a7f61c72b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_rain_heavy_01.wav",
+   "sha256": "289bb3e9709518127211261a29ee6e2d4e7e00cfd870d15fc16829218b353a90"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_rain_light_01.wav",
+   "sha256": "07e1b4fdcd8e69283bab162e5a79b95c63919c37ddf1f0460a13fbb0744003c4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_sea_waves_01.wav",
+   "sha256": "c3e0b7f26e6939808fcfab355f7506511e8f833ec6cd17ac48b5f530bef3c070"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_stream_01.wav",
+   "sha256": "319a26c7e0deb6b426aa70c84d4e2d4c0abf3e1f487aa8c9b9b71b5c91b80bc0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_wind_light_01.wav",
+   "sha256": "eec424c655ea2e4a9ae430fe427c2796c15bfcddfeb1ca2362278a3a539381b0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/amb_wind_strong_01.wav",
+   "sha256": "ca9ccf14debf1a92a02143002389df815932e3bf71f47c9e4731c0b57730b2e4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/sfx_cat_meow_01.wav",
+   "sha256": "1418425357291dbe2c6bb1c962d2e45cda0e143cec7c4dad7afec2471beef618"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/sfx_dog_bark_01.wav",
+   "sha256": "96ce4b8f3a574a225b93d2cfd28575550b5ab2a931852bca065209eddcaac981"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/sfx_rooster_01.wav",
+   "sha256": "a86af55d311c6b6060fbbd93fdf217151ee131a174aba89077750a11f24edef0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/nature/sfx_thunder_01.wav",
+   "sha256": "2565b19034e227c2e52f2bcc5029f4a48555daa966e3ed764380f2730a5a9c0f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_comedy_hit_01.wav",
+   "sha256": "e91ae246aee9dddf4eaa9348db82998269e410dceba2a75651f90206f294f12a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_failure_01.wav",
+   "sha256": "27383f2c361946bff3c726016ccddb7482e06e89a7a8f3652e442c290b7a5c15"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_impact_01.wav",
+   "sha256": "a31a21dc2e486ceb2bed07bd5a604726c7f8237572c2d39ba3789b6a0884aebd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_pop_01.wav",
+   "sha256": "3dc9d3bc186c79b35b96f5ec98f0a482dddd9040f3ace27998601c9e51850dd9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_reveal_01.wav",
+   "sha256": "28643feb2d495bfa7cc56c0585f5706c3fd48ea434a8032897dee26f42e0ca65"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_success_01.wav",
+   "sha256": "6a480824e8a1e756b7ca4b8efcc019a77989b06b8eb506ca1f06cefcb624d88f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_suspense_hit_01.wav",
+   "sha256": "c1c80f8bcf7648cbd5981df51ed41e1e0833f4306c8aa9617e11035b3b11ea67"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_transition_01.wav",
+   "sha256": "5edb7d28b8a0ba09599382608b27c22f00d4f6dbde8c850f0c3934bb8feed64f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/audio/stinger/sfx_whoosh_01.wav",
+   "sha256": "dec302c081838025864dafa63f4abeca074dd4198e491bdc0d276030429ad9f4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/core_acceptance/pack.json",
+   "sha256": "589f6e72ab70e563125fceef77bd165b098c493bd968e3b253f3da063aa79057"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/amb_horror_drone_01.wav",
+   "sha256": "114e88d24afa3eed99dbc013a312de75b036dcc953edce094e6f7392ea0f59d5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/bgm_creepy_lullaby_01.wav",
+   "sha256": "a2583326dd0d22bfd4e05d753c35497a940dbddae3b88e2b068cd83df4d0f0da"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/bgm_dread_01.wav",
+   "sha256": "3a8f18fa0646b0d6a3620453811791adb6cd18c9890903841bcb554e138e00fb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_bell_toll_01.wav",
+   "sha256": "df8f1604fbc547e9ea34e635a2c5323238a7474742da09ec4f786f4c0305571f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_clock_tick_01.wav",
+   "sha256": "fcb14840b6908807009b0633dead080828c37398fded3b228855998217c3b3fa"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_distant_wail_01.wav",
+   "sha256": "b13e235ee6a447c4c8b4b3f5fc1875eeca67c96afdb7e00e814936b352ee70ef"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_door_creak_01.wav",
+   "sha256": "a33d7c8746b72253e2d42396e0bb10bc25a42c7a0ef42ecefb3abe4915c11925"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_heartbeat_01.wav",
+   "sha256": "29f985f1e1275c843466e54bd199d7d51b06d620453d98a528430b0aa7a02b3e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_horror_stinger_01.wav",
+   "sha256": "06157a6233e0bdec718cbe320ab47fd41f9a341e0b2968f3a83558864f1021c6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_music_box_01.wav",
+   "sha256": "f5de53618f2da02a6a76d89b7813f0d0ac6a70e1114a88bbb495c5f2e2c011f6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/audio/sfx_whisper_01.wav",
+   "sha256": "42c2d2adb16d1fb8d88b17917794800778bc3dbeb8425f6b525f9062e2c02c61"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/horror_rc29/pack.json",
+   "sha256": "4e87daa9813e02ee432c26bdcc1164586a1a0925f054d26d30c1397ed1a44547"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/oldtown_rc29/pack.json",
+   "sha256": "0379ca4461c0403bc94e64c2aae11d8338fd68837f192a820ccd3f06c29f85e5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/EXCLUDED_CLIPS.json",
+   "sha256": "081d7c4e56ba11e6c2e93028c5725b640e6fc717a88fb5aa42e70bbf8deb7741"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/LICENSE_QUATERNIUS_CC0.txt",
+   "sha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_crouch_fwd_loop.json",
+   "sha256": "d9b73e71fea6d37d49f83dcbc9afeef161020bfc4e197dd14c3efdfd22da52cb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_crouch_idle_loop.json",
+   "sha256": "c73bab7ef449de19340542c80e9001b777deb8bfd55432438c33655d32e89367"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_dance_loop.json",
+   "sha256": "fdcec1b53045d730b9173bc7b9c596de22fb567076ca60a80d882586ce26f52b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_driving_loop.json",
+   "sha256": "98b660e1e3f121bc2adb6ffd8448c4c7b1f3f3b65862ca4ee3cc317173881be3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_fixing_kneeling.json",
+   "sha256": "eaeead86e0403c4deb077e7ab6937afacca6b6db8510bc9e32f39b72ae434941"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_hit_chest.json",
+   "sha256": "850a9f1ead10f20ac4d602d3dcd50e2b6ed88e39851586a1160164035c78b394"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_hit_head.json",
+   "sha256": "0daf6daba1727ef9344029367ecdaa167dcf007eab2a12331b3c9c869f256823"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_idle_loop.json",
+   "sha256": "53324fdd82de731e4fa3c3ac5b7f3ed3e5ed464521fd4156febccd222df82921"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_idle_talking_loop.json",
+   "sha256": "a294f359bbaccbadf90332332d72f360e80fb03c49557df05ea145b7f97f6baf"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_idle_torch_loop.json",
+   "sha256": "d0f4fd0929f7d8279e088030551d0685ab92f78308d96cdd3e07b9a5574844cd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_interact.json",
+   "sha256": "4d6bd335016464dcecab21e626502d9965dad9e9ba5e39b8bde6afb9f0e70752"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_jog_fwd_loop.json",
+   "sha256": "895a7e1d6c3237b5d836d1c2773980bda1193d6deb32150504ac03a15bb942fa"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_jump_land.json",
+   "sha256": "e97d502c570302566396458ddb3eb4613fe1a717b96785d53b90252949fab87e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_jump_loop.json",
+   "sha256": "61bc3da960933c5da48e827a16bd41dfa778a75ffca4c935019650fb853c7ce9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pickup_table.json",
+   "sha256": "14e97a35b0d03ab09f00889bd085dd23858999d3dd308f080f21b36d374ac0ee"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pistol_aim_down.json",
+   "sha256": "ee4d1f0109ec1aa034d054b110e2cab2a3092464a5e1b610558f24c598c8a417"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pistol_aim_neutral.json",
+   "sha256": "225a111e2b62b1a3e067b570305a318d459c2cc1dfe5b157f502aa305f3d2d02"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pistol_aim_up.json",
+   "sha256": "ee91351213badf1cedbeb2c061042f6ad297f879804dd9264c60f8c75fefd783"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pistol_idle_loop.json",
+   "sha256": "ceb548851e108ed7feeaedd6bb49c5abea00414b935ee3bc371d1433d321d039"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pistol_reload.json",
+   "sha256": "a3abc6576e723f703d62e96ca174400b2e7c22526a8719a374e82edee71df162"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_pistol_shoot.json",
+   "sha256": "c992001fedb77678b4c524939a34bb1210d363e19deeed2557b40d9c881f9e43"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_punch_cross.json",
+   "sha256": "10beb84d6689dc9fbdedb6f8d9958d4e584d513edba890ec63a51ad0fa3fbd22"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_punch_jab.json",
+   "sha256": "b1221f23740bc40c61363e77d20f84e2b765e6d677cea0fdc61fbc92596181e6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_push_loop.json",
+   "sha256": "b4c9260bbfd411cd6b1ddb7f17c3b41ec644f61988269d20023c8522426123f5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sitting_enter.json",
+   "sha256": "a207987b883ea190eea0918eb8343ac25e3cde245f7c7b38b594254a7905cb97"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sitting_exit.json",
+   "sha256": "dec4b63ceed19228a20279dffde004c2562b8bd1ec6251366d7f4c840f5b5bd2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sitting_idle_loop.json",
+   "sha256": "6f042650672f6a6855ac05bf8476fb92a6f6db11c463d442c82a7f91c40d37ab"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sitting_talking_loop.json",
+   "sha256": "4710caf0853bb4885b4e25ca044f0ddcb395fe2bc8c4b94be6b8e6fc86877f13"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_spell_simple_enter.json",
+   "sha256": "d8057d080262c71ef3ab3cbfebc2b422d2dcfbc286dd496ba2b698d3d255b6bb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_spell_simple_exit.json",
+   "sha256": "46a8e2248a54b45e8b9078c92bcfd299dbe81e5134a8f8f9d5e4ba981e6ee5ba"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_spell_simple_idle_loop.json",
+   "sha256": "9fcd9536c345856b8209d11389a0572e1675eecc8627d39e2f5b11092c044b51"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_spell_simple_shoot.json",
+   "sha256": "2af15ad4c20f5390034c689c3684ddbbe4347dbb2a9b475bb167cad2bc9488e5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sprint_loop.json",
+   "sha256": "444df4c3d5c17f8d816c6b099f7e44c244ee9b115657953db5f97d0ee7a4c73c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_swim_fwd_loop.json",
+   "sha256": "bc79784479ab4972705819384377559a7e31ae42bde71dfbf88e5c54249413ee"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_swim_idle_loop.json",
+   "sha256": "bf12ecbeaaa5149a8aa17e0e22779c193190e1c05163d29d629e409bf26eefe0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sword_attack.json",
+   "sha256": "2350e6da4b724ff6e56a356ce4b5343d24f116be083ba5493df7ebd2cc1aadd5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_sword_idle.json",
+   "sha256": "8f1bc048f15f9ec012c95f47669aa88ab63b1f5b16db7949735dd12c33f1ce77"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_walk_formal_loop.json",
+   "sha256": "2fe162169915d322680a955b13b7746f922fd7e85a0771f697d67de1713e1f4d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual1_walk_loop.json",
+   "sha256": "20e8767605cd9b02641223ddd13b6cc3b5ebbcacdaf0a2d714361b4482bcaaaa"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_chest_open.json",
+   "sha256": "2105eedc67f1ec0d2a8f8fa587c117ddfee61fbfe0d69aac72aaac611894a838"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_climbup_1m.json",
+   "sha256": "f1cf77bedad5b8941a9fb74137b76a0d2e0baef1ee9f379e607de8ba61accfbf"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_consume.json",
+   "sha256": "29f2450ad9a328cb8168ed0517c6652fc7c5830ecb6288624caa29261f6c8943"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_farm_harvest.json",
+   "sha256": "978323e4fad1f9408e468fcb2415b80d649295de4f03f2ab21b63febbfa126ef"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_farm_plantseed.json",
+   "sha256": "9a6915497753045c77e64c66a2ae362ea87a6d0eef88b362d9241ff65a84b51b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_farm_watering.json",
+   "sha256": "056c6a0420a34994ab86f8fed29ba04582dc29a37f94307bfb1feb0c87d1127d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_foldarms_loop.json",
+   "sha256": "565cc4be72040938017a012a7e40959dec9926d658733ee433be5828e6a57ef0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_lantern_loop.json",
+   "sha256": "8e83b489d81100076d17592198b0685d26da58247cafe98a451d57fb0b081fcb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_no_loop.json",
+   "sha256": "db2b95d6093ca362213a288fa3be2387419dd7a4ffe847212fd2272a7663e460"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_rail_call.json",
+   "sha256": "1b606530d3f10d8871c8a942ec29a2f2233e1df3ba3ec3abf87dc08c43a95b58"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_rail_loop.json",
+   "sha256": "4a525f0ca588ba1d4ee309404099762d32a1b089b31111897d204b88fa8f8c7f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_shield_break.json",
+   "sha256": "fcbaea163fdfa246d6e1aebc15def31ea755eb735c0a918fdbc1f77676bfcb2d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_shield_loop.json",
+   "sha256": "46929840b4d047a7e1150807073364ad85f1282ccaee2ac5b1ada2d0bf0d0656"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_idle_talkingphone_loop.json",
+   "sha256": "11d4f449d73fbf6bc72528ca986e5f81da17e3f78856560e968947baf68df33e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_melee_hook.json",
+   "sha256": "f76ae5447cc42680d3a64bc1735802a2a9d7ea46ab684d9d12569f8ed5b72a13"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_melee_hook_rec.json",
+   "sha256": "79c1de84ce9ef1c64b66dbbfd2d896284fa87594a254c0c022b9ee9de0ed5ae7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_ninjajump_idle_loop.json",
+   "sha256": "4d327528fc6847e93a728bce95b60bb00aeec6fc1de41028200bbe896f67514b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_ninjajump_land.json",
+   "sha256": "01ebec1184abd0367e240ac9609ee6e9dfc25f5e6e2daa4beb0ac0b0f979916b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_overhandthrow.json",
+   "sha256": "6f9c9f69158ff47d1dd0fe3b4ea045676cb9b3b272cecac2c8d8037e16eb0489"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_shield_dash.json",
+   "sha256": "db078723d4bd456e918b0eeaba1692cfe791d99b3812b07fe93c238cd00c276c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_shield_oneshot.json",
+   "sha256": "7dcb677fe3b1780caefabb042830dbdb56529aac39193e82d1243216b0f8dfa7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_slide_exit.json",
+   "sha256": "0d6b3506b7eba74bac59d271b11b502fd6404171a2c601d59135888b11792743"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_slide_loop.json",
+   "sha256": "ccc72a1eb5ea54f71b33804048d86313b136e5c8e481aeee3dc55e0a46376461"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_block.json",
+   "sha256": "8d778d9a540a89dc35d9b4918f12220419c3f69ab4273a5a628d6c7b6451e3f1"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_dash.json",
+   "sha256": "e5d685689cb54e21a50947c80f0c8135a020cf97b4636b0b9e2069ae90ed8c30"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_heavy_combo.json",
+   "sha256": "0a461310cbec811a26e6d2aba9ffb16ca348db95cf7b26d1270e3b0ca9fe065a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_regular_a.json",
+   "sha256": "1082b0330647c55c2c7acc768b21a8398b89328720b3d0f1a488ed81b6e54e81"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_regular_a_rec.json",
+   "sha256": "98aa7662cd941baa81d671077f931ec9d4b3bdad6694c4e488d5e5d21f9eca25"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_regular_b.json",
+   "sha256": "eea7cc64fd64166f86ae67c30f4903838d6cd15386d96a65e89d284399b95def"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_regular_b_rec.json",
+   "sha256": "dac62e73fa983f96c6b04c29e80a208f0a591caee4a08d27a2d34cd9519ae503"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_regular_c.json",
+   "sha256": "be1a28a1d6dddb7b9b15acfedce97d3b0612f2444563ac30237742183739aee4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_sword_regular_combo.json",
+   "sha256": "f13dc893157e2097e355cb1ae9711e1cba31d7c8f99f2270ad1e8d9e8f465dff"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_treechopping_loop.json",
+   "sha256": "05b47f2f4a658d7b2ff3a78ecd48ab8096afcc4291e39b832fa0ff37a97bac7d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_walk_carry_loop.json",
+   "sha256": "3d7ae43990d9fd52d94f03c11425693f1e74722e196278fa51591dddf423f0f9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_yes.json",
+   "sha256": "0c8c33fbc3412c9c6be135a6c5fef0e968c3336d7759822076e278ab99b2a11f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_zombie_idle_loop.json",
+   "sha256": "8260036c9d0fe1034e96295f12da6b451e1532907d54a72f45b05c86239026e5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_zombie_scratch.json",
+   "sha256": "fd199b78123f9696bef5a980ad87265b67cc930323b987e4c55014c02cf17981"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/clips/ual2_zombie_walk_fwd_loop.json",
+   "sha256": "e0bd7fb2383b7eafcd691405e96e4a6edceebc572199e6a682fc08f0895f41be"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/ual_quaternius/pack.json",
+   "sha256": "acb4b9bd88bf6ff4b656e50fe6fb0efa055bf4872c6b84aa5af40de657ac8156"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/packs/voices_rc22/pack.json",
+   "sha256": "8ffadf51886c36ed2513581da5421fca99aa064b380f902726b37f6b687e70bf"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/project.godot",
+   "sha256": "c92696fb78a2177551094de585f9f8617a47c6a6da8a95aaf7293053b816a8e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/.gdignore",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_generator/asset_pack.json",
+   "sha256": "71a7bc55bd696468192284a817a93b7086f95294aa3b358cec55bfb536ff3589"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_glb/asset_pack.json",
+   "sha256": "5319257fd4b7f4cf333b4df3905e006eb01943afd337d5a010d6f74d02be9981"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_glb/lamp.glb",
+   "sha256": "922f94fa8be9079d51aea35d63d373bef8110311d1c88ed6eab42d96a2ad9948"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_license/asset_pack.json",
+   "sha256": "9f9ddb6754e2bc87f2e26840737fcd92b696c0c8cc07e4967f713575d1b18915"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_license/lamp.glb",
+   "sha256": "1e10af969085de341e9c6e18a6c17d00b9487360cb3d1fd6261f7824f3e1a3e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_rig/asset_pack.json",
+   "sha256": "0eaf20f0db4baa69141094eb3069b233469fed3170290f6279316203c8ab0a05"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_rig/robot.glb",
+   "sha256": "46f98ebea08cf06d2adabb03b035e03f851f5e5c209cf9cded798eb030f8819e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_script/asset_pack.json",
+   "sha256": "c91f55be8434186e38084979ce237e3108b3d7649c0a0209e45785430e35f880"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_script/install.py",
+   "sha256": "04fad6a9258eb1401ce7b2c9b829dd78635d5dd5165ef4cffed9c088012ccae6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_script/lamp.glb",
+   "sha256": "1e10af969085de341e9c6e18a6c17d00b9487360cb3d1fd6261f7824f3e1a3e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_uri/asset_pack.json",
+   "sha256": "5bfc0f557c300f1b8dc8e1e098576401b740c49f570737f507e4203dc2a47ecd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/bad_uri/lamp.gltf",
+   "sha256": "4fcdbe7070256489da76a6b3d0cfe6558143356b512d4aa107466c3b74119c91"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/demo_robot/LICENSE.txt",
+   "sha256": "07028b809dbb2d486b7c02d9f5ee398b414048a61204e584c60678cbfd94ce17"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/demo_robot/asset_pack.json",
+   "sha256": "a89b96f78c3ce398b27256d03dde97c62016bc14a000d5659e747e0b24bbd3ea"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/demo_robot/robot.glb",
+   "sha256": "9d1e5e19e190142e0b31de33963f566e74d841c8852deff969e823aef97a18d4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/demo_robot/street_lamp.glb",
+   "sha256": "1e10af969085de341e9c6e18a6c17d00b9487360cb3d1fd6261f7824f3e1a3e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_packs/demo_robot/windmill.glb",
+   "sha256": "98e38ba9fdc93c33c05f1cae6dea38fa9f25d3a0229a93d8c2c4a4aa49d0cfbd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_templates/.gdignore",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/asset_templates/BLOCKSTORY_ASSET_SAMPLE.zip",
+   "sha256": "0729a5f77483e15a4eab4e50624cb4abfa896d4c89d855f0780446dd45de08dc"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/cinema_rc05.scenes.json",
+   "sha256": "a795ec0d3af9f53fbf5f2e70c6b13f9e367fc17408e32f6538edff6dc6fbe212"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/in_this_town_dead_come_home_for_supper.scenes.json",
+   "sha256": "c122c7a5d689e977de600bf02513127eaba2d3e896e8c91dc9b68420fde8999c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/in_this_town_shadow_walks_home.scenes.json",
+   "sha256": "b4d0e0a7610a6a3164de2224e3c9f4dadd51e0f8bc8eeb8bcef02cea08c0873f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.big_day_out.json",
+   "sha256": "9457e898eabd4b72ef194af3af241e3326ba8b165dfb211a1aeea90eca3e8abe"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.big_match.json",
+   "sha256": "f3383dcb79ef589bc03b7f1e5b03bb5fe1856db2d59c0bbb2cf5a9f642c216a0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.busy_morning.json",
+   "sha256": "c92524675153524991be5f5c6c06dcbe51904cef50ab79aa7608baf2167e42f0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.city_day.json",
+   "sha256": "b06b419d4b3732664d62cc5f90d57d60222f3806cfad686fd4a497388d937127"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.example.json",
+   "sha256": "5b2c28a114caa292ee79b2bee2ffd2b6582d38747b084b94ab024fc08b598f8c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.on_the_move.json",
+   "sha256": "6e8ff2a9887e05ec3bd3897f3cdb4c8fb8f777ec736dfe60ba9e1f069ef57cd6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.picked_last.json",
+   "sha256": "d3b9948c9c9b7e1c9e7343f68e236a613f419b939e6c83a6c4203efad958344a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rainy_day.json",
+   "sha256": "887b1e06dfc3549465c3809d7a9237bc2e397dc901a9dca8e19b771950eb90c8"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc06_world_review.json",
+   "sha256": "e4404b256bcee944c38348dcef168835f5d8e9b824993e0dd231ed9a92730ba8"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc07_character_review.json",
+   "sha256": "3d89a6199e53b9d2d111334510e41e33fa394102e79b8caea1f2733e69ae40f3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc08_animation_review.json",
+   "sha256": "cb137b3fc73eb54137617c0fdd2405c0836aebcf62aebcf05d1df9ff6061d6dd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc09_acting_review.json",
+   "sha256": "d2215b79ae1035d274290d0c54ec6ee80d4f97d2df89e37c1e386d049fdce5f9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc10_interaction_review.json",
+   "sha256": "d55027c47d14133a31d6b9ef31be6a71fd6c2c4db0a96fe315b6cf4d5ce023a3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc11_living_world_review.json",
+   "sha256": "70940c0dd278fc38526c2339361bf6b2318d7ef3854d251fb28bd0718f4c13b3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc12_lighting_review.json",
+   "sha256": "aa8332aa346f4b6eeecc8b15b1c7a249f76c02d7b42709f707ef47007df988ea"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc13_sound_review.json",
+   "sha256": "e7ce5d5e6c2c66d7fe6cc6dca2ef5b10a87689dc9377a4885828235d2d14e9d1"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc14_director_review.json",
+   "sha256": "2abc370080146a033e2b144fdad33a8c061b91bdd322b4a5a0cd161a4b779e1f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc15_wardrobe_review.json",
+   "sha256": "d0f5cc505c10502d6eb629caaba350967e3eb41f6c5360890f70b269b26559eb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc16_world_factory_review.json",
+   "sha256": "518aa54ba0346ff2fc1fab3d6b089d827541d901e7849eefd9c9b4e148eccb4d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc17_contact_review.json",
+   "sha256": "da9f9b559195b802bdc094c48464c2ee5bdc5e61fb6505a2defb85191d52b8e7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc17c_collision_review.json",
+   "sha256": "e1c350ffaba34a207ab53f62c1ae30e463f655457860180a6dd1e94cd3388d8c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc19_layers.json",
+   "sha256": "a943735af0d08f9ed1b484dd5f7d7e0d4303a1498288f53c4c8799f6d96b8108"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.rc20_ual_showcase.json",
+   "sha256": "b4b755aeb70ef04fff68f9799b21ee7b9400c50b2df795cf2e83a9d53a4f36e7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.robot_beep.json",
+   "sha256": "b3db187c4cbeb1ea56cbf0ccc84bbd771923e690475dbabe59fa888ae682fb8f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.scary_grandpa.json",
+   "sha256": "5d66eae0ffdff450fc265c237925e89287e83ad2c2ea9d204417c48214ae8b17"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.shopping_day.json",
+   "sha256": "064bdb7af597b886d0b847b1e014fa123103f158053948b36ce16dd50ccb609d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.short_city.json",
+   "sha256": "2958eea417f8d39284ed48499463d470fc923a516b2ceb1b74e3364ad64f093e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.town_tour.json",
+   "sha256": "3069cb177f91cc05bd99c107ed510c1e58cffcea05c8b693667bc4274ad33c73"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.vu_an_chu_vet.json",
+   "sha256": "ff2c0967c253aa75ea8a188b198e9f09c629d87d32899ac426297e509ae9b806"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/scenes.weekend_trip.json",
+   "sha256": "767fa4a3b2dd16cf4dadc078936b10dc76c55154b589db62e3ce9f40213ebb87"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/samples/v03_sample_scene.json",
+   "sha256": "4ab8b97abc1bccb1562ae9212e7a8e104e5351ebcdd508a58bc62f98ac9f3884"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scenes/main.tscn",
+   "sha256": "7c71204192e7f4194c566a36e87edc4bc7d27150a161d526efdcfee907f0fe3a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/ASSET_PACK_V1.md",
+   "sha256": "cd069acc21b64cb72d22bddd6b1b40326ac4a4dbe7695d267d93cc231ef76b61"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/BATCH_INTEGRATION_RC17X.md",
+   "sha256": "705fc930829d6be9e585e53bb836a3720179febe3f76b0b793bd4ce4b6c412a5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/COLLISION_CORE_RC17C.md",
+   "sha256": "5f6a579855fb5ef80e6e4d5032c7c20592c7ebcf7deafffdb920fb21ee88c65f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/MOTION_CLIPS_RC18B.md",
+   "sha256": "0c95a2ac605a73b7efc2b48362d4aa71cf884319d1af4ebc9262e88320fbdf42"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/MOTION_CONTACT_RC18C.md",
+   "sha256": "c86c6f5b5d3945c873ce911147651ccf101c4e645213b969f99adf372ce8afb3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/MOTION_FOUNDATION_RC18A.md",
+   "sha256": "1c204a4c1b07e85d2fbbf4cbe80f6840c03d8286bd653e7164bbe1c3b5d35798"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/SCENE_JSON_SPEC.md",
+   "sha256": "c1d6370eb7b4944a9de8a3623d9e69136e9acaee23947d82235224dfa370d50c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/asset_pack.schema.json",
+   "sha256": "fd06d8a1990137acdf4006b88bc6fce529c983ae42e3c16b3b45dfb9f710cd02"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/registry.schema.json",
+   "sha256": "0b8d07a46bd51aa6fedc3e18a330d6a13dd99b0167c830c4efb29df714cb0ca3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/schemas/scenes.schema.json",
+   "sha256": "fcfb2173228df493b8897fff12a4e83ebf29dffe81ef550960f4aeabb910ff83"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/assets/addon_zip.gd",
+   "sha256": "4dcaf6bce4e4dfc75fb1e8aad358cfea99f8457229fe75c74749157002e5f432"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/assets/asset_pack.gd",
+   "sha256": "83c4e869a25306b5aac9faa925cf70be95ddbaaf4e24247475a3fad5bc70deeb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/assets/blender_bridge.gd",
+   "sha256": "5b4dfb308656447c0e74fb7b8649efb58c177612a807b68a12d8b75dd5677817"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/assets/glb_runtime.gd",
+   "sha256": "0dca36c3bd9f632c1771d4ae0f985f80db7aaa49ce766c78adae7666b6031721"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/audio/audio_director.gd",
+   "sha256": "a1d02a30ddbb23acd3de1f184dd9c08f8d5df704daef8e82174b2bee0ef7d30b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/audio/sound_design.gd",
+   "sha256": "d02bfc9603540439c8fc52f066f4331e6d103c3bbb32943f91daa73c931d32d5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/audio/voice_adapter.gd",
+   "sha256": "799f7925bf362aeccd39858b4937a3dbfcbfae8ffc35539f6aae3f95f3c898a4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/audio/voice_import.gd",
+   "sha256": "a07ce7e54af16a41f602c9eff0b5149ea7e73d9e1c3f3a441add2b3a364f990a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/audio/voice_tempo.gd",
+   "sha256": "9cef177ab63fdc3af64c1391b33c2737885d9904748d47b725bbcae8e81fe357"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/audio/wav_io.gd",
+   "sha256": "bcc896d99d52a037ab5761e37e93d81f42bfc46a1a18d4b42ba2a96082454934"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/cast_sets.gd",
+   "sha256": "e0c7dcbc2c82c992ddb15a606a233e9787e922d44a94f196e590be44909c6961"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/edition.gd",
+   "sha256": "9d5e27061a5e956aa326f152da634ee9a15c406628c313732932d06e9b6c2c35"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/ffmpeg_setup.gd",
+   "sha256": "c37257717a86f6eb21b4f57985c88bdc2306f6037179d2043b7f97b994bb49c7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/kit_export.gd",
+   "sha256": "6cafa377173598083f770b8d3692b499955434ac76faebda66bb57f352b925fe"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/node_lifecycle.gd",
+   "sha256": "f4cdcc729b0ff371c47b98e303ae50e6b9bf1163d38b22390d1d31819893d4da"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/registry.gd",
+   "sha256": "2600a137d14dbe2dbe9c0b19a8aa92e2c5c9efecab527d3b9dcbfeb5cc475fb6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/series.gd",
+   "sha256": "6dcbe213940494cda318584802b33e9d32a7b8d74d15ce7aed2ce7d61f6ccd7d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/session_clean.gd",
+   "sha256": "ff2826fd20135625840d881d1c715e31ca2a21a8f34f9eaa40d413b7d97e6e2a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/core/text_styles.gd",
+   "sha256": "d8f5437d76b3fe6e471a000ef7bfc8c739c8039ab8856637a1eaf92f859880e2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/acting_director.gd",
+   "sha256": "2e5cf108cc72bc6512c79350ca69a5857ab819240f47d8641e851ae3575c940c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/actions_lib.gd",
+   "sha256": "e63c0a2a4688b8163f72ee9671b5575ea1526e76debfa11c0fda0178cf2b85a7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/arm_continuity.gd",
+   "sha256": "82e5249f5eb92cbbc2f8432bfd29138c77b749b03ad8104e4193d91652f24003"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/auto_acting.gd",
+   "sha256": "bd1655ea24d4814ff5adc0625b1565a00ea1716793dd6a824be9a4fdc7614bdb"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/character.gd",
+   "sha256": "fcd7eb5e8a4b2d85b9b4d99d8b0a9673786494010f9838459cceb85cf7133b45"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/clip_retarget.gd",
+   "sha256": "bc4e9a4e287a1065b5050987c4c92da5f6ee8cdf6343005ae267b651f879403a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/collision_audit_bridge.gd",
+   "sha256": "dbe905f538f1970995e7be04630ad085c9ff2d4a27fce72a33e76ca5901e6c3d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/collision_core.gd",
+   "sha256": "35b0c0569c8440296407d8a1254063749be739f293a03075b5fc95ac39e05233"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/contact_motion.gd",
+   "sha256": "894da58962ee6bfedb0ffbb425ffad6b6d600a9d552503c1018610eafeec3200"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/face_baker.gd",
+   "sha256": "74b89f90796e870b6eb8734129d93f381943195d4151887d24b9502b7ce391c7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/face_painter.gd",
+   "sha256": "e236d608ce3166184e1bebaaea170d3b821bb9f063f5eb94302c44e9e981a8b4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/layer_mixer.gd",
+   "sha256": "adec8e4f77ddc2ea1ff8802e54680a8498720d473e0606727c59408cb92b283e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/motion_audit.gd",
+   "sha256": "5eed57cdb673f56ad99ee9039ebb997b0065626439d5060e31be53fc5ebddee7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/motion_bake.gd",
+   "sha256": "b4f875c104e8afdff1bb45fbc012d1c6ce9722ef57523c45671dee13a50f9fd3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/motion_clips.gd",
+   "sha256": "9a5d300e4ac0e3ab66e18982ddf1a0ff79932efa6107e8f326d4caefb902f6f2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/motion_quality.gd",
+   "sha256": "fc79395a15732c19b5c472b3c2a5bc5903972202c6a046a51e884c86eab22d1a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/poses.gd",
+   "sha256": "971e69781b6441fcf84a993d668a1aef581b9a679808fd5a1fbb0479418d170c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/prop_interaction.gd",
+   "sha256": "afa5b004fe3c5e9d109d54c0c445f483b1d958e2045dee30896bdb9b072f515d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/retarget_lib.gd",
+   "sha256": "8ede9773aa71c0c74602617ab29a2db5a3081750c39c9f9aab14c12bbe573d14"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/rounded_box.gd",
+   "sha256": "640e36b52947e610179bd88fc3bce2a2d871e4d7bcfae45160f2572425816dfe"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/wardrobe.gd",
+   "sha256": "dd89b41a6801da648d767aa8e9670679a43006ca8b492088fa1f072e571ebae7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/engines/wardrobe_catalog.gd",
+   "sha256": "b213c2c3a1a509561a6a073426992a867e1019d1acac9bc5c2041012178dd74f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/main.gd",
+   "sha256": "023648d5ef999f93e20434a370859dea916a4d2f1185f611f27bdc65b72750c0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/render/capcut_export.gd",
+   "sha256": "06dbc4469d0bc9ceae92d60c4ec8ce412458ed4621e8c97c5bd3e16fcfb24455"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/render/render_job.gd",
+   "sha256": "3d0bc1e4c3ab8389f8efe1cf9ec5720441469b8ba99ee151af25d0d5e9cb4720"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/cinematic_lighting.gd",
+   "sha256": "af99411d1c309742da201818be25261bc4324a9f879e2690d0aaef80073ec98e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/converter_v03.gd",
+   "sha256": "2d7f2a63f3d33e773c56453365b3cf15fdc8c86fa13cb49088a2afcbe479c60f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/env_life.gd",
+   "sha256": "d9505d2d3cff487c622041ad0ff20b6baa4ee05443ebeca6038fc601192b0016"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/film_director.gd",
+   "sha256": "b37e94d3f602115de5cfcfb2336ddcc9ce4e772aa3ee3b2a7dd41b30c700ed65"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/living_world.gd",
+   "sha256": "3502abaa7066c742d158b629e33c5c927487de7f0d21ec426333eea3038f19ce"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/scene_player.gd",
+   "sha256": "8f9a1a9ece352f0f77cc4657b9df62cf5c9beebbaae7c750e97a3c1bf6e00d4e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/scene_validator.gd",
+   "sha256": "607f6aaa91e384f687d85ccc96951a94ae26e8e163460e197a7ec92d03a3969b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/schema_check.gd",
+   "sha256": "8938303ac21a31ee6e22e256acbf6ef0b2314aff1f116d8c5a452a4385d41310"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/timeline.gd",
+   "sha256": "d1d42eba03645cda574e974f9b4a59f5a2f8485b5becb96fe4cd3775bba93461"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/scene/vfx_layer.gd",
+   "sha256": "56fb0e6cb01b2fc2ae70759b2fbe32c0258d0ce68755e39c653c5cf14eb3c06d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v2.gd",
+   "sha256": "3ba227eeafe3757f9b59bd816413295d4e8dc1b7908d2ce759d9815ac732e3de"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v3.gd",
+   "sha256": "77efc6c51a675271869ed78ae8f61498d92eb004f08eec0fd63522c0140dd3e9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v4.gd",
+   "sha256": "9e7707cf46c4951ccf797d69951aa921434e8abf4bc27fb7c5512e43aebee111"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v5.gd",
+   "sha256": "82e0f8a0685abb40f4cf5b2c7f35b42ddbf1d3ab9b32c0a97c050f5aa39112e9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v6.gd",
+   "sha256": "b7e8e21df0a8dc915a078e6fd3b2c77d4b68b797a0040973bf5405905645cda2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v7.gd",
+   "sha256": "6ff1df40079040652caaf58ff5429ae9229466637e17f4c7ca27844b12e87f4c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/kit_v8.gd",
+   "sha256": "00f6bbfbc3b9086b8c3f18da59e66798ea06dccaca65b3f7c4f3bc3d5f700629"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/prop_builder.gd",
+   "sha256": "acc96205e493df93667956ef497de7af1120da65497a84e3141e245597f5186c"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/prop_builder2.gd",
+   "sha256": "bf15261724a5abc2b007af668ceac22a46d78e9eb37b2e578d638ca4c5242c96"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/prop_builder3.gd",
+   "sha256": "12a4cb21b479d85ee3bea5265374841d59a258ca6d5da8c1c87685e0224998e4"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/prop_builder4.gd",
+   "sha256": "c47214b6110288ddbd9658f47e9ff21baef6b4155f3a76913100193e872c177d"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/room_dresser.gd",
+   "sha256": "815c575f9eda301c45f0f47bedd62b6350ab58ffc673d5b93f1fdabff13b8188"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/set_builder.gd",
+   "sha256": "539f448e3350894e6e5506d0ea160fe0f755dbbf2c692b0a40fe0760e9d2985a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/world_detail.gd",
+   "sha256": "5673976fe2f7c511b2ff244705450f344e8b9f238225a8f4f4a95199a80b81c9"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/set/world_factory.gd",
+   "sha256": "c1be43558f1596ddc9a63a9d7ee80ccf9333fde48833396bc5b9fb00b091832b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/capcut_test.gd",
+   "sha256": "d2f95fde20a7d2128e9b33cfc5046304e67c833dcf51c4afca18365149fca7f2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/city_vertical_test.gd",
+   "sha256": "9bf146eca1cc40f45d22a537b56f5226e54b577cc0c1e61b16459296893ccb02"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/collision_core_test.gd",
+   "sha256": "e0da31eef7900a53cebb7629e6d699a91b3d9eb8d8265c81fbf85d518f260827"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/glb_retarget_test.gd",
+   "sha256": "a8a715ea2f64be529a4d0c25d9f5cf4cd6b2d4559c38facedba499406a4503ea"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/horror_test.gd",
+   "sha256": "90b7ee2086f07a3bc5445e63e3bda90c21f9814f1a2f01d86c79548f8f35fc67"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/license_test.gd",
+   "sha256": "be783c17124e2eff682df80065547450bc330a21d9143bb795839c709964352a"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/mock_tts.gd",
+   "sha256": "e9bdb4a088fe65099766fb5b59f48d17347395f0a4e7b9b853b4d2c7a52c6a23"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/motion_bake_test.gd",
+   "sha256": "766a9f02a04c134e69ead87c279a158ee68e41d062d1fdcd3ebbe3fc2b4dd8dd"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/motion_bench.gd",
+   "sha256": "ca5c09bcf64b639dec655b8feb5eac999ba164af5bb775a526cc32bccde4854f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/motion_quality_test.gd",
+   "sha256": "15619d7aa2bdb9be7514073b94929b776a121d3ed936def76604d95db9973277"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/pro_features_test.gd",
+   "sha256": "2017e799cec0b51cb4ed8167ac4766d8a8475852d2cc898231b9d53add2bee25"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/retarget_test.gd",
+   "sha256": "0243954d5d88f427ebcb1e7f09c0f13a955d283ee861181ab9688020a4b16909"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/selftest.gd",
+   "sha256": "418bd0b2378648e5914dc4cd72c657a68f8d8e4522f12d18658da80dea2d440b"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/sfx_duck_test.gd",
+   "sha256": "875921c4e4d8f687b871a219b6f1c4418261c0708f9d9ac6467ffcd34810a4f7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/tests/voice_tempo_test.gd",
+   "sha256": "5c71d5309ebcb8b79d02627d8f0190db40ce54bb3db017d70d2ddeaa4393bed6"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/ui/film_ui.gd",
+   "sha256": "736c9c5299557859aa253f50a2393a3cbbf4b279409d6cd61772ba8ff62dc4b7"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/ui/hud_draw.gd",
+   "sha256": "6307e3fe6703947d0a006efacc0bc9e0105a4ad8b6fb914b395519976e1ea8e3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/ui/pro_panels.gd",
+   "sha256": "bc3ba4b71e65fc76cb692b25fce25f46a740d8e7ee1b5ad7f68132c35b170c00"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/scripts/ui/studio_timeline.gd",
+   "sha256": "03047e0e7225142f4c6529f4e0079830b4cf7d77993bcc5cfe71c26b1e360979"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/fixtures/camera_catalog.json",
+   "sha256": "dd1b53d6ad899efd57edaf1e46dd64e6b2d8c354a7cf8377ac565ab5a414ed3e"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/fixtures/transition_catalog.json",
+   "sha256": "cdd66547288662d3a758d3d98f2fb7f127b27cfe570b9f2485bdaa36c22c1ce0"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/fixtures/vfx_catalog.json",
+   "sha256": "6bdc9107214474e6c24dd499d756ceee7f7a65d9508abba6b5d4f600e6780008"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/asset_pack_cases_v018.json",
+   "sha256": "5b3e446e85c701e723b2a76b1dd6c88947ec13a100b91d74bcf78641c6c909f2"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/timeline_big_day_out.json",
+   "sha256": "d96ed1e0365bae365925bb8945642ff7b6ded1f4b49a9bff5b000f27a2fffef5"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/timeline_city_day.json",
+   "sha256": "1fe3af7a31217dbde769d01c8534c29b15471763e8009661f850372fad8c7a57"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/timeline_example.json",
+   "sha256": "7342cc44296134d6743e9f6b2f4fae40349d5e848ae60d7418fae93ea1687484"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/timeline_on_the_move.json",
+   "sha256": "789cf2ab199d40b84b9c7702919c84a42c5477dc5bc8feb8083d20ef35f32f45"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/timeline_v015.json",
+   "sha256": "3613d906386a58789d7799a530a30260687b495687ac8d02e79e8cb358352a8f"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/validator_cases.json",
+   "sha256": "6cf1a58051f5f8a31675a2d89ee7b4211758502b139e5c6290d6bca11af1a6a3"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/validator_cases_v016.json",
+   "sha256": "62f5c77a1c6345a135fa5bf11e9a8ad3a6cef23d59f0eba383eb80c089284cda"
+  },
+  {
+   "path": "01_ENGINE_RC30/project/tests/golden/validator_cases_v017.json",
+   "sha256": "65d9952360bd952af7b5233603928ba6a2537b879f72ccaf57f7d6ab82d44173"
+  },
+  {
+   "path": "01_ENGINE_RC30/tools/Run-Studio.ps1",
+   "sha256": "9de8ca351a0af1c27399ee88929d85be3e7ca3af12603c99d3928c859b51aa18"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/ASSET_PACK_V1.md",
+   "sha256": "cd069acc21b64cb72d22bddd6b1b40326ac4a4dbe7695d267d93cc231ef76b61"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/BlockStory_Chatbot_Huan_Luyen_Kich_Ban_RC29.zip",
+   "sha256": "8b7589b6ef642491b22e12d79df277296b84be356bff296ac4437085e1c112a8"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/DANH_MUC_TAI_NGUYEN.md",
+   "sha256": "952550577710efe9794628896d36776cdc17ff06905d2c68492316ebe3348aa8"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/HUONG_DAN_VIET_KICH_BAN.md",
+   "sha256": "c85210a1193f77b8268de6c34dba866ec1d613f15fac06d537298f5b8d629045"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/README.txt",
+   "sha256": "aa59eacbd1a13157005bda7b826c0ed474d00c95fee480fedbfab14394f86d73"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/SCENE_JSON_SPEC.md",
+   "sha256": "c1d6370eb7b4944a9de8a3623d9e69136e9acaee23947d82235224dfa370d50c"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_HORROR_DEAD_COME_HOME.json",
+   "sha256": "c122c7a5d689e977de600bf02513127eaba2d3e896e8c91dc9b68420fde8999c"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_HORROR_DEAD_COME_HOME_TTS.txt",
+   "sha256": "ccb9bda067ce0597895bcb62e3e824201827e89a2510f472336b82aacb8dbcfe"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_HORROR_SHADOW_WALKS_HOME.json",
+   "sha256": "b4d0e0a7610a6a3164de2224e3c9f4dadd51e0f8bc8eeb8bcef02cea08c0873f"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_HORROR_SHADOW_WALKS_HOME_TTS.txt",
+   "sha256": "2146dac5a55f50691ceb4773a6ae34708ed5b167e311631d4fa87f842fb4d92d"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_IN_THIS_TOWN_100_WORDS.json",
+   "sha256": "1d45f1022186bf46efa29dc55d016b803038efeca47c7c418fad69940d62c7da"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_SHORT_DOC_THANH_PHO.json",
+   "sha256": "2958eea417f8d39284ed48499463d470fc923a516b2ceb1b74e3364ad64f093e"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_SHORT_FREE_30S.json",
+   "sha256": "ae5ab7ddcaa8ca78d1e44dec8d84d634915395f1fee12bb4860cefd18669d836"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/VI_DU_SHORT_FREE_30S_TTS.txt",
+   "sha256": "1a2a2012db65fe9a60533eafee3a28bd414f564fdea8406e3d3ae5a5488fa26b"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/asset_inventory.json",
+   "sha256": "3c308820fe0cee35d42a62913f5d27473f04bebd47f9fc0b768cabfdf3675e22"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/asset_pack.schema.json",
+   "sha256": "fd06d8a1990137acdf4006b88bc6fce529c983ae42e3c16b3b45dfb9f710cd02"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/registry.schema.json",
+   "sha256": "0b8d07a46bd51aa6fedc3e18a330d6a13dd99b0167c830c4efb29df714cb0ca3"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/scenes.schema.json",
+   "sha256": "fcfb2173228df493b8897fff12a4e83ebf29dffe81ef550960f4aeabb910ff83"
+  },
+  {
+   "path": "03_CHATBOT_KIT_RC30/supported_features.json",
+   "sha256": "48477a20747a8fb95f2ad349e4cdeb8ede0eb9d9265066cdbb3f909bf83cbd61"
+  },
+  {
+   "path": "CAI_DAT_VA_MO_STUDIO_RC30.bat",
+   "sha256": "9f8f365452b38a6d76eb0fcee384e1d15a283d69ce3880f4e5f79c5de43464b2"
+  }
+ ]
+}

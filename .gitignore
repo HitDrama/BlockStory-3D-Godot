@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.spec
+
+# Godot local import cache
+01_ENGINE_RC30/project/.godot/
+
+# Private keys & machine-specific licenses (NEVER commit)
+*.pem
+license.key
+*.key
+
+# Local test render & generated voice outputs
+test_output_*/
+voices_*/

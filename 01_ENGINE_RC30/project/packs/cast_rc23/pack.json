@@ -1,0 +1,5286 @@
+{
+ "schema": "blockstory.pack/1",
+ "pack": {
+  "pack_id": "cast_rc23",
+  "name": "RC23 cast: 22 ready-made characters",
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Full looks: hair, outfits, accessories. Every character can still change any slot.",
+  "license": {
+   "spdx": "LicenseRef-Own",
+   "redistributable": true,
+   "notes": "Tài sản tự làm cho BlockStory"
+  },
+  "compat": {
+   "engine": "godot-4.6",
+   "blockstory_min": "1.0.0",
+   "rigs": [
+    "blocky_v1"
+   ],
+   "face_systems": [
+    "texture_face_v1"
+   ]
+  }
+ },
+ "assets": [
+  {
+   "id": "chr_lily",
+   "type": "character",
+   "name": {
+    "vi": "Lily – tóc hồng anime, váy nơ",
+    "en": "Lily – pink anime hair, bow dress"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Cô gái nổi tiếng, dễ thương, hơi kiêu.",
+   "tags": [
+    "female",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.8,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "teen",
+   "personality": "Cô gái nổi tiếng, dễ thương, hơi kiêu.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#f9d7c2",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "anime_long",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#ff7eb6",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#ff9ac8"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "dress",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#ff9ac8"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#ffffff"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "anime",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#7a3ccf"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "hair_bow"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#ffffff"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": "#ffc2dc"
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_jade",
+   "type": "character",
+   "name": {
+    "vi": "Jade – nữ sinh thủy thủ",
+    "en": "Jade – sailor school girl"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Học sinh giỏi, lạnh lùng, bí ẩn.",
+   "tags": [
+    "female",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.8,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "teen",
+   "personality": "Học sinh giỏi, lạnh lùng, bí ẩn.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "hime",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#151320",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#f4f6fb"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "sailor",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#1f3f86"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#2a1e1a"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "anime",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#c4202f"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "pleated",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_nova",
+   "type": "character",
+   "name": {
+    "vi": "Nova – streamer tóc xanh",
+    "en": "Nova – blue-haired streamer"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Streamer game, nói nhanh, hài hước.",
+   "tags": [
+    "female",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.8,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "teen",
+   "personality": "Streamer game, nói nhanh, hài hước.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "twin_tails",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#3a7bff",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#22252e"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "hoodie",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#2b2f3a"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "anime",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#33b5ff"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "headphones"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#33e0ff"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": "#9ed0ff"
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_ruby",
+   "type": "character",
+   "name": {
+    "vi": "Ruby – cầu thủ đội trường",
+    "en": "Ruby – school team player"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Vận động viên mạnh mẽ, cạnh tranh.",
+   "tags": [
+    "female",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.82,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "teen",
+   "personality": "Vận động viên mạnh mẽ, cạnh tranh.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "long_ponytail",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#c2352b",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#c7243a"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "jersey",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#1c1c22"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#f4f4f4"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "headband"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#ffffff"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_coco",
+   "type": "character",
+   "name": {
+    "vi": "Coco – cô bé yếm vui nhộn",
+    "en": "Coco – cheerful overalls girl"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Em bé hiếu động, tò mò.",
+   "tags": [
+    "female",
+    "child",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.55,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "child",
+   "personality": "Em bé hiếu động, tò mò.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "space_buns",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#5a321f",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#ffd23f"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "overalls",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#4a7bd0"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "star_clip"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "child",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_sky",
+   "type": "character",
+   "name": {
+    "vi": "Sky – tóc bạc tai mèo",
+    "en": "Sky – silver hair, cat ears"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Cô nàng gamer ít nói.",
+   "tags": [
+    "female",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.8,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "teen",
+   "personality": "Cô nàng gamer ít nói.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "wavy",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#e9e9f2",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#c9b6e8"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "cardigan",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#2b2b33"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "anime",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#d22b4c"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "cat_ears"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#2b2b33"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": "#c9c9e0"
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_kai",
+   "type": "character",
+   "name": {
+    "vi": "Kai – tóc vàng áo da",
+    "en": "Kai – blond leather jacket"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Cậu trai ngầu, tự tin, đối thủ.",
+   "tags": [
+    "male",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.9,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "teen",
+   "personality": "Cậu trai ngầu, tự tin, đối thủ.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "anime_spiky",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#f2c94c",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#1b1b1f"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "leather_jacket",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#3a3f4b"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "anime",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "sunglasses"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_zane",
+   "type": "character",
+   "name": {
+    "vi": "Zane – streamer tai nghe mic",
+    "en": "Zane – headset streamer"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Streamer game, mê thắng.",
+   "tags": [
+    "male",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.9,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "teen",
+   "personality": "Streamer game, mê thắng.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "emo",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#18161f",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#111114"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "hoodie",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#22222a"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "headset_mic"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0242f"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_omar",
+   "type": "character",
+   "name": {
+    "vi": "Omar – tóc afro dây chuyền",
+    "en": "Omar – afro and gold chain"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Bạn thân vui tính, hay pha trò.",
+   "tags": [
+    "male",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.9,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "teen",
+   "personality": "Bạn thân vui tính, hay pha trò.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#8d563c",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "afro",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#1a1410",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#2f8f6b"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "sweater",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#2b2b33"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "gold_chain"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_ben",
+   "type": "character",
+   "name": {
+    "vi": "Ben – ông bố vest",
+    "en": "Ben – dad in a suit"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Ông bố bận rộn, nghiêm khắc nhưng thương con.",
+   "tags": [
+    "male",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.95,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "adult",
+   "personality": "Ông bố bận rộn, nghiêm khắc nhưng thương con.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "side_part",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#3b2a1f",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#2c3445"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "suit",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#2c3445"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#111111"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "watch"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "stubble",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#a3243a"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_rex",
+   "type": "character",
+   "name": {
+    "vi": "Rex – lực sĩ tóc mohawk",
+    "en": "Rex – mohawk muscle man"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Gã to con, nhìn dữ nhưng tốt bụng.",
+   "tags": [
+    "male",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 2.0,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "adult",
+   "personality": "Gã to con, nhìn dữ nhưng tốt bụng.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "mohawk",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#d33a3a",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#f4f4f4"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "tank_top",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#3a3f4b"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "muscular",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_tony",
+   "type": "character",
+   "name": {
+    "vi": "Tony – cảnh sát",
+    "en": "Tony – police officer"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Cảnh sát nghiêm túc.",
+   "tags": [
+    "male",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.95,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "adult",
+   "personality": "Cảnh sát nghiêm túc.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "buzz",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#2a2018",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#1f2a44"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "police",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#1f2a44"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#0c0c0c"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "police_cap"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_dr_lee",
+   "type": "character",
+   "name": {
+    "vi": "Bác sĩ Lee",
+    "en": "Dr. Lee"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Bác sĩ điềm tĩnh, giỏi chuyên môn.",
+   "tags": [
+    "female",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.88,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "adult",
+   "personality": "Bác sĩ điềm tĩnh, giỏi chuyên môn.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "slick_back",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#151320",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#f4f6f8"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "doctor",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#4a5568"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "glasses"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#3a6fb0"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_chef_gus",
+   "type": "character",
+   "name": {
+    "vi": "Đầu bếp Gus",
+    "en": "Chef Gus"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Đầu bếp vui tính, khó tính về món ăn.",
+   "tags": [
+    "male",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.92,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "adult",
+   "personality": "Đầu bếp vui tính, khó tính về món ăn.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "short",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#5a321f",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#f6f7f9"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "chef",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#2b2b33"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "chef_hat"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "beard",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "chubby",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_grandpa_joe",
+   "type": "character",
+   "name": {
+    "vi": "Ông Joe",
+    "en": "Grandpa Joe"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Ông nội đáng sợ nhưng thương cháu.",
+   "tags": [
+    "male",
+    "elder",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.85,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "elder",
+   "personality": "Ông nội đáng sợ nhưng thương cháu.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "bald",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#e6e6e6",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#8a6f4e"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "cardigan",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#5b5148"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "glasses"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "beard",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "elder",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_grandma_rose",
+   "type": "character",
+   "name": {
+    "vi": "Bà Rose",
+    "en": "Grandma Rose"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Bà nội hiền, nấu ăn ngon.",
+   "tags": [
+    "female",
+    "elder",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.78,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "elder",
+   "personality": "Bà nội hiền, nấu ăn ngon.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "bun",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#d9d9e2",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#9c6bb3"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "dress",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#263a62"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "necklace",
+      "glasses"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "elder",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_mia",
+   "type": "character",
+   "name": {
+    "vi": "Mia – bé gái tóc tết",
+    "en": "Mia – little girl pigtails"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Em gái tinh nghịch.",
+   "tags": [
+    "female",
+    "child",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.5,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "child",
+   "personality": "Em gái tinh nghịch.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "pigtails",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#c58b45",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#ff8fb1"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "tshirt",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#5c7cfa"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "backpack"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "child",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#ffd23f"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "short",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_tim",
+   "type": "character",
+   "name": {
+    "vi": "Tim – cậu bé đội mũ",
+    "en": "Tim – little boy with cap"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Cậu em lém lỉnh.",
+   "tags": [
+    "male",
+    "child",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.52,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "child",
+   "personality": "Cậu em lém lỉnh.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "messy",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#5a321f",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#3aa76d"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "tshirt",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#3b5b92"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "cap"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "child",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_ava",
+   "type": "character",
+   "name": {
+    "vi": "Nữ hoàng Ava",
+    "en": "Queen Ava"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Nữ hoàng/hoa khôi kiêu sa.",
+   "tags": [
+    "female",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.9,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "adult",
+   "personality": "Nữ hoàng/hoa khôi kiêu sa.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "anime_long",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#f2d16b",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#6b2fb3"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "dress",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#263a62"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "anime",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#4a2c8a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "crown",
+      "earrings"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_sam_angel",
+   "type": "character",
+   "name": {
+    "vi": "Sam – thiên thần",
+    "en": "Sam – angel"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Nhân vật thiên thần trong truyện tưởng tượng.",
+   "tags": [
+    "male",
+    "teen",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.88,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "teen",
+   "personality": "Nhân vật thiên thần trong truyện tưởng tượng.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "curly",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#f5df8a",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#f7f7fb"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "robe",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#f0f0f5"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "halo",
+      "wings"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#e0457b"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_cole",
+   "type": "character",
+   "name": {
+    "vi": "Cole – cao bồi",
+    "en": "Cole – cowboy"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Cao bồi miền Tây hài hước.",
+   "tags": [
+    "male",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.95,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_ari",
+   "age_group": "adult",
+   "personality": "Cao bồi miền Tây hài hước.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "short",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#6b3f22",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#b07a45"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "vest",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#33507a"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#5a3a22"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "cowboy_hat",
+      "bandana"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "goatee",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#c7243a"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  },
+  {
+   "id": "chr_ivy",
+   "type": "character",
+   "name": {
+    "vi": "Giáo sư Ivy",
+    "en": "Professor Ivy"
+   },
+   "version": "1.0.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory (RC23)"
+   },
+   "ai_hint": "Nhà khoa học lập dị.",
+   "tags": [
+    "female",
+    "adult",
+    "rc23"
+   ],
+   "rig": "blocky_v1",
+   "height_m": 1.86,
+   "face_system": "texture_face_v1",
+   "expressions": "face_system",
+   "actions": "rig",
+   "default_voice": "voc_mina",
+   "age_group": "adult",
+   "personality": "Nhà khoa học lập dị.",
+   "appearance_slots": {
+    "skin": {
+     "kind": "color",
+     "default": "#d9986b",
+     "palette": [
+      "#f6c39b",
+      "#d9986b",
+      "#8d563c",
+      "#6b3f32"
+     ]
+    },
+    "hair_style": {
+     "kind": "option",
+     "default": "bob",
+     "options": [
+      "short",
+      "long",
+      "ponytail",
+      "bun",
+      "spiky",
+      "bald",
+      "side_part",
+      "curly",
+      "afro",
+      "mohawk",
+      "bob",
+      "twin_tails",
+      "pigtails",
+      "braids",
+      "anime_long",
+      "messy",
+      "slick_back",
+      "buzz",
+      "hime",
+      "wavy",
+      "anime_spiky",
+      "emo",
+      "long_ponytail",
+      "space_buns"
+     ]
+    },
+    "hair_color": {
+     "kind": "color",
+     "default": "#2b1d3a",
+     "palette": [
+      "#201b2c",
+      "#5a321f",
+      "#c58b45",
+      "#d9d9e8",
+      "#e16f4d"
+     ]
+    },
+    "shirt": {
+     "kind": "color",
+     "default": "#f6f7f9"
+    },
+    "shirt_style": {
+     "kind": "option",
+     "default": "lab_coat",
+     "options": [
+      "tshirt",
+      "hoodie",
+      "jacket",
+      "shirt_tie",
+      "polo",
+      "school_uniform",
+      "apron",
+      "athletic",
+      "hero",
+      "robe",
+      "suit",
+      "dress",
+      "overalls",
+      "vest",
+      "tank_top",
+      "lab_coat",
+      "jersey",
+      "puffer",
+      "sailor",
+      "leather_jacket",
+      "sweater",
+      "cardigan",
+      "kimono",
+      "police",
+      "doctor",
+      "chef"
+     ]
+    },
+    "pants": {
+     "kind": "color",
+     "default": "#3a3f4b"
+    },
+    "shoes": {
+     "kind": "color",
+     "default": "#182233"
+    },
+    "eyes": {
+     "kind": "option",
+     "default": "round",
+     "options": [
+      "round",
+      "anime",
+      "dot"
+     ]
+    },
+    "eye_color": {
+     "kind": "color",
+     "default": "#3b2a1a"
+    },
+    "accessories": {
+     "kind": "options_multi",
+     "default": [
+      "glasses",
+      "beret"
+     ],
+     "options": [
+      "glasses",
+      "cap",
+      "beanie",
+      "tophat",
+      "bowtie",
+      "tie",
+      "backpack",
+      "badge",
+      "cape",
+      "scarf",
+      "helmet",
+      "headphones",
+      "crown",
+      "hair_bow",
+      "cat_ears",
+      "bunny_ears",
+      "goggles",
+      "beret",
+      "cowboy_hat",
+      "chef_hat",
+      "police_cap",
+      "sunglasses",
+      "earrings",
+      "necklace",
+      "watch",
+      "flower_clip",
+      "halo",
+      "horns",
+      "headband",
+      "bandana",
+      "face_mask",
+      "wings",
+      "star_clip",
+      "gold_chain",
+      "headset_mic"
+     ]
+    },
+    "height_scale": {
+     "kind": "number",
+     "default": 1.0,
+     "min": 0.6,
+     "max": 1.3
+    },
+    "facial_hair": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "mustache",
+      "beard",
+      "goatee",
+      "stubble"
+     ]
+    },
+    "sleeves": {
+     "kind": "option",
+     "default": "long",
+     "options": [
+      "long",
+      "short"
+     ]
+    },
+    "body_type": {
+     "kind": "option",
+     "default": "standard",
+     "options": [
+      "standard",
+      "slim",
+      "stocky",
+      "muscular",
+      "child",
+      "elder",
+      "tall",
+      "chubby"
+     ]
+    },
+    "accent": {
+     "kind": "color",
+     "default": "#c7243a"
+    },
+    "hair_color2": {
+     "kind": "color",
+     "default": ""
+    },
+    "skirt": {
+     "kind": "option",
+     "default": "none",
+     "options": [
+      "none",
+      "short",
+      "long",
+      "pleated"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1952 @@
+{
+ "schema": "blockstory.pack/1",
+ "pack": {
+  "pack_id": "ual_quaternius",
+  "name": "Quaternius Universal Animation Library 1+2 (retargeted)",
+  "version": "1.0.0",
+  "author": "Quaternius (animation), BlockStory (retarget)",
+  "description": "77 humanoid animations from Quaternius UAL 1 and 2 Standard (CC0), retargeted to the blocky_v1 rig.",
+  "license": {
+   "spdx": "CC0-1.0",
+   "redistributable": true,
+   "notes": "https://quaternius.com - CC0 1.0 Universal"
+  },
+  "compat": {
+   "engine": "godot-4.6",
+   "blockstory_min": "1.0.0",
+   "rigs": [
+    "blocky_v1"
+   ],
+   "face_systems": [
+    "texture_face_v1"
+   ]
+  }
+ },
+ "assets": [
+  {
+   "ai_hint": "Imported animation clip 'Crouch_Fwd_Loop' (2.0 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_crouch_fwd_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Crouch_Fwd_Loop",
+    "vi": "Crouch_Fwd_Loop"
+   },
+   "natural_duration": 2.0,
+   "retarget_clip": "clips/ual1_crouch_fwd_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Crouch_Idle_Loop' (2.9 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_crouch_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Crouch_Idle_Loop",
+    "vi": "Crouch_Idle_Loop"
+   },
+   "natural_duration": 2.933,
+   "retarget_clip": "clips/ual1_crouch_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Dance_Loop' (1.0 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_dance_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Dance_Loop",
+    "vi": "Dance_Loop"
+   },
+   "natural_duration": 1.0,
+   "retarget_clip": "clips/ual1_dance_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Driving_Loop' (1.7 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_driving_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Driving_Loop",
+    "vi": "Driving_Loop"
+   },
+   "natural_duration": 1.667,
+   "retarget_clip": "clips/ual1_driving_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Fixing_Kneeling' (5.2 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_fixing_kneeling",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Fixing_Kneeling",
+    "vi": "Fixing_Kneeling"
+   },
+   "natural_duration": 5.2,
+   "retarget_clip": "clips/ual1_fixing_kneeling.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Hit_Chest' (0.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_hit_chest",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Hit_Chest",
+    "vi": "Hit_Chest"
+   },
+   "natural_duration": 0.333,
+   "retarget_clip": "clips/ual1_hit_chest.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Hit_Head' (0.4 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_hit_head",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Hit_Head",
+    "vi": "Hit_Head"
+   },
+   "natural_duration": 0.433,
+   "retarget_clip": "clips/ual1_hit_head.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_Loop",
+    "vi": "Idle_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual1_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Talking_Loop' (2.9 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_idle_talking_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_Talking_Loop",
+    "vi": "Idle_Talking_Loop"
+   },
+   "natural_duration": 2.933,
+   "retarget_clip": "clips/ual1_idle_talking_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Torch_Loop' (1.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_idle_torch_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_Torch_Loop",
+    "vi": "Idle_Torch_Loop"
+   },
+   "natural_duration": 1.267,
+   "retarget_clip": "clips/ual1_idle_torch_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Interact' (2.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_interact",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Interact",
+    "vi": "Interact"
+   },
+   "natural_duration": 2.0,
+   "retarget_clip": "clips/ual1_interact.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Jog_Fwd_Loop' (0.9 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_jog_fwd_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Jog_Fwd_Loop",
+    "vi": "Jog_Fwd_Loop"
+   },
+   "natural_duration": 0.933,
+   "retarget_clip": "clips/ual1_jog_fwd_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Jump_Land' (1.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_jump_land",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Jump_Land",
+    "vi": "Jump_Land"
+   },
+   "natural_duration": 1.267,
+   "retarget_clip": "clips/ual1_jump_land.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Jump_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_jump_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Jump_Loop",
+    "vi": "Jump_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual1_jump_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'PickUp_Table' (0.8 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pickup_table",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "PickUp_Table",
+    "vi": "PickUp_Table"
+   },
+   "natural_duration": 0.833,
+   "retarget_clip": "clips/ual1_pickup_table.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Pistol_Aim_Down' (0.2 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pistol_aim_down",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Pistol_Aim_Down",
+    "vi": "Pistol_Aim_Down"
+   },
+   "natural_duration": 0.167,
+   "retarget_clip": "clips/ual1_pistol_aim_down.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Pistol_Aim_Neutral' (0.2 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pistol_aim_neutral",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Pistol_Aim_Neutral",
+    "vi": "Pistol_Aim_Neutral"
+   },
+   "natural_duration": 0.167,
+   "retarget_clip": "clips/ual1_pistol_aim_neutral.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Pistol_Aim_Up' (0.2 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pistol_aim_up",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Pistol_Aim_Up",
+    "vi": "Pistol_Aim_Up"
+   },
+   "natural_duration": 0.167,
+   "retarget_clip": "clips/ual1_pistol_aim_up.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Pistol_Idle_Loop' (1.7 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pistol_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Pistol_Idle_Loop",
+    "vi": "Pistol_Idle_Loop"
+   },
+   "natural_duration": 1.667,
+   "retarget_clip": "clips/ual1_pistol_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Pistol_Reload' (1.7 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pistol_reload",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Pistol_Reload",
+    "vi": "Pistol_Reload"
+   },
+   "natural_duration": 1.667,
+   "retarget_clip": "clips/ual1_pistol_reload.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Pistol_Shoot' (0.6 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_pistol_shoot",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Pistol_Shoot",
+    "vi": "Pistol_Shoot"
+   },
+   "natural_duration": 0.633,
+   "retarget_clip": "clips/ual1_pistol_shoot.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Punch_Cross' (1.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_punch_cross",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Punch_Cross",
+    "vi": "Punch_Cross"
+   },
+   "natural_duration": 1.0,
+   "retarget_clip": "clips/ual1_punch_cross.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Punch_Jab' (0.9 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_punch_jab",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Punch_Jab",
+    "vi": "Punch_Jab"
+   },
+   "natural_duration": 0.867,
+   "retarget_clip": "clips/ual1_punch_jab.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Push_Loop' (2.7 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_push_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Push_Loop",
+    "vi": "Push_Loop"
+   },
+   "natural_duration": 2.667,
+   "retarget_clip": "clips/ual1_push_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sitting_Enter' (1.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sitting_enter",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sitting_Enter",
+    "vi": "Sitting_Enter"
+   },
+   "natural_duration": 1.3,
+   "retarget_clip": "clips/ual1_sitting_enter.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sitting_Exit' (1.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sitting_exit",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sitting_Exit",
+    "vi": "Sitting_Exit"
+   },
+   "natural_duration": 1.033,
+   "retarget_clip": "clips/ual1_sitting_exit.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sitting_Idle_Loop' (1.7 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sitting_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Sitting_Idle_Loop",
+    "vi": "Sitting_Idle_Loop"
+   },
+   "natural_duration": 1.667,
+   "retarget_clip": "clips/ual1_sitting_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sitting_Talking_Loop' (2.9 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sitting_talking_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Sitting_Talking_Loop",
+    "vi": "Sitting_Talking_Loop"
+   },
+   "natural_duration": 2.933,
+   "retarget_clip": "clips/ual1_sitting_talking_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Spell_Simple_Enter' (0.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_spell_simple_enter",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Spell_Simple_Enter",
+    "vi": "Spell_Simple_Enter"
+   },
+   "natural_duration": 0.533,
+   "retarget_clip": "clips/ual1_spell_simple_enter.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Spell_Simple_Exit' (0.4 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_spell_simple_exit",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Spell_Simple_Exit",
+    "vi": "Spell_Simple_Exit"
+   },
+   "natural_duration": 0.433,
+   "retarget_clip": "clips/ual1_spell_simple_exit.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Spell_Simple_Idle_Loop' (2.1 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_spell_simple_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Spell_Simple_Idle_Loop",
+    "vi": "Spell_Simple_Idle_Loop"
+   },
+   "natural_duration": 2.1,
+   "retarget_clip": "clips/ual1_spell_simple_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Spell_Simple_Shoot' (0.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_spell_simple_shoot",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Spell_Simple_Shoot",
+    "vi": "Spell_Simple_Shoot"
+   },
+   "natural_duration": 0.5,
+   "retarget_clip": "clips/ual1_spell_simple_shoot.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sprint_Loop' (0.7 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sprint_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Sprint_Loop",
+    "vi": "Sprint_Loop"
+   },
+   "natural_duration": 0.667,
+   "retarget_clip": "clips/ual1_sprint_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Swim_Fwd_Loop' (1.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_swim_fwd_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Swim_Fwd_Loop",
+    "vi": "Swim_Fwd_Loop"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual1_swim_fwd_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Swim_Idle_Loop' (3.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_swim_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Swim_Idle_Loop",
+    "vi": "Swim_Idle_Loop"
+   },
+   "natural_duration": 3.333,
+   "retarget_clip": "clips/ual1_swim_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Attack' (1.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sword_attack",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Attack",
+    "vi": "Sword_Attack"
+   },
+   "natural_duration": 1.533,
+   "retarget_clip": "clips/ual1_sword_attack.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Idle' (1.7 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_sword_idle",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Idle",
+    "vi": "Sword_Idle"
+   },
+   "natural_duration": 1.667,
+   "retarget_clip": "clips/ual1_sword_idle.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Walk_Formal_Loop' (1.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_walk_formal_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Walk_Formal_Loop",
+    "vi": "Walk_Formal_Loop"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual1_walk_formal_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Walk_Loop' (1.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual1_walk_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 1 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Walk_Loop",
+    "vi": "Walk_Loop"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual1_walk_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Chest_Open' (1.4 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_chest_open",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Chest_Open",
+    "vi": "Chest_Open"
+   },
+   "natural_duration": 1.367,
+   "retarget_clip": "clips/ual2_chest_open.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'ClimbUp_1m' (0.7 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_climbup_1m",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "ClimbUp_1m",
+    "vi": "ClimbUp_1m"
+   },
+   "natural_duration": 0.667,
+   "retarget_clip": "clips/ual2_climbup_1m.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Consume' (1.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_consume",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Consume",
+    "vi": "Consume"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual2_consume.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Farm_Harvest' (2.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_farm_harvest",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Farm_Harvest",
+    "vi": "Farm_Harvest"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_farm_harvest.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Farm_PlantSeed' (2.8 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_farm_plantseed",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Farm_PlantSeed",
+    "vi": "Farm_PlantSeed"
+   },
+   "natural_duration": 2.767,
+   "retarget_clip": "clips/ual2_farm_plantseed.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Farm_Watering' (3.8 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_farm_watering",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Farm_Watering",
+    "vi": "Farm_Watering"
+   },
+   "natural_duration": 3.8,
+   "retarget_clip": "clips/ual2_farm_watering.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_FoldArms_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_foldarms_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_FoldArms_Loop",
+    "vi": "Idle_FoldArms_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_idle_foldarms_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Lantern_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_lantern_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_Lantern_Loop",
+    "vi": "Idle_Lantern_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_idle_lantern_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_No_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_no_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_No_Loop",
+    "vi": "Idle_No_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_idle_no_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Rail_Call' (2.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_rail_call",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Idle_Rail_Call",
+    "vi": "Idle_Rail_Call"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_idle_rail_call.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Rail_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_rail_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_Rail_Loop",
+    "vi": "Idle_Rail_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_idle_rail_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Shield_Break' (1.1 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_shield_break",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Idle_Shield_Break",
+    "vi": "Idle_Shield_Break"
+   },
+   "natural_duration": 1.067,
+   "retarget_clip": "clips/ual2_idle_shield_break.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_Shield_Loop' (2.5 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_shield_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_Shield_Loop",
+    "vi": "Idle_Shield_Loop"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_idle_shield_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Idle_TalkingPhone_Loop' (2.9 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_idle_talkingphone_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Idle_TalkingPhone_Loop",
+    "vi": "Idle_TalkingPhone_Loop"
+   },
+   "natural_duration": 2.933,
+   "retarget_clip": "clips/ual2_idle_talkingphone_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Melee_Hook' (0.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_melee_hook",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Melee_Hook",
+    "vi": "Melee_Hook"
+   },
+   "natural_duration": 0.467,
+   "retarget_clip": "clips/ual2_melee_hook.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Melee_Hook_Rec' (0.6 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_melee_hook_rec",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Melee_Hook_Rec",
+    "vi": "Melee_Hook_Rec"
+   },
+   "natural_duration": 0.6,
+   "retarget_clip": "clips/ual2_melee_hook_rec.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'NinjaJump_Idle_Loop' (2.0 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_ninjajump_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "NinjaJump_Idle_Loop",
+    "vi": "NinjaJump_Idle_Loop"
+   },
+   "natural_duration": 2.0,
+   "retarget_clip": "clips/ual2_ninjajump_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'NinjaJump_Land' (1.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_ninjajump_land",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "NinjaJump_Land",
+    "vi": "NinjaJump_Land"
+   },
+   "natural_duration": 1.267,
+   "retarget_clip": "clips/ual2_ninjajump_land.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'OverhandThrow' (1.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_overhandthrow",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "OverhandThrow",
+    "vi": "OverhandThrow"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual2_overhandthrow.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Shield_Dash' (1.1 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_shield_dash",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Shield_Dash",
+    "vi": "Shield_Dash"
+   },
+   "natural_duration": 1.1,
+   "retarget_clip": "clips/ual2_shield_dash.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Shield_OneShot' (0.8 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_shield_oneshot",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Shield_OneShot",
+    "vi": "Shield_OneShot"
+   },
+   "natural_duration": 0.833,
+   "retarget_clip": "clips/ual2_shield_oneshot.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Slide_Exit' (0.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_slide_exit",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Slide_Exit",
+    "vi": "Slide_Exit"
+   },
+   "natural_duration": 0.5,
+   "retarget_clip": "clips/ual2_slide_exit.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Slide_Loop' (2.0 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_slide_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Slide_Loop",
+    "vi": "Slide_Loop"
+   },
+   "natural_duration": 2.0,
+   "retarget_clip": "clips/ual2_slide_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Block' (1.2 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_block",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Block",
+    "vi": "Sword_Block"
+   },
+   "natural_duration": 1.233,
+   "retarget_clip": "clips/ual2_sword_block.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Dash' (1.6 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_dash",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Dash",
+    "vi": "Sword_Dash"
+   },
+   "natural_duration": 1.567,
+   "retarget_clip": "clips/ual2_sword_dash.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Heavy_Combo' (4.3 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_heavy_combo",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Heavy_Combo",
+    "vi": "Sword_Heavy_Combo"
+   },
+   "natural_duration": 4.333,
+   "retarget_clip": "clips/ual2_sword_heavy_combo.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Regular_A' (0.4 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_regular_a",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Regular_A",
+    "vi": "Sword_Regular_A"
+   },
+   "natural_duration": 0.433,
+   "retarget_clip": "clips/ual2_sword_regular_a.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Regular_A_Rec' (1.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_regular_a_rec",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Regular_A_Rec",
+    "vi": "Sword_Regular_A_Rec"
+   },
+   "natural_duration": 0.967,
+   "retarget_clip": "clips/ual2_sword_regular_a_rec.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Regular_B' (0.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_regular_b",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Regular_B",
+    "vi": "Sword_Regular_B"
+   },
+   "natural_duration": 0.533,
+   "retarget_clip": "clips/ual2_sword_regular_b.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Regular_B_Rec' (1.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_regular_b_rec",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Regular_B_Rec",
+    "vi": "Sword_Regular_B_Rec"
+   },
+   "natural_duration": 1.033,
+   "retarget_clip": "clips/ual2_sword_regular_b_rec.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Regular_C' (2.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_regular_c",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Regular_C",
+    "vi": "Sword_Regular_C"
+   },
+   "natural_duration": 2.0,
+   "retarget_clip": "clips/ual2_sword_regular_c.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Sword_Regular_Combo' (3.0 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_sword_regular_combo",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Sword_Regular_Combo",
+    "vi": "Sword_Regular_Combo"
+   },
+   "natural_duration": 3.0,
+   "retarget_clip": "clips/ual2_sword_regular_combo.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'TreeChopping_Loop' (1.0 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_treechopping_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "TreeChopping_Loop",
+    "vi": "TreeChopping_Loop"
+   },
+   "natural_duration": 0.967,
+   "retarget_clip": "clips/ual2_treechopping_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Walk_Carry_Loop' (2.0 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_walk_carry_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Walk_Carry_Loop",
+    "vi": "Walk_Carry_Loop"
+   },
+   "natural_duration": 2.0,
+   "retarget_clip": "clips/ual2_walk_carry_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Yes' (2.5 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_yes",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Yes",
+    "vi": "Yes"
+   },
+   "natural_duration": 2.5,
+   "retarget_clip": "clips/ual2_yes.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Zombie_Idle_Loop' (1.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_zombie_idle_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Zombie_Idle_Loop",
+    "vi": "Zombie_Idle_Loop"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual2_zombie_idle_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Zombie_Scratch' (1.8 s). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_zombie_scratch",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": false,
+   "name": {
+    "en": "Zombie_Scratch",
+    "vi": "Zombie_Scratch"
+   },
+   "natural_duration": 1.8,
+   "retarget_clip": "clips/ual2_zombie_scratch.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  },
+  {
+   "ai_hint": "Imported animation clip 'Zombie_Walk_Fwd_Loop' (1.3 s, loop). Use as a full-body action or with layer upper/arm_l/arm_r/head.",
+   "blend_in": 0.25,
+   "blend_out": 0.25,
+   "category": "quaternius_ual",
+   "id": "act_ual2_zombie_walk_fwd_loop",
+   "layer": "full",
+   "license": {
+    "spdx": "CC0-1.0",
+    "redistributable": true,
+    "notes": "Animation by Quaternius, Universal Animation Library 2 (Standard), CC0 1.0. Retargeted to blocky_v1 by BlockStory RC20."
+   },
+   "loop": true,
+   "name": {
+    "en": "Zombie_Walk_Fwd_Loop",
+    "vi": "Zombie_Walk_Fwd_Loop"
+   },
+   "natural_duration": 1.333,
+   "retarget_clip": "clips/ual2_zombie_walk_fwd_loop.json",
+   "rig": "blocky_v1",
+   "source": "retarget",
+   "status": "experimental",
+   "type": "action",
+   "version": "1.0.0"
+  }
+ ]
+}

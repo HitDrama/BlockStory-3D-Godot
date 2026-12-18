@@ -1,0 +1,2395 @@
+{
+ "schema": "blockstory.pack/1",
+ "pack": {
+  "pack_id": "horror_rc29",
+  "name": "RC29 Âm thanh & đạo cụ kinh dị",
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Âm nền rền, chuông tháp, tim đập, cửa kẽo kẹt, thì thầm, nốt hù dọa, hộp nhạc, 2 nhạc nền kinh dị; đèn lồng, nến, gương, búp bê, mặt nạ, bức vẽ.",
+  "license": {
+   "spdx": "LicenseRef-Own",
+   "redistributable": true,
+   "notes": "Tài sản tự làm cho BlockStory"
+  },
+  "compat": {
+   "engine": "godot-4.6",
+   "blockstory_min": "1.0.0",
+   "rigs": [
+    "blocky_v1"
+   ],
+   "face_systems": [
+    "texture_face_v1"
+   ]
+  }
+ },
+ "assets": [
+  {
+   "id": "amb_horror_drone_01",
+   "type": "ambient",
+   "name": {
+    "vi": "Nền kinh dị (gió + rền trầm)",
+    "en": "Horror drone"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Âm nền rền trầm + gió rít, thỉnh thoảng tiếng gỗ kẽo kẹt xa – dùng cho thị trấn ban đêm, hầm, nghĩa địa.",
+   "path": "res://packs/horror_rc29/audio/amb_horror_drone_01.wav",
+   "duration": 24.0,
+   "loop": true,
+   "loudness_lufs": -28.74,
+   "peak_db": -14.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ]
+  },
+  {
+   "id": "sfx_bell_toll_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Chuông tháp ngân",
+    "en": "Bell toll"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Một tiếng chuông lớn ngân dài (tháp đồng hồ, giờ giới nghiêm, nửa đêm).",
+   "path": "res://packs/horror_rc29/audio/sfx_bell_toll_01.wav",
+   "duration": 7.0,
+   "loop": false,
+   "loudness_lufs": -18.9,
+   "peak_db": -2.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_heartbeat_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Tim đập",
+    "en": "Heartbeat"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Hai nhịp tim thình thịch – lúc sợ hãi, nín thở.",
+   "path": "res://packs/horror_rc29/audio/sfx_heartbeat_01.wav",
+   "duration": 2.6,
+   "loop": false,
+   "loudness_lufs": -19.67,
+   "peak_db": -3.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_door_creak_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Cửa kẽo kẹt",
+    "en": "Door creak"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Cửa gỗ mở chậm kẽo kẹt.",
+   "path": "res://packs/horror_rc29/audio/sfx_door_creak_01.wav",
+   "duration": 2.2,
+   "loop": false,
+   "loudness_lufs": -22.95,
+   "peak_db": -4.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_whisper_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Tiếng thì thầm",
+    "en": "Whisper"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Tiếng thì thầm không rõ lời (ma quỷ, bóng tối gọi tên).",
+   "path": "res://packs/horror_rc29/audio/sfx_whisper_01.wav",
+   "duration": 2.8,
+   "loop": false,
+   "loudness_lufs": -25.04,
+   "peak_db": -6.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_horror_stinger_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Nốt hù dọa",
+    "en": "Horror stinger"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Cú đánh dàn dây chói + tiếng dội trầm – khoảnh khắc lộ quái vật / twist.",
+   "path": "res://packs/horror_rc29/audio/sfx_horror_stinger_01.wav",
+   "duration": 3.0,
+   "loop": false,
+   "loudness_lufs": -19.07,
+   "peak_db": -1.5,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_music_box_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Hộp nhạc",
+    "en": "Music box"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Giai điệu hộp nhạc buồn, lệch tông nhẹ – búp bê, phòng trẻ em, ký ức.",
+   "path": "res://packs/horror_rc29/audio/sfx_music_box_01.wav",
+   "duration": 7.0,
+   "loop": false,
+   "loudness_lufs": -17.25,
+   "peak_db": -4.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_clock_tick_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Đồng hồ tích tắc",
+    "en": "Clock ticking"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Tiếng tích tắc đếm giờ (đếm ngược, chờ nửa đêm).",
+   "path": "res://packs/horror_rc29/audio/sfx_clock_tick_01.wav",
+   "duration": 4.0,
+   "loop": false,
+   "loudness_lufs": -29.64,
+   "peak_db": -1.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "sfx_distant_wail_01",
+   "type": "sfx",
+   "name": {
+    "vi": "Tiếng rú xa",
+    "en": "Distant wail"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Tiếng rú/hú xa không rõ của ai – rừng, sương mù.",
+   "path": "res://packs/horror_rc29/audio/sfx_distant_wail_01.wav",
+   "duration": 3.2,
+   "loop": false,
+   "loudness_lufs": -21.17,
+   "peak_db": -8.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "category": "horror"
+  },
+  {
+   "id": "bgm_creepy_lullaby_01",
+   "type": "bgm",
+   "name": {
+    "vi": "Ru con rùng rợn",
+    "en": "Creepy lullaby"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Nhạc nền hộp nhạc ru con giọng thứ trên nền pad trầm – kể chuyện kinh dị nhẹ, bí ẩn.",
+   "path": "res://packs/horror_rc29/audio/bgm_creepy_lullaby_01.wav",
+   "duration": 32.0,
+   "loop": true,
+   "loudness_lufs": -17.34,
+   "peak_db": -3.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "bpm": 75,
+   "mood": [
+    "horror",
+    "scary",
+    "mystery"
+   ],
+   "intensity": 1
+  },
+  {
+   "id": "bgm_dread_01",
+   "type": "bgm",
+   "name": {
+    "vi": "Nỗi sợ dâng",
+    "en": "Dread"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tự tổng hợp bằng thuật toán (synth_horror.py) cho BlockStory, không dùng mẫu âm thanh bên ngoài; được phân phối kèm tool."
+   },
+   "ai_hint": "Nhạc nền căng: rền trầm + nhịp tim + tiếng thủy tinh cao – leo thang, cao trào.",
+   "path": "res://packs/horror_rc29/audio/bgm_dread_01.wav",
+   "duration": 28.5,
+   "loop": true,
+   "loudness_lufs": -16.28,
+   "peak_db": -3.0,
+   "tags": [
+    "horror",
+    "rc29"
+   ],
+   "bpm": 60,
+   "mood": [
+    "horror",
+    "scary",
+    "mystery"
+   ],
+   "intensity": 3
+  },
+  {
+   "id": "prp_lantern_01",
+   "type": "prop",
+   "name": {
+    "vi": "Đèn lồng cầm tay",
+    "en": "Hand lantern"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Đèn lồng dầu cầm tay, tỏa ánh sáng vàng thật (chiếu sáng mặt người cầm trong đêm).",
+   "builder": {
+    "model": "lantern"
+   },
+   "tags": [
+    "small",
+    "horror",
+    "rc29"
+   ],
+   "size_m": [
+    0.17,
+    0.36,
+    0.17
+   ],
+   "grip_points": [
+    {
+     "id": "grip",
+     "hand": "any",
+     "position": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prp_candle_01",
+   "type": "prop",
+   "name": {
+    "vi": "Cây nến",
+    "en": "Candle"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Cây nến có lửa và ánh sáng thật – phòng tối, hầm, nghi lễ.",
+   "builder": {
+    "model": "candle"
+   },
+   "tags": [
+    "small",
+    "horror",
+    "rc29"
+   ],
+   "size_m": [
+    0.14,
+    0.2,
+    0.14
+   ],
+   "grip_points": [
+    {
+     "id": "grip",
+     "hand": "any",
+     "position": [
+      0,
+      0.03,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prp_hand_mirror_01",
+   "type": "prop",
+   "name": {
+    "vi": "Gương cầm tay",
+    "en": "Hand mirror"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Gương bạc cầm tay – soi thấy thứ không nên thấy.",
+   "builder": {
+    "model": "hand_mirror"
+   },
+   "tags": [
+    "small",
+    "horror",
+    "rc29"
+   ],
+   "size_m": [
+    0.15,
+    0.28,
+    0.03
+   ],
+   "grip_points": [
+    {
+     "id": "grip",
+     "hand": "any",
+     "position": [
+      0,
+      0.04,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prp_old_doll_01",
+   "type": "prop",
+   "name": {
+    "vi": "Búp bê cũ",
+    "en": "Old doll"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Búp bê sứ cũ mắt đen – đồ vật gieo-trả trong truyện kinh dị.",
+   "builder": {
+    "model": "old_doll"
+   },
+   "tags": [
+    "small",
+    "horror",
+    "rc29"
+   ],
+   "size_m": [
+    0.16,
+    0.28,
+    0.1
+   ],
+   "grip_points": [
+    {
+     "id": "grip",
+     "hand": "any",
+     "position": [
+      0,
+      0.12,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prp_white_mask_01",
+   "type": "prop",
+   "name": {
+    "vi": "Mặt nạ trắng",
+    "en": "White mask"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Mặt nạ trắng không miệng (giống mặt của Gã Cao Không Mặt).",
+   "builder": {
+    "model": "white_mask"
+   },
+   "tags": [
+    "small",
+    "horror",
+    "rc29"
+   ],
+   "size_m": [
+    0.22,
+    0.28,
+    0.08
+   ],
+   "grip_points": [
+    {
+     "id": "grip",
+     "hand": "any",
+     "position": [
+      0,
+      0.04,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prp_crayon_drawing_01",
+   "type": "prop",
+   "name": {
+    "vi": "Bức vẽ bút sáp",
+    "en": "Crayon drawing"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Tờ giấy vẽ nguệch ngoạc bằng bút sáp của trẻ con – manh mối.",
+   "builder": {
+    "model": "crayon_drawing"
+   },
+   "tags": [
+    "small",
+    "horror",
+    "rc29"
+   ],
+   "size_m": [
+    0.24,
+    0.01,
+    0.18
+   ],
+   "grip_points": [
+    {
+     "id": "grip",
+     "hand": "any",
+     "position": [
+      0.12,
+      0.003,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "env_old_house_living_01",
+   "type": "environment",
+   "name": {
+    "vi": "Phòng khách nhà cổ",
+    "en": "Old house living room"
+   },
+   "version": "0.1.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Phòng khách nhà cổ (RC29 kinh dị): giấy dán tường tối, sàn gỗ sẫm, đèn chùm nến – không đồ hiện đại. Ban đêm dùng lgt_rc12_night hoặc lgt_cinematic_moody; tắt đèn: light_change → lgt_night_moon. Điểm đứng: door, sofa, armchair, room_center, by_window",
+   "tags": [
+    "home",
+    "horror",
+    "interior",
+    "old",
+    "rc29"
+   ],
+   "interior": true,
+   "derived": true,
+   "builder": {
+    "kit": "home_v1",
+    "seed": 32,
+    "layout": {
+     "type": "interior",
+     "size": [
+      8,
+      3.0,
+      6
+     ],
+     "floor": {
+      "material": "wood",
+      "color": "#3f2b1d"
+     },
+     "walls": {
+      "north": {
+       "material": "paint",
+       "color": "#5b4636"
+      },
+      "south": {
+       "material": "paint",
+       "color": "#5b4636",
+       "openings": [
+        {
+         "kind": "door",
+         "offset": 1.2000000000000002,
+         "width": 1.0,
+         "height": 2.1,
+         "spot": "door"
+        }
+       ]
+      },
+      "east": {
+       "material": "paint",
+       "color": "#5b4636"
+      },
+      "west": {
+       "material": "paint",
+       "color": "#5b4636",
+       "openings": [
+        {
+         "kind": "window",
+         "offset": 3.0,
+         "width": 1.8,
+         "height": 1.3,
+         "sill": 0.9
+        }
+       ]
+      }
+     },
+     "ceiling": {
+      "lights": "candle",
+      "color": "#3a3029"
+     },
+     "items": [
+      {
+       "piece": "sofa",
+       "position": [
+        0.0,
+        0,
+        1.75
+       ],
+       "spot": "sofa",
+       "color": "#2f5fb8"
+      },
+      {
+       "piece": "armchair",
+       "position": [
+        -2.7,
+        0,
+        0.2
+       ],
+       "rotation_deg": 90,
+       "spot": "armchair",
+       "color": "#8a5a34"
+      },
+      {
+       "piece": "coffee_table",
+       "position": [
+        0.0,
+        0,
+        0.45
+       ],
+       "slot": "coffee_table_top"
+      },
+      {
+       "piece": "rug",
+       "position": [
+        0.0,
+        0,
+        0.7
+       ],
+       "color": "#2b4fa0"
+      },
+      {
+       "piece": "floor_lamp",
+       "position": [
+        -3.4,
+        0,
+        2.4
+       ]
+      },
+      {
+       "piece": "picture_frames",
+       "position": [
+        2.2,
+        0,
+        -2.98
+       ],
+       "rotation_deg": 180,
+       "text": "MOM & DAD|LILY|MAX"
+      },
+      {
+       "piece": "bookshelf",
+       "position": [
+        3.72,
+        0,
+        -0.8
+       ],
+       "rotation_deg": -90
+      },
+      {
+       "piece": "plant_pot",
+       "position": [
+        3.4,
+        0,
+        2.4
+       ]
+      }
+     ],
+     "extra_spots": [
+      {
+       "id": "room_center",
+       "kind": "stand",
+       "position": [
+        0.0,
+        0,
+        -0.9
+       ],
+       "facing_deg": 0,
+       "capacity": 2
+      },
+      {
+       "id": "by_window",
+       "kind": "stand",
+       "position": [
+        -3.2,
+        0,
+        -1.6
+       ],
+       "facing_deg": -90,
+       "capacity": 1
+      }
+     ],
+     "paths": [
+      {
+       "id": "door_to_sofa",
+       "from": "door",
+       "to": "sofa"
+      }
+     ]
+    }
+   },
+   "vram_mb_estimate": 130,
+   "bounds": {
+    "min": [
+     -4.0,
+     0.0,
+     -3.0
+    ],
+    "max": [
+     4.0,
+     3.0,
+     3.0
+    ]
+   },
+   "spots": [
+    {
+     "id": "door",
+     "kind": "door",
+     "position": [
+      2.8,
+      0.0,
+      2.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 1
+    },
+    {
+     "id": "sofa",
+     "kind": "sit",
+     "position": [
+      0.0,
+      0.0,
+      1.65
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3,
+     "sit_height": 0.5
+    },
+    {
+     "id": "armchair",
+     "kind": "sit",
+     "position": [
+      -2.65,
+      0.0,
+      0.2
+     ],
+     "facing_deg": 90.0,
+     "capacity": 1,
+     "sit_height": 0.5
+    },
+    {
+     "id": "room_center",
+     "kind": "stand",
+     "position": [
+      0.0,
+      0.0,
+      -0.9
+     ],
+     "facing_deg": 0.0,
+     "capacity": 2.0
+    },
+    {
+     "id": "by_window",
+     "kind": "stand",
+     "position": [
+      -3.2,
+      0.0,
+      -1.6
+     ],
+     "facing_deg": -90.0,
+     "capacity": 1.0
+    }
+   ],
+   "camera_points": [
+    {
+     "id": "establishing_back",
+     "position": [
+      3.3,
+      2.6,
+      2.5
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      -1.5
+     ],
+     "fov": 55,
+     "shot": "establishing"
+    },
+    {
+     "id": "front_wide",
+     "position": [
+      0.0,
+      1.7,
+      -2.5
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      1.5
+     ],
+     "fov": 50,
+     "shot": "wide"
+    },
+    {
+     "id": "door_view",
+     "position": [
+      2.523,
+      1.6,
+      -0.692
+     ],
+     "look_at": [
+      2.8,
+      1.3,
+      2.4
+     ],
+     "fov": 45,
+     "shot": "medium"
+    }
+   ],
+   "defaults": {
+    "lighting": "lgt_day_soft",
+    "ambient": "amb_room_tone_01",
+    "time_of_day": [
+     "morning",
+     "noon",
+     "afternoon",
+     "evening",
+     "night"
+    ]
+   },
+   "ambience": [
+    "amb_room_tone_01"
+   ],
+   "surface": "wood",
+   "prop_slots": [
+    {
+     "id": "coffee_table_top",
+     "position": [
+      -0.2,
+      0.45,
+      0.45
+     ],
+     "accepts": [
+      "small",
+      "book",
+      "food"
+     ]
+    }
+   ],
+   "obstacles": [
+    {
+     "id": "wall_north",
+     "center": [
+      0.0,
+      1.5,
+      -3.075
+     ],
+     "size": [
+      8.0,
+      3.0,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_south",
+     "center": [
+      0.0,
+      1.5,
+      3.075
+     ],
+     "size": [
+      8.0,
+      3.0,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_east",
+     "center": [
+      4.075,
+      1.5,
+      0.0
+     ],
+     "size": [
+      0.15,
+      3.0,
+      6.0
+     ]
+    },
+    {
+     "id": "wall_west",
+     "center": [
+      -4.075,
+      1.5,
+      0.0
+     ],
+     "size": [
+      0.15,
+      3.0,
+      6.0
+     ]
+    },
+    {
+     "id": "sofa_1",
+     "center": [
+      0.0,
+      0.45,
+      1.75
+     ],
+     "size": [
+      2.22,
+      0.9,
+      0.9
+     ],
+     "view_h": 0.9
+    },
+    {
+     "id": "armchair_1",
+     "center": [
+      -2.7,
+      0.45,
+      0.2
+     ],
+     "size": [
+      0.85,
+      0.9,
+      0.94
+     ],
+     "view_h": 0.9
+    },
+    {
+     "id": "coffee_table_1",
+     "center": [
+      0.0,
+      0.275,
+      0.45
+     ],
+     "size": [
+      1.2,
+      0.55,
+      0.6
+     ],
+     "view_h": 0.45
+    },
+    {
+     "id": "floor_lamp_1",
+     "center": [
+      -3.4,
+      0.875,
+      2.4
+     ],
+     "size": [
+      0.546,
+      1.75,
+      0.56
+     ],
+     "view_h": 1.75
+    },
+    {
+     "id": "picture_frames_1",
+     "center": [
+      2.2,
+      1.775,
+      -2.95
+     ],
+     "size": [
+      1.65,
+      0.5,
+      0.06
+     ],
+     "view_h": 2.025
+    },
+    {
+     "id": "bookshelf_1",
+     "center": [
+      3.72,
+      0.95,
+      -0.8
+     ],
+     "size": [
+      0.42,
+      1.9,
+      1.62
+     ]
+    },
+    {
+     "id": "plant_pot_1",
+     "center": [
+      3.4,
+      0.5,
+      2.4
+     ],
+     "size": [
+      0.6,
+      1.0,
+      0.6
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "door_to_sofa",
+     "points": [
+      [
+       2.8,
+       0.0,
+       2.4
+      ],
+      [
+       1.0,
+       0.0,
+       2.5
+      ],
+      [
+       0.0,
+       0.0,
+       2.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.65
+      ]
+     ],
+     "connects": [
+      "door",
+      "sofa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "env_old_house_bedroom_01",
+   "type": "environment",
+   "name": {
+    "vi": "Phòng ngủ nhà cổ",
+    "en": "Old house bedroom"
+   },
+   "version": "0.1.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Phòng ngủ nhà cổ (RC29 kinh dị): giấy dán tường tối, sàn gỗ sẫm, đèn chùm nến – không đồ hiện đại. Ban đêm dùng lgt_rc12_night hoặc lgt_cinematic_moody; tắt đèn: light_change → lgt_night_moon. Điểm đứng: door, bed, toy_shelf, desk_chair, play_area",
+   "tags": [
+    "home",
+    "horror",
+    "interior",
+    "kids",
+    "old",
+    "rc29"
+   ],
+   "interior": true,
+   "derived": true,
+   "builder": {
+    "kit": "home_v1",
+    "seed": 152,
+    "layout": {
+     "type": "interior",
+     "size": [
+      5.6,
+      2.8,
+      4.6
+     ],
+     "floor": {
+      "material": "wood",
+      "color": "#3f2b1d"
+     },
+     "walls": {
+      "north": {
+       "material": "paint",
+       "color": "#4c5646"
+      },
+      "south": {
+       "material": "paint",
+       "color": "#4c5646",
+       "openings": [
+        {
+         "kind": "door",
+         "offset": 0.9999999999999998,
+         "width": 1.0,
+         "height": 2.1,
+         "spot": "door"
+        }
+       ]
+      },
+      "east": {
+       "material": "paint",
+       "color": "#4c5646"
+      },
+      "west": {
+       "material": "paint",
+       "color": "#4c5646",
+       "openings": [
+        {
+         "kind": "window",
+         "offset": 2.3,
+         "width": 1.4,
+         "height": 1.3,
+         "sill": 0.9
+        }
+       ]
+      }
+     },
+     "ceiling": {
+      "lights": "candle",
+      "color": "#3a3029"
+     },
+     "items": [
+      {
+       "piece": "bed",
+       "position": [
+        -1.55,
+        0,
+        -1.33
+       ],
+       "rotation_deg": 180,
+       "spot": "bed",
+       "color": "#6fa8dc"
+      },
+      {
+       "piece": "toy_shelf",
+       "position": [
+        1.2,
+        0,
+        -2.08
+       ],
+       "rotation_deg": 180,
+       "spot": "toy_shelf"
+      },
+      {
+       "piece": "desk_home",
+       "position": [
+        2.25,
+        0,
+        1.0
+       ],
+       "rotation_deg": -90,
+       "spot": "desk_chair",
+       "slot": "desk_top"
+      },
+      {
+       "piece": "rug",
+       "position": [
+        -0.2,
+        0,
+        0.5
+       ],
+       "color": "#f2b51c"
+      },
+      {
+       "piece": "obj_teddy_bear",
+       "position": [
+        -1.0,
+        0,
+        -1.6
+       ],
+       "rotation_deg": 180
+      }
+     ],
+     "extra_spots": [
+      {
+       "id": "play_area",
+       "kind": "stand",
+       "position": [
+        -0.2,
+        0,
+        0.6
+       ],
+       "facing_deg": 180,
+       "capacity": 2
+      }
+     ],
+     "paths": [
+      {
+       "id": "door_to_shelf",
+       "from": "door",
+       "to": "toy_shelf"
+      }
+     ]
+    }
+   },
+   "vram_mb_estimate": 110,
+   "bounds": {
+    "min": [
+     -2.8,
+     0.0,
+     -2.3
+    ],
+    "max": [
+     2.8,
+     2.8,
+     2.3
+    ]
+   },
+   "spots": [
+    {
+     "id": "door",
+     "kind": "door",
+     "position": [
+      1.8,
+      0.0,
+      1.7
+     ],
+     "facing_deg": 0.0,
+     "capacity": 1
+    },
+    {
+     "id": "bed",
+     "kind": "bed",
+     "position": [
+      -1.55,
+      0.0,
+      -1.13
+     ],
+     "facing_deg": -90.0,
+     "capacity": 1,
+     "sit_height": 0.55
+    },
+    {
+     "id": "toy_shelf",
+     "kind": "stand",
+     "position": [
+      1.2,
+      0.0,
+      -1.38
+     ],
+     "facing_deg": 0.0,
+     "capacity": 1
+    },
+    {
+     "id": "desk_chair",
+     "kind": "sit",
+     "position": [
+      2.8,
+      0.0,
+      1.1
+     ],
+     "facing_deg": -90.0,
+     "capacity": 1,
+     "sit_height": 0.42
+    },
+    {
+     "id": "play_area",
+     "kind": "stand",
+     "position": [
+      -0.2,
+      0.0,
+      0.6
+     ],
+     "facing_deg": 180.0,
+     "capacity": 2.0
+    }
+   ],
+   "camera_points": [
+    {
+     "id": "establishing_back",
+     "position": [
+      2.1,
+      2.5,
+      1.8
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      -1.15
+     ],
+     "fov": 55,
+     "shot": "establishing"
+    },
+    {
+     "id": "front_wide",
+     "position": [
+      0.0,
+      1.7,
+      -1.8
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      1.15
+     ],
+     "fov": 50,
+     "shot": "wide"
+    },
+    {
+     "id": "door_view",
+     "position": [
+      2.4,
+      1.6,
+      -1.3
+     ],
+     "look_at": [
+      1.8,
+      1.3,
+      1.7
+     ],
+     "fov": 45,
+     "shot": "medium"
+    }
+   ],
+   "defaults": {
+    "lighting": "lgt_day_soft",
+    "ambient": "amb_room_tone_01",
+    "time_of_day": [
+     "morning",
+     "noon",
+     "afternoon",
+     "evening",
+     "night"
+    ]
+   },
+   "ambience": [
+    "amb_room_tone_01"
+   ],
+   "surface": "wood",
+   "prop_slots": [
+    {
+     "id": "desk_top",
+     "position": [
+      2.25,
+      0.77,
+      0.9
+     ],
+     "accepts": [
+      "small",
+      "book"
+     ]
+    }
+   ],
+   "obstacles": [
+    {
+     "id": "wall_north",
+     "center": [
+      0.0,
+      1.4,
+      -2.375
+     ],
+     "size": [
+      5.6,
+      2.8,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_south",
+     "center": [
+      0.0,
+      1.4,
+      2.375
+     ],
+     "size": [
+      5.6,
+      2.8,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_east",
+     "center": [
+      2.875,
+      1.4,
+      0.0
+     ],
+     "size": [
+      0.15,
+      2.8,
+      4.6
+     ]
+    },
+    {
+     "id": "wall_west",
+     "center": [
+      -2.875,
+      1.4,
+      0.0
+     ],
+     "size": [
+      0.15,
+      2.8,
+      4.6
+     ]
+    },
+    {
+     "id": "bed_1",
+     "center": [
+      -1.55,
+      0.45,
+      -1.34
+     ],
+     "size": [
+      1.1,
+      0.9,
+      2.02
+     ],
+     "view_h": 0.66
+    },
+    {
+     "id": "toy_shelf_1",
+     "center": [
+      1.2,
+      0.61,
+      -2.075
+     ],
+     "size": [
+      1.2,
+      1.22,
+      0.36
+     ],
+     "view_h": 1.22
+    },
+    {
+     "id": "desk_home_1",
+     "center": [
+      2.485,
+      0.585,
+      1.0
+     ],
+     "size": [
+      1.07,
+      1.17,
+      1.2
+     ],
+     "view_h": 0.765,
+     "poles": [
+      [
+       2.4,
+       1.4,
+       0.77,
+       1.17,
+       0.088
+      ]
+     ]
+    },
+    {
+     "id": "decor_corner_w_s",
+     "center": [
+      -2.35,
+      0.375,
+      1.85
+     ],
+     "size": [
+      0.55,
+      0.75,
+      0.5
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "door_to_shelf",
+     "points": [
+      [
+       1.8,
+       0.0,
+       1.7
+      ],
+      [
+       1.45,
+       0.0,
+       1.7
+      ],
+      [
+       1.2,
+       0.0,
+       -1.38
+      ]
+     ],
+     "connects": [
+      "door",
+      "toy_shelf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "env_old_house_dining_01",
+   "type": "environment",
+   "name": {
+    "vi": "Phòng ăn nhà cổ",
+    "en": "Old house dining room"
+   },
+   "version": "0.1.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Phòng ăn nhà cổ (RC29 kinh dị): giấy dán tường tối, sàn gỗ sẫm, đèn chùm nến – không đồ hiện đại. Ban đêm dùng lgt_rc12_night hoặc lgt_cinematic_moody; tắt đèn: light_change → lgt_night_moon. Điểm đứng: door, dining_table, dining_side",
+   "tags": [
+    "dining",
+    "home",
+    "horror",
+    "interior",
+    "old",
+    "rc29"
+   ],
+   "interior": true,
+   "derived": true,
+   "builder": {
+    "kit": "home_v1",
+    "seed": 171,
+    "layout": {
+     "type": "interior",
+     "size": [
+      6,
+      2.8,
+      5
+     ],
+     "floor": {
+      "material": "wood",
+      "color": "#3a281c"
+     },
+     "walls": {
+      "north": {
+       "material": "paint",
+       "color": "#5a3a33"
+      },
+      "south": {
+       "material": "paint",
+       "color": "#5a3a33",
+       "openings": [
+        {
+         "kind": "door",
+         "offset": 1.0,
+         "width": 1.0,
+         "height": 2.1,
+         "spot": "door"
+        }
+       ]
+      },
+      "east": {
+       "material": "paint",
+       "color": "#5a3a33"
+      },
+      "west": {
+       "material": "paint",
+       "color": "#5a3a33",
+       "openings": [
+        {
+         "kind": "window",
+         "offset": 2.5,
+         "width": 1.8,
+         "height": 1.3,
+         "sill": 0.9
+        }
+       ]
+      }
+     },
+     "ceiling": {
+      "lights": "candle",
+      "color": "#3a3029"
+     },
+     "items": [
+      {
+       "piece": "dining_table",
+       "position": [
+        0,
+        0,
+        -0.3
+       ],
+       "spot": "dining_table",
+       "slot": "table_top",
+       "color": "#f2d27a"
+      },
+      {
+       "piece": "china_cabinet",
+       "position": [
+        0.8,
+        0,
+        -2.25
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "family_photo",
+       "position": [
+        -1.4,
+        0,
+        -2.47
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "curtains",
+       "position": [
+        -2.95,
+        0,
+        -0.5
+       ],
+       "rotation_deg": 90,
+       "color": "#c9a0c4"
+      },
+      {
+       "piece": "wall_clock",
+       "position": [
+        2.0,
+        0,
+        -2.47
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "plant_pot",
+       "position": [
+        2.5,
+        0,
+        1.9
+       ]
+      },
+      {
+       "piece": "rug",
+       "position": [
+        0,
+        0,
+        -0.3
+       ],
+       "color": "#b5653c"
+      }
+     ],
+     "extra_spots": [
+      {
+       "id": "dining_side",
+       "kind": "stand",
+       "position": [
+        1.6,
+        0,
+        0.9
+       ],
+       "facing_deg": -135,
+       "capacity": 2
+      }
+     ],
+     "paths": [
+      {
+       "id": "door_to_table",
+       "from": "door",
+       "to": "dining_side"
+      }
+     ]
+    }
+   },
+   "vram_mb_estimate": 110,
+   "bounds": {
+    "min": [
+     -3.0,
+     0.0,
+     -2.5
+    ],
+    "max": [
+     3.0,
+     2.8,
+     2.5
+    ]
+   },
+   "spots": [
+    {
+     "id": "door",
+     "kind": "door",
+     "position": [
+      2.0,
+      0.0,
+      1.9
+     ],
+     "facing_deg": 0.0,
+     "capacity": 1
+    },
+    {
+     "id": "dining_table",
+     "kind": "sit",
+     "position": [
+      0.0,
+      0.0,
+      0.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 2,
+     "sit_height": 0.42
+    },
+    {
+     "id": "dining_side",
+     "kind": "stand",
+     "position": [
+      1.6,
+      0.0,
+      0.9
+     ],
+     "facing_deg": -135.0,
+     "capacity": 2.0
+    }
+   ],
+   "camera_points": [
+    {
+     "id": "establishing_back",
+     "position": [
+      2.3,
+      2.5,
+      2.0
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      -1.25
+     ],
+     "fov": 55,
+     "shot": "establishing"
+    },
+    {
+     "id": "front_wide",
+     "position": [
+      -1.114,
+      1.7,
+      -1.803
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      1.25
+     ],
+     "fov": 50,
+     "shot": "wide"
+    },
+    {
+     "id": "door_view",
+     "position": [
+      2.6,
+      1.6,
+      -1.1
+     ],
+     "look_at": [
+      2.0,
+      1.3,
+      1.9
+     ],
+     "fov": 45,
+     "shot": "medium"
+    }
+   ],
+   "defaults": {
+    "lighting": "lgt_day_soft",
+    "ambient": "amb_room_tone_01",
+    "time_of_day": [
+     "morning",
+     "noon",
+     "afternoon",
+     "evening",
+     "night"
+    ]
+   },
+   "ambience": [
+    "amb_room_tone_01"
+   ],
+   "surface": "wood",
+   "prop_slots": [
+    {
+     "id": "table_top",
+     "position": [
+      0.0,
+      0.79,
+      -0.3
+     ],
+     "accepts": [
+      "small",
+      "food"
+     ]
+    }
+   ],
+   "obstacles": [
+    {
+     "id": "wall_north",
+     "center": [
+      0.0,
+      1.4,
+      -2.575
+     ],
+     "size": [
+      6.0,
+      2.8,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_south",
+     "center": [
+      0.0,
+      1.4,
+      2.575
+     ],
+     "size": [
+      6.0,
+      2.8,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_east",
+     "center": [
+      3.075,
+      1.4,
+      0.0
+     ],
+     "size": [
+      0.15,
+      2.8,
+      5.0
+     ]
+    },
+    {
+     "id": "wall_west",
+     "center": [
+      -3.075,
+      1.4,
+      0.0
+     ],
+     "size": [
+      0.15,
+      2.8,
+      5.0
+     ]
+    },
+    {
+     "id": "dining_table_1",
+     "center": [
+      0.0,
+      0.43,
+      -0.3
+     ],
+     "size": [
+      1.44,
+      0.86,
+      1.84
+     ],
+     "view_h": 0.785
+    },
+    {
+     "id": "china_cabinet_1",
+     "center": [
+      0.8,
+      0.95,
+      -2.243
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.465
+     ],
+     "view_h": 1.9
+    },
+    {
+     "id": "plant_pot_1",
+     "center": [
+      2.5,
+      0.5,
+      1.9
+     ],
+     "size": [
+      0.6,
+      1.0,
+      0.6
+     ]
+    },
+    {
+     "id": "decor_corner_w_n",
+     "center": [
+      -2.55,
+      0.375,
+      -2.05
+     ],
+     "size": [
+      0.55,
+      0.75,
+      0.5
+     ]
+    },
+    {
+     "id": "decor_corner_w_s",
+     "center": [
+      -2.55,
+      0.375,
+      2.05
+     ],
+     "size": [
+      0.55,
+      0.75,
+      0.5
+     ]
+    },
+    {
+     "id": "decor_corner_e_n",
+     "center": [
+      2.55,
+      0.6,
+      -2.05
+     ],
+     "size": [
+      0.5,
+      1.2,
+      0.5
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "door_to_table",
+     "points": [
+      [
+       2.0,
+       0.0,
+       1.9
+      ],
+      [
+       1.75,
+       0.0,
+       2.0
+      ],
+      [
+       1.6,
+       0.0,
+       0.9
+      ]
+     ],
+     "connects": [
+      "door",
+      "dining_side"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "env_old_house_kitchen_01",
+   "type": "environment",
+   "name": {
+    "vi": "Bếp nhà cổ",
+    "en": "Old house kitchen"
+   },
+   "version": "0.1.0",
+   "status": "experimental",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Bếp nhà cổ (RC29 kinh dị): giấy dán tường tối, sàn gỗ sẫm, đèn chùm nến – không đồ hiện đại. Ban đêm dùng lgt_rc12_night hoặc lgt_cinematic_moody; tắt đèn: light_change → lgt_night_moon. Điểm đứng: door, stove_front, dining, kitchen_center",
+   "tags": [
+    "food",
+    "home",
+    "horror",
+    "interior",
+    "old",
+    "rc29"
+   ],
+   "interior": true,
+   "derived": true,
+   "builder": {
+    "kit": "home_v1",
+    "seed": 76,
+    "layout": {
+     "type": "interior",
+     "size": [
+      7,
+      3.0,
+      6
+     ],
+     "floor": {
+      "material": "wood",
+      "color": "#3f2b1d"
+     },
+     "walls": {
+      "north": {
+       "material": "paint",
+       "color": "#6a5c4a"
+      },
+      "south": {
+       "material": "paint",
+       "color": "#6a5c4a",
+       "openings": [
+        {
+         "kind": "door",
+         "offset": 1.1,
+         "width": 1.0,
+         "height": 2.1,
+         "spot": "door"
+        }
+       ]
+      },
+      "east": {
+       "material": "paint",
+       "color": "#6a5c4a"
+      },
+      "west": {
+       "material": "paint",
+       "color": "#6a5c4a",
+       "openings": [
+        {
+         "kind": "window",
+         "offset": 3.0,
+         "width": 1.4,
+         "height": 1.3,
+         "sill": 0.9
+        }
+       ]
+      }
+     },
+     "ceiling": {
+      "lights": "candle",
+      "color": "#3a3029"
+     },
+     "items": [
+      {
+       "piece": "kitchen_counter",
+       "position": [
+        -1.2,
+        0,
+        -2.68
+       ],
+       "rotation_deg": 180,
+       "spot": "stove_front"
+      },
+      {
+       "piece": "dining_table",
+       "position": [
+        0.0,
+        0,
+        0.6
+       ],
+       "spot": "dining",
+       "slot": "dining_top",
+       "color": "#e2733a"
+      },
+      {
+       "piece": "wall_clock",
+       "position": [
+        3.48,
+        0,
+        0
+       ],
+       "rotation_deg": -90
+      },
+      {
+       "piece": "plant_pot",
+       "position": [
+        -3.0,
+        0,
+        2.5
+       ]
+      }
+     ],
+     "extra_spots": [
+      {
+       "id": "kitchen_center",
+       "kind": "stand",
+       "position": [
+        1.2,
+        0,
+        -1.2
+       ],
+       "facing_deg": 0,
+       "capacity": 2
+      }
+     ],
+     "paths": [
+      {
+       "id": "door_to_stove",
+       "from": "door",
+       "to": "stove_front"
+      }
+     ]
+    }
+   },
+   "vram_mb_estimate": 110,
+   "bounds": {
+    "min": [
+     -3.5,
+     0.0,
+     -3.0
+    ],
+    "max": [
+     3.5,
+     3.0,
+     3.0
+    ]
+   },
+   "spots": [
+    {
+     "id": "door",
+     "kind": "door",
+     "position": [
+      2.4,
+      0.0,
+      2.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 1
+    },
+    {
+     "id": "stove_front",
+     "kind": "counter",
+     "position": [
+      -1.2,
+      0.0,
+      -1.98
+     ],
+     "facing_deg": 0.0,
+     "capacity": 1
+    },
+    {
+     "id": "dining",
+     "kind": "sit",
+     "position": [
+      0.0,
+      0.0,
+      1.3
+     ],
+     "facing_deg": 0.0,
+     "capacity": 2,
+     "sit_height": 0.42
+    },
+    {
+     "id": "kitchen_center",
+     "kind": "stand",
+     "position": [
+      1.2,
+      0.0,
+      -1.2
+     ],
+     "facing_deg": 0.0,
+     "capacity": 2.0
+    }
+   ],
+   "camera_points": [
+    {
+     "id": "establishing_back",
+     "position": [
+      2.8,
+      2.6,
+      2.5
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      -1.5
+     ],
+     "fov": 55,
+     "shot": "establishing"
+    },
+    {
+     "id": "front_wide",
+     "position": [
+      1.372,
+      1.7,
+      -2.257
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      1.5
+     ],
+     "fov": 50,
+     "shot": "wide"
+    },
+    {
+     "id": "door_view",
+     "position": [
+      3.1,
+      1.6,
+      -0.6
+     ],
+     "look_at": [
+      2.4,
+      1.3,
+      2.4
+     ],
+     "fov": 45,
+     "shot": "medium"
+    }
+   ],
+   "defaults": {
+    "lighting": "lgt_day_soft",
+    "ambient": "amb_cooking_01",
+    "time_of_day": [
+     "morning",
+     "noon",
+     "afternoon",
+     "evening",
+     "night"
+    ]
+   },
+   "ambience": [
+    "amb_cooking_01",
+    "amb_room_tone_01"
+   ],
+   "surface": "tile",
+   "prop_slots": [
+    {
+     "id": "dining_top",
+     "position": [
+      0.0,
+      0.79,
+      0.6
+     ],
+     "accepts": [
+      "small",
+      "food"
+     ]
+    }
+   ],
+   "obstacles": [
+    {
+     "id": "wall_north",
+     "center": [
+      0.0,
+      1.5,
+      -3.075
+     ],
+     "size": [
+      7.0,
+      3.0,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_south",
+     "center": [
+      0.0,
+      1.5,
+      3.075
+     ],
+     "size": [
+      7.0,
+      3.0,
+      0.15
+     ]
+    },
+    {
+     "id": "wall_east",
+     "center": [
+      3.575,
+      1.5,
+      0.0
+     ],
+     "size": [
+      0.15,
+      3.0,
+      6.0
+     ]
+    },
+    {
+     "id": "wall_west",
+     "center": [
+      -3.575,
+      1.5,
+      0.0
+     ],
+     "size": [
+      0.15,
+      3.0,
+      6.0
+     ]
+    },
+    {
+     "id": "kitchen_counter_1",
+     "center": [
+      -1.2,
+      1.175,
+      -2.68
+     ],
+     "size": [
+      2.45,
+      2.35,
+      0.65
+     ],
+     "view_h": 2.35
+    },
+    {
+     "id": "dining_table_1",
+     "center": [
+      0.0,
+      0.43,
+      0.6
+     ],
+     "size": [
+      1.44,
+      0.86,
+      1.84
+     ],
+     "view_h": 0.785
+    },
+    {
+     "id": "plant_pot_1",
+     "center": [
+      -3.0,
+      0.5,
+      2.5
+     ],
+     "size": [
+      0.6,
+      1.0,
+      0.6
+     ]
+    },
+    {
+     "id": "decor_corner_e_n",
+     "center": [
+      3.05,
+      0.375,
+      -2.55
+     ],
+     "size": [
+      0.55,
+      0.75,
+      0.5
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "door_to_stove",
+     "points": [
+      [
+       2.4,
+       0.0,
+       2.4
+      ],
+      [
+       0.75,
+       0.0,
+       -1.25
+      ],
+      [
+       -1.2,
+       0.0,
+       -1.98
+      ]
+     ],
+     "connects": [
+      "door",
+      "stove_front"
+     ]
+    }
+   ]
+  }
+ ]
+}

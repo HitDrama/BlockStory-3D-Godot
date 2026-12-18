@@ -1,0 +1,4555 @@
+{
+ "schema": "blockstory.pack/1",
+ "pack": {
+  "pack_id": "oldtown_rc29",
+  "name": "RC29 Thị trấn cổ HOLLOWMERE",
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Thị trấn cổ trung cổ dựng sẵn cho truyện kinh dị: tháp đồng hồ, nhà khung gỗ, nhà nguyện, nghĩa địa, tường thành, cổng và rừng.",
+  "license": {
+   "spdx": "LicenseRef-Own",
+   "redistributable": true,
+   "notes": "Tài sản tự làm cho BlockStory"
+  },
+  "compat": {
+   "engine": "godot-4.6",
+   "blockstory_min": "1.0.0",
+   "rigs": [
+    "blocky_v1"
+   ],
+   "face_systems": [
+    "texture_face_v1"
+   ]
+  }
+ },
+ "assets": [
+  {
+   "id": "env_old_town_01",
+   "type": "environment",
+   "name": {
+    "vi": "Thị trấn cổ HOLLOWMERE",
+    "en": "Hollowmere Old Town"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Thị trấn cổ kiểu trung cổ cho truyện kinh dị 'In This Town': quảng trường lát đá, tháp đồng hồ có chuông ở giữa, nhà khung gỗ mái dốc (cửa sổ sáng đèn vàng ban đêm), giếng, bệ tượng, sạp bánh, quán trọ, tiệm bánh, xưởng đồ chơi, trường học, tòa thị chính, nhà nguyện + nghĩa địa, tường thành, cổng thành và rừng thông/cây chết bên ngoài. Hợp nhất với time_of_day night/evening + lgt_night_moon/lgt_cinematic_moody + wth_fog. Điểm đứng: tower_door (cửa tháp đồng hồ), under_tower, square_center (giữa quảng trường), well (giếng), statue_plinth (bệ tượng, 1 người – dành cho tượng đá), market_stall (sạp bánh), square_bench (ghế đá, ngồi), home_door (nhà người kể chuyện), home_path, gran_door (nhà bà), inn_door (quán trọ THE CROOKED INN), bakery_door (tiệm BAKERY), toy_door (TOYMAKER), school_door (trường SCHOOL), mayor_door (TOWN HALL), chapel_door (nhà nguyện), graveyard (nghĩa địa), graveyard_gate, street_south (đường ra cổng), town_gate (cổng thành), forest_edge (bìa rừng ngoài cổng), alley_west (hẻm tối), dark_corner (góc tối)",
+   "tags": [
+    "town",
+    "old",
+    "medieval",
+    "village",
+    "horror",
+    "exterior",
+    "rc29"
+   ],
+   "interior": false,
+   "derived": true,
+   "builder": {
+    "kit": "oldtown_v1",
+    "seed": 2901,
+    "layout": {
+     "type": "exterior",
+     "size": [
+      100,
+      40,
+      104
+     ],
+     "ground_extra": 220,
+     "floor": {
+      "material": "grass",
+      "color": "#566141"
+     },
+     "areas": [
+      {
+       "material": "pavers",
+       "shape": "circle",
+       "center": [
+        0,
+        2
+       ],
+       "radius": 16.5,
+       "color": "#8a847a"
+      },
+      {
+       "material": "stone",
+       "shape": "circle",
+       "center": [
+        0,
+        2
+       ],
+       "radius": 4.5,
+       "layer": 1,
+       "color": "#7a746b"
+      },
+      {
+       "material": "path",
+       "center": [
+        0,
+        28
+       ],
+       "size": [
+        5.5,
+        26
+       ],
+       "color": "#857e71"
+      },
+      {
+       "material": "path",
+       "center": [
+        0,
+        -24
+       ],
+       "size": [
+        4,
+        14
+       ],
+       "color": "#857e71"
+      },
+      {
+       "material": "dirt",
+       "center": [
+        36,
+        6
+       ],
+       "size": [
+        15,
+        10
+       ],
+       "layer": 1,
+       "color": "#5d5446"
+      },
+      {
+       "material": "path",
+       "center": [
+        24,
+        2
+       ],
+       "size": [
+        12,
+        3
+       ],
+       "color": "#857e71"
+      },
+      {
+       "material": "dirt",
+       "center": [
+        0,
+        52
+       ],
+       "size": [
+        6,
+        18
+       ],
+       "color": "#6e604c"
+      }
+     ],
+     "items": [
+      {
+       "piece": "ot_clock_tower",
+       "position": [
+        0,
+        0,
+        -6
+       ],
+       "rotation_deg": 180,
+       "spot": "tower_door",
+       "h": 17
+      },
+      {
+       "piece": "village_well",
+       "position": [
+        7,
+        0,
+        5
+       ],
+       "spot": "well"
+      },
+      {
+       "piece": "ot_statue_base",
+       "position": [
+        -7,
+        0,
+        4
+       ],
+       "spot": "statue_plinth"
+      },
+      {
+       "piece": "ot_market_stall",
+       "position": [
+        -9,
+        0,
+        12.5
+       ],
+       "spot": "market_stall",
+       "text": "PIES & BREAD",
+       "color": "#8e2b2b"
+      },
+      {
+       "piece": "bench",
+       "position": [
+        11.5,
+        0,
+        -1.5
+       ],
+       "rotation_deg": -90,
+       "spot": "square_bench"
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        4.12,
+        0,
+        12.86
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        10.89,
+        0,
+        7.98
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        13.5,
+        0,
+        0.06
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        10.95,
+        0,
+        -7.89
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        4.23,
+        0,
+        -12.82
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -4.12,
+        0,
+        -12.86
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -10.89,
+        0,
+        -7.98
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -13.5,
+        0,
+        -0.06
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -10.95,
+        0,
+        7.89
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -4.23,
+        0,
+        12.82
+       ]
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -24,
+        0,
+        -18
+       ],
+       "rotation_deg": 180,
+       "w": 9,
+       "d": 7,
+       "spot": "gran_door",
+       "color": "#d9cdb0",
+       "roof": "#4a3326"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -13,
+        0,
+        -18
+       ],
+       "rotation_deg": 180,
+       "w": 8,
+       "d": 7,
+       "roof": "#5a2e24"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        13,
+        0,
+        -18
+       ],
+       "rotation_deg": 180,
+       "w": 10,
+       "d": 7,
+       "spot": "school_door",
+       "text": "SCHOOL",
+       "color": "#e6dcc2",
+       "roof": "#3f4650"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        24,
+        0,
+        -18
+       ],
+       "rotation_deg": 180,
+       "w": 8,
+       "d": 7,
+       "roof": "#5b3a2a",
+       "lean": 0.04
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -22,
+        0,
+        -4
+       ],
+       "rotation_deg": 90,
+       "w": 10,
+       "d": 8,
+       "spot": "inn_door",
+       "text": "THE CROOKED INN",
+       "color": "#cfc3a8",
+       "roof": "#3f4650"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -22,
+        0,
+        8
+       ],
+       "rotation_deg": 90,
+       "w": 8,
+       "d": 7,
+       "roof": "#5a2e24",
+       "lean": -0.035
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        22,
+        0,
+        -4
+       ],
+       "rotation_deg": -90,
+       "w": 9,
+       "d": 7,
+       "spot": "bakery_door",
+       "text": "BAKERY",
+       "color": "#e8d9c4",
+       "roof": "#5a2e24"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        22,
+        0,
+        8
+       ],
+       "rotation_deg": -90,
+       "w": 8,
+       "d": 7,
+       "spot": "toy_door",
+       "text": "TOYMAKER",
+       "roof": "#4a3326"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -21,
+        0,
+        20
+       ],
+       "w": 8,
+       "d": 7,
+       "roof": "#3f4650"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -11,
+        0,
+        20
+       ],
+       "w": 9,
+       "d": 7,
+       "spot": "home_door",
+       "color": "#e6dcc2",
+       "roof": "#5b3a2a"
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        11,
+        0,
+        20
+       ],
+       "w": 10,
+       "d": 8,
+       "spot": "mayor_door",
+       "text": "TOWN HALL",
+       "color": "#d9cdb0",
+       "roof": "#2f343c",
+       "rise": 3.2
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        22,
+        0,
+        20
+       ],
+       "w": 7,
+       "d": 7,
+       "roof": "#5a2e24",
+       "lean": 0.03
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -34,
+        0,
+        -24
+       ],
+       "rotation_deg": 180,
+       "w": 7,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -36,
+        0,
+        -8
+       ],
+       "rotation_deg": 90,
+       "w": 9,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -36,
+        0,
+        10
+       ],
+       "rotation_deg": 90,
+       "w": 8,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -32,
+        0,
+        26
+       ],
+       "w": 7,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        32,
+        0,
+        28
+       ],
+       "w": 7,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -2,
+        0,
+        -30
+       ],
+       "rotation_deg": 180,
+       "w": 8,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        12,
+        0,
+        -30
+       ],
+       "rotation_deg": 180,
+       "w": 9,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_house",
+       "position": [
+        -16,
+        0,
+        -30
+       ],
+       "rotation_deg": 180,
+       "w": 7,
+       "d": 7,
+       "lit": 0.45
+      },
+      {
+       "piece": "ot_chapel",
+       "position": [
+        34,
+        0,
+        -8
+       ],
+       "rotation_deg": -90,
+       "spot": "chapel_door"
+      },
+      {
+       "piece": "ot_iron_fence",
+       "position": [
+        28.5,
+        0,
+        7
+       ],
+       "rotation_deg": 90,
+       "w": 10
+      },
+      {
+       "piece": "ot_iron_fence",
+       "position": [
+        36,
+        0,
+        12.2
+       ],
+       "w": 15
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        31.19,
+        0,
+        3.2
+       ],
+       "rotation_deg": -10
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        30.88,
+        0,
+        6.0
+       ]
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        31.16,
+        0,
+        8.8
+       ],
+       "rotation_deg": 10
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        33.73,
+        0,
+        3.2
+       ]
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        33.87,
+        0,
+        8.8
+       ]
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        36.15,
+        0,
+        3.2
+       ],
+       "rotation_deg": 10
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        36.18,
+        0,
+        6.0
+       ]
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        36.29,
+        0,
+        8.8
+       ],
+       "rotation_deg": -10
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        38.97,
+        0,
+        3.2
+       ]
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        38.52,
+        0,
+        6.0
+       ],
+       "rotation_deg": 10
+      },
+      {
+       "piece": "ot_gravestone",
+       "position": [
+        38.66,
+        0,
+        8.8
+       ],
+       "rotation_deg": 10
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        41.5,
+        0,
+        10.5
+       ],
+       "s": 1.3
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        30.5,
+        0,
+        10.8
+       ]
+      },
+      {
+       "piece": "ot_cart",
+       "position": [
+        -16,
+        0,
+        -9
+       ],
+       "rotation_deg": 30
+      },
+      {
+       "piece": "ot_barrel",
+       "position": [
+        -17.2,
+        0,
+        3.6
+       ]
+      },
+      {
+       "piece": "ot_barrel",
+       "position": [
+        -16.4,
+        0,
+        4.4
+       ]
+      },
+      {
+       "piece": "ot_hay",
+       "position": [
+        -16.8,
+        0,
+        -12.8
+       ],
+       "rotation_deg": 15
+      },
+      {
+       "piece": "ot_barrel",
+       "position": [
+        16.8,
+        0,
+        -9.5
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -8,
+        0,
+        -13
+       ],
+       "s": 0.9
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        9,
+        0,
+        13.5
+       ],
+       "s": 0.8
+      },
+      {
+       "piece": "ot_signpost",
+       "position": [
+        3.2,
+        0,
+        27
+       ],
+       "text": "HOLLOWMERE"
+      },
+      {
+       "piece": "ot_gate",
+       "position": [
+        0,
+        0,
+        40
+       ],
+       "spot": "town_gate",
+       "text": "HOLLOWMERE"
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -12,
+        0,
+        40
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -24,
+        0,
+        40
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -36,
+        0,
+        40
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        12,
+        0,
+        40
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        24,
+        0,
+        40
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        36,
+        0,
+        40
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        -36
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        -36
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        -24
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        -24
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        -12
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        -12
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        0
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        0
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        12
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        12
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        24
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        24
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -44,
+        0,
+        34
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        46,
+        0,
+        34
+       ],
+       "rotation_deg": 90,
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -36,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -24,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        -12,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        0,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        12,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        24,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "ot_wall",
+       "position": [
+        36,
+        0,
+        -42
+       ],
+       "w": 12
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        15.47,
+        0,
+        53.0
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        30.56,
+        0,
+        57.72
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        27.86,
+        0,
+        65.01
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        8.01,
+        0,
+        61.9
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -14.06,
+        0,
+        61.43
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -11.79,
+        0,
+        62.21
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -50.47,
+        0,
+        60.02
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -13.88,
+        0,
+        49.71
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        31.66,
+        0,
+        65.26
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        36.35,
+        0,
+        66.14
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        21.0,
+        0,
+        64.77
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -11.65,
+        0,
+        55.4
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -4.01,
+        0,
+        65.66
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -38.32,
+        0,
+        62.81
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        25.93,
+        0,
+        49.48
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -49.47,
+        0,
+        58.4
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -35.01,
+        0,
+        65.11
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -12.7,
+        0,
+        68.17
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        31.5,
+        0,
+        58.71
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        25.56,
+        0,
+        63.77
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -17.76,
+        0,
+        51.92
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        32.1,
+        0,
+        55.81
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -38.32,
+        0,
+        58.25
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -23.17,
+        0,
+        49.34
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -3.59,
+        0,
+        64.6
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        27.36,
+        0,
+        62.81
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        66.3,
+        0,
+        7.6
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -58.59,
+        0,
+        -1.49
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -67.27,
+        0,
+        32.8
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -62.9,
+        0,
+        -4.74
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        55.34,
+        0,
+        -16.24
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        65.76,
+        0,
+        -4.38
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        56.11,
+        0,
+        29.47
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        60.8,
+        0,
+        -49.72
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -60.55,
+        0,
+        -32.19
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -65.83,
+        0,
+        -49.67
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        61.53,
+        0,
+        -19.51
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -65.89,
+        0,
+        -41.09
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        52.73,
+        0,
+        32.06
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        64.56,
+        0,
+        -7.99
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        59.65,
+        0,
+        34.12
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -52.29,
+        0,
+        -20.89
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -55.94,
+        0,
+        -11.69
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -53.08,
+        0,
+        3.58
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        50.73,
+        0,
+        -22.82
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -53.94,
+        0,
+        10.93
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        62.66,
+        0,
+        -20.18
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        65.15,
+        0,
+        -24.37
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -59.68,
+        0,
+        28.57
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        56.4,
+        0,
+        2.06
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        50.05,
+        0,
+        8.76
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        54.52,
+        0,
+        -0.68
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -52.11,
+        0,
+        14.59
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        61.43,
+        0,
+        -3.9
+       ]
+      },
+      {
+       "piece": "ot_dead_tree",
+       "position": [
+        -65.05,
+        0,
+        28.1
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        61.28,
+        0,
+        21.41
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -19.83,
+        0,
+        -49.06
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -46.11,
+        0,
+        -53.35
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        28.06,
+        0,
+        -52.37
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -32.5,
+        0,
+        -57.04
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -35.48,
+        0,
+        -48.37
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -28.69,
+        0,
+        -48.54
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -12.92,
+        0,
+        -48.2
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -19.81,
+        0,
+        -53.97
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        5.66,
+        0,
+        -50.39
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -54.02,
+        0,
+        -55.25
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -51.84,
+        0,
+        -51.04
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        11.22,
+        0,
+        -55.66
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -30.04,
+        0,
+        -48.86
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -19.96,
+        0,
+        -53.71
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        31.15,
+        0,
+        -51.39
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -21.31,
+        0,
+        -49.83
+       ]
+      }
+     ],
+     "extra_spots": [
+      {
+       "id": "square_center",
+       "kind": "stand",
+       "position": [
+        0,
+        0,
+        2.5
+       ],
+       "facing_deg": 180,
+       "capacity": 4
+      },
+      {
+       "id": "under_tower",
+       "kind": "stand",
+       "position": [
+        3.5,
+        0,
+        -3.2
+       ],
+       "facing_deg": 180,
+       "capacity": 3
+      },
+      {
+       "id": "street_south",
+       "kind": "stand",
+       "position": [
+        0,
+        0,
+        26
+       ],
+       "facing_deg": 0,
+       "capacity": 3
+      },
+      {
+       "id": "home_path",
+       "kind": "stand",
+       "position": [
+        -8,
+        0,
+        16.4
+       ],
+       "facing_deg": 0,
+       "capacity": 3
+      },
+      {
+       "id": "graveyard",
+       "kind": "stand",
+       "position": [
+        34.5,
+        0,
+        6.2
+       ],
+       "facing_deg": -90,
+       "capacity": 3
+      },
+      {
+       "id": "graveyard_gate",
+       "kind": "stand",
+       "position": [
+        26.4,
+        0,
+        2.2
+       ],
+       "facing_deg": 90,
+       "capacity": 3
+      },
+      {
+       "id": "forest_edge",
+       "kind": "stand",
+       "position": [
+        0,
+        0,
+        47.5
+       ],
+       "facing_deg": 180,
+       "capacity": 3
+      },
+      {
+       "id": "alley_west",
+       "kind": "stand",
+       "position": [
+        -17,
+        0,
+        1.2
+       ],
+       "facing_deg": 90,
+       "capacity": 2
+      },
+      {
+       "id": "dark_corner",
+       "kind": "stand",
+       "position": [
+        16.5,
+        0,
+        14.2
+       ],
+       "facing_deg": -135,
+       "capacity": 2
+      }
+     ],
+     "extra_camera_points": [
+      {
+       "id": "town_aerial",
+       "position": [
+        -30,
+        30,
+        44
+       ],
+       "look_at": [
+        2,
+        2,
+        -4
+       ],
+       "fov": 55,
+       "shot": "establishing"
+      },
+      {
+       "id": "tower_low",
+       "position": [
+        3,
+        1.2,
+        10
+       ],
+       "look_at": [
+        0,
+        15,
+        -9
+       ],
+       "fov": 62,
+       "shot": "establishing"
+      },
+      {
+       "id": "square_wide",
+       "position": [
+        -13,
+        4.2,
+        15
+       ],
+       "look_at": [
+        3,
+        2,
+        -2
+       ],
+       "fov": 52,
+       "shot": "wide"
+      },
+      {
+       "id": "gate_view",
+       "position": [
+        0,
+        2.0,
+        30
+       ],
+       "look_at": [
+        0,
+        3.5,
+        44
+       ],
+       "fov": 50,
+       "shot": "wide"
+      },
+      {
+       "id": "graveyard_view",
+       "position": [
+        24,
+        3.2,
+        14
+       ],
+       "look_at": [
+        36,
+        1.2,
+        4
+       ],
+       "fov": 52,
+       "shot": "wide"
+      },
+      {
+       "id": "home_street",
+       "position": [
+        -2,
+        1.7,
+        9
+       ],
+       "look_at": [
+        -11,
+        2.8,
+        19
+       ],
+       "fov": 50,
+       "shot": "wide"
+      },
+      {
+       "id": "window_peek",
+       "position": [
+        -11,
+        4.6,
+        13.5
+       ],
+       "look_at": [
+        0,
+        1.5,
+        2
+       ],
+       "fov": 48,
+       "shot": "wide"
+      }
+     ],
+     "paths": [
+      {
+       "id": "home_to_square",
+       "from": "home_door",
+       "to": "square_center"
+      },
+      {
+       "id": "square_to_gate",
+       "from": "square_center",
+       "to": "town_gate"
+      },
+      {
+       "id": "to_graveyard",
+       "from": "square_center",
+       "to": "graveyard_gate"
+      }
+     ]
+    }
+   },
+   "vram_mb_estimate": 520,
+   "defaults": {
+    "lighting": "lgt_night_moon",
+    "ambient": "amb_horror_drone_01",
+    "time_of_day": [
+     "dawn",
+     "morning",
+     "noon",
+     "afternoon",
+     "sunset",
+     "evening",
+     "night"
+    ]
+   },
+   "ambience": [
+    "amb_horror_drone_01",
+    "amb_wind_light_01"
+   ],
+   "surface": "stone",
+   "spots": [
+    {
+     "id": "tower_door",
+     "kind": "door",
+     "position": [
+      0.0,
+      0.0,
+      -4.6
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "well",
+     "kind": "stand",
+     "position": [
+      7.0,
+      0.0,
+      3.9
+     ],
+     "facing_deg": 180.0,
+     "capacity": 1
+    },
+    {
+     "id": "statue_plinth",
+     "kind": "stand",
+     "position": [
+      -7.0,
+      0.0,
+      4.0
+     ],
+     "facing_deg": 180.0,
+     "capacity": 1
+    },
+    {
+     "id": "market_stall",
+     "kind": "stand",
+     "position": [
+      -9.0,
+      0.0,
+      11.2
+     ],
+     "facing_deg": 180.0,
+     "capacity": 2
+    },
+    {
+     "id": "square_bench",
+     "kind": "sit",
+     "position": [
+      11.5,
+      0.0,
+      -1.5
+     ],
+     "facing_deg": -90.0,
+     "capacity": 3,
+     "sit_height": 0.42
+    },
+    {
+     "id": "gran_door",
+     "kind": "door",
+     "position": [
+      -24.0,
+      0.0,
+      -16.7
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "school_door",
+     "kind": "door",
+     "position": [
+      13.0,
+      0.0,
+      -16.7
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "inn_door",
+     "kind": "door",
+     "position": [
+      -20.7,
+      0.0,
+      -4.0
+     ],
+     "facing_deg": -90.0,
+     "capacity": 3
+    },
+    {
+     "id": "bakery_door",
+     "kind": "door",
+     "position": [
+      20.7,
+      0.0,
+      -4.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 3
+    },
+    {
+     "id": "toy_door",
+     "kind": "door",
+     "position": [
+      20.7,
+      0.0,
+      8.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 3
+    },
+    {
+     "id": "home_door",
+     "kind": "door",
+     "position": [
+      -11.0,
+      0.0,
+      18.7
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3
+    },
+    {
+     "id": "mayor_door",
+     "kind": "door",
+     "position": [
+      11.0,
+      0.0,
+      18.7
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3
+    },
+    {
+     "id": "chapel_door",
+     "kind": "door",
+     "position": [
+      32.6,
+      0.0,
+      -8.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 3
+    },
+    {
+     "id": "town_gate",
+     "kind": "stand",
+     "position": [
+      0.0,
+      0.0,
+      37.8
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3
+    },
+    {
+     "id": "square_center",
+     "kind": "stand",
+     "position": [
+      0.0,
+      0.0,
+      2.5
+     ],
+     "facing_deg": 180.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "under_tower",
+     "kind": "stand",
+     "position": [
+      3.5,
+      0.0,
+      -3.2
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "street_south",
+     "kind": "stand",
+     "position": [
+      0.0,
+      0.0,
+      26.0
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "home_path",
+     "kind": "stand",
+     "position": [
+      -8.0,
+      0.0,
+      16.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "graveyard",
+     "kind": "stand",
+     "position": [
+      34.5,
+      0.0,
+      6.2
+     ],
+     "facing_deg": -90.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "graveyard_gate",
+     "kind": "stand",
+     "position": [
+      26.4,
+      0.0,
+      2.2
+     ],
+     "facing_deg": 90.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "forest_edge",
+     "kind": "stand",
+     "position": [
+      0.0,
+      0.0,
+      47.5
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "alley_west",
+     "kind": "stand",
+     "position": [
+      -17.0,
+      0.0,
+      1.2
+     ],
+     "facing_deg": 90.0,
+     "capacity": 2.0
+    },
+    {
+     "id": "dark_corner",
+     "kind": "stand",
+     "position": [
+      16.5,
+      0.0,
+      14.2
+     ],
+     "facing_deg": -135.0,
+     "capacity": 2.0
+    }
+   ],
+   "prop_slots": [],
+   "camera_points": [
+    {
+     "id": "establishing_high",
+     "position": [
+      2.425,
+      7.0,
+      56.666
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      -5.2
+     ],
+     "fov": 50,
+     "shot": "establishing"
+    },
+    {
+     "id": "ground_wide",
+     "position": [
+      43.045,
+      1.6,
+      4.537
+     ],
+     "look_at": [
+      0.0,
+      1.5,
+      0.0
+     ],
+     "fov": 50,
+     "shot": "wide"
+    },
+    {
+     "id": "reverse_high",
+     "position": [
+      38.0,
+      8.0,
+      -41.6
+     ],
+     "look_at": [
+      0.0,
+      1.0,
+      10.4
+     ],
+     "fov": 50,
+     "shot": "establishing"
+    },
+    {
+     "id": "tower_front",
+     "position": [
+      0.0,
+      1.7,
+      4.4
+     ],
+     "look_at": [
+      0.0,
+      2.0,
+      -5.2
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "gran_front",
+     "position": [
+      -20.708,
+      1.7,
+      -8.282
+     ],
+     "look_at": [
+      -24.0,
+      2.0,
+      -17.3
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "school_front",
+     "position": [
+      13.0,
+      1.7,
+      -7.7
+     ],
+     "look_at": [
+      13.0,
+      2.0,
+      -17.3
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "inn_front",
+     "position": [
+      -11.7,
+      1.7,
+      -4.0
+     ],
+     "look_at": [
+      -21.3,
+      2.0,
+      -4.0
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "bakery_front",
+     "position": [
+      11.7,
+      1.7,
+      -4.0
+     ],
+     "look_at": [
+      21.3,
+      2.0,
+      -4.0
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "toy_front",
+     "position": [
+      11.7,
+      1.7,
+      8.0
+     ],
+     "look_at": [
+      21.3,
+      2.0,
+      8.0
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "home_front",
+     "position": [
+      -11.0,
+      1.7,
+      9.7
+     ],
+     "look_at": [
+      -11.0,
+      2.0,
+      19.3
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "mayor_front",
+     "position": [
+      11.0,
+      1.7,
+      9.7
+     ],
+     "look_at": [
+      11.0,
+      2.0,
+      19.3
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "chapel_front",
+     "position": [
+      24.182,
+      1.7,
+      -11.292
+     ],
+     "look_at": [
+      33.2,
+      2.0,
+      -8.0
+     ],
+     "fov": 50,
+     "shot": "medium"
+    },
+    {
+     "id": "town_aerial",
+     "position": [
+      -30.0,
+      30.0,
+      44.0
+     ],
+     "look_at": [
+      2.0,
+      2.0,
+      -4.0
+     ],
+     "fov": 55.0,
+     "shot": "establishing"
+    },
+    {
+     "id": "tower_low",
+     "position": [
+      3.0,
+      1.2,
+      10.0
+     ],
+     "look_at": [
+      0.0,
+      15.0,
+      -9.0
+     ],
+     "fov": 62.0,
+     "shot": "establishing"
+    },
+    {
+     "id": "square_wide",
+     "position": [
+      -13.0,
+      4.2,
+      15.0
+     ],
+     "look_at": [
+      3.0,
+      2.0,
+      -2.0
+     ],
+     "fov": 52.0,
+     "shot": "wide"
+    },
+    {
+     "id": "gate_view",
+     "position": [
+      0.0,
+      2.0,
+      30.0
+     ],
+     "look_at": [
+      0.0,
+      3.5,
+      44.0
+     ],
+     "fov": 50.0,
+     "shot": "wide"
+    },
+    {
+     "id": "graveyard_view",
+     "position": [
+      28.157,
+      3.2,
+      17.509
+     ],
+     "look_at": [
+      36.0,
+      1.2,
+      4.0
+     ],
+     "fov": 52.0,
+     "shot": "wide"
+    },
+    {
+     "id": "home_street",
+     "position": [
+      -2.0,
+      1.7,
+      9.0
+     ],
+     "look_at": [
+      -11.0,
+      2.8,
+      19.0
+     ],
+     "fov": 50.0,
+     "shot": "wide"
+    },
+    {
+     "id": "window_peek",
+     "position": [
+      -11.0,
+      4.6,
+      13.5
+     ],
+     "look_at": [
+      0.0,
+      1.5,
+      2.0
+     ],
+     "fov": 48.0,
+     "shot": "wide"
+    }
+   ],
+   "obstacles": [
+    {
+     "id": "ot_clock_tower_8",
+     "center": [
+      0.0,
+      8.5,
+      -8.5
+     ],
+     "size": [
+      6.0,
+      17.0,
+      6.0
+     ]
+    },
+    {
+     "id": "village_well_1",
+     "center": [
+      7.0,
+      0.87,
+      5.0
+     ],
+     "size": [
+      1.4,
+      1.74,
+      1.3
+     ],
+     "view_h": 0.7,
+     "poles": [
+      [
+       6.4,
+       5.0,
+       0.3,
+       1.7,
+       0.04
+      ],
+      [
+       7.6,
+       5.0,
+       0.3,
+       1.7,
+       0.04
+      ]
+     ]
+    },
+    {
+     "id": "ot_market_stall_11",
+     "center": [
+      -9.0,
+      0.6,
+      12.5
+     ],
+     "size": [
+      3.3,
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "id": "bench_1",
+     "center": [
+      11.55,
+      0.45,
+      -1.5
+     ],
+     "size": [
+      0.6,
+      0.9,
+      1.8
+     ]
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      4.12,
+      1.88,
+      12.86
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      10.89,
+      1.88,
+      7.98
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      13.5,
+      1.88,
+      0.06
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      10.95,
+      1.88,
+      -7.89
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      4.23,
+      1.88,
+      -12.82
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -4.12,
+      1.88,
+      -12.86
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -10.89,
+      1.88,
+      -7.98
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -13.5,
+      1.88,
+      -0.06
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -10.95,
+      1.88,
+      7.89
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -4.23,
+      1.88,
+      12.82
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "ot_house_23",
+     "center": [
+      -24.0,
+      3.1,
+      -21.5
+     ],
+     "size": [
+      9.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_24",
+     "center": [
+      -13.0,
+      3.1,
+      -21.5
+     ],
+     "size": [
+      8.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_25",
+     "center": [
+      13.0,
+      3.1,
+      -21.5
+     ],
+     "size": [
+      10.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_26",
+     "center": [
+      24.0,
+      3.1,
+      -21.5
+     ],
+     "size": [
+      8.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_27",
+     "center": [
+      -26.0,
+      3.1,
+      -4.0
+     ],
+     "size": [
+      8.4,
+      6.2,
+      10.4
+     ]
+    },
+    {
+     "id": "ot_house_28",
+     "center": [
+      -25.5,
+      3.1,
+      8.0
+     ],
+     "size": [
+      7.4,
+      6.2,
+      8.4
+     ]
+    },
+    {
+     "id": "ot_house_29",
+     "center": [
+      25.5,
+      3.1,
+      -4.0
+     ],
+     "size": [
+      7.4,
+      6.2,
+      9.4
+     ]
+    },
+    {
+     "id": "ot_house_30",
+     "center": [
+      25.5,
+      3.1,
+      8.0
+     ],
+     "size": [
+      7.4,
+      6.2,
+      8.4
+     ]
+    },
+    {
+     "id": "ot_house_31",
+     "center": [
+      -21.0,
+      3.1,
+      23.5
+     ],
+     "size": [
+      8.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_32",
+     "center": [
+      -11.0,
+      3.1,
+      23.5
+     ],
+     "size": [
+      9.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_33",
+     "center": [
+      11.0,
+      3.1,
+      24.0
+     ],
+     "size": [
+      10.4,
+      6.2,
+      8.4
+     ]
+    },
+    {
+     "id": "ot_house_34",
+     "center": [
+      22.0,
+      3.1,
+      23.5
+     ],
+     "size": [
+      7.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_35",
+     "center": [
+      -34.0,
+      3.1,
+      -27.5
+     ],
+     "size": [
+      7.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_36",
+     "center": [
+      -39.5,
+      3.1,
+      -8.0
+     ],
+     "size": [
+      7.4,
+      6.2,
+      9.4
+     ]
+    },
+    {
+     "id": "ot_house_37",
+     "center": [
+      -39.5,
+      3.1,
+      10.0
+     ],
+     "size": [
+      7.4,
+      6.2,
+      8.4
+     ]
+    },
+    {
+     "id": "ot_house_38",
+     "center": [
+      -32.0,
+      3.1,
+      29.5
+     ],
+     "size": [
+      7.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_39",
+     "center": [
+      32.0,
+      3.1,
+      31.5
+     ],
+     "size": [
+      7.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_40",
+     "center": [
+      -2.0,
+      3.1,
+      -33.5
+     ],
+     "size": [
+      8.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_41",
+     "center": [
+      12.0,
+      3.1,
+      -33.5
+     ],
+     "size": [
+      9.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_house_42",
+     "center": [
+      -16.0,
+      3.1,
+      -33.5
+     ],
+     "size": [
+      7.4,
+      6.2,
+      7.4
+     ]
+    },
+    {
+     "id": "ot_chapel_43",
+     "center": [
+      39.5,
+      3.0,
+      -8.0
+     ],
+     "size": [
+      11.0,
+      6.0,
+      7.5
+     ]
+    },
+    {
+     "id": "ot_iron_fence_44",
+     "center": [
+      28.5,
+      0.75,
+      7.0
+     ],
+     "size": [
+      0.15,
+      1.5,
+      10.0
+     ]
+    },
+    {
+     "id": "ot_iron_fence_45",
+     "center": [
+      36.0,
+      0.75,
+      12.2
+     ],
+     "size": [
+      15.0,
+      1.5,
+      0.15
+     ]
+    },
+    {
+     "id": "ot_gravestone_46",
+     "center": [
+      31.19,
+      0.6,
+      3.2
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_47",
+     "center": [
+      30.88,
+      0.6,
+      6.0
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_48",
+     "center": [
+      31.16,
+      0.6,
+      8.8
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_49",
+     "center": [
+      33.73,
+      0.6,
+      3.2
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_50",
+     "center": [
+      33.87,
+      0.6,
+      8.8
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_51",
+     "center": [
+      36.15,
+      0.6,
+      3.2
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_52",
+     "center": [
+      36.18,
+      0.6,
+      6.0
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_53",
+     "center": [
+      36.29,
+      0.6,
+      8.8
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_54",
+     "center": [
+      38.97,
+      0.6,
+      3.2
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_55",
+     "center": [
+      38.52,
+      0.6,
+      6.0
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gravestone_56",
+     "center": [
+      38.66,
+      0.6,
+      8.8
+     ],
+     "size": [
+      0.9,
+      1.2,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_dead_tree_57",
+     "center": [
+      41.5,
+      1.0,
+      10.5
+     ],
+     "size": [
+      0.91,
+      2.0,
+      0.91
+     ]
+    },
+    {
+     "id": "ot_dead_tree_58",
+     "center": [
+      30.5,
+      1.0,
+      10.8
+     ],
+     "size": [
+      0.704,
+      2.0,
+      0.704
+     ]
+    },
+    {
+     "id": "ot_cart_59",
+     "center": [
+      -16.0,
+      0.8,
+      -9.0
+     ],
+     "size": [
+      1.8,
+      1.6,
+      2.6
+     ]
+    },
+    {
+     "id": "ot_barrel_60",
+     "center": [
+      -17.2,
+      0.5,
+      3.6
+     ],
+     "size": [
+      0.85,
+      1.0,
+      0.85
+     ]
+    },
+    {
+     "id": "ot_barrel_61",
+     "center": [
+      -16.4,
+      0.5,
+      4.4
+     ],
+     "size": [
+      0.85,
+      1.0,
+      0.85
+     ]
+    },
+    {
+     "id": "ot_hay_62",
+     "center": [
+      -16.8,
+      0.4,
+      -12.8
+     ],
+     "size": [
+      1.4,
+      0.8,
+      1.0
+     ]
+    },
+    {
+     "id": "ot_barrel_63",
+     "center": [
+      16.8,
+      0.5,
+      -9.5
+     ],
+     "size": [
+      0.85,
+      1.0,
+      0.85
+     ]
+    },
+    {
+     "id": "ot_dead_tree_64",
+     "center": [
+      -8.0,
+      1.0,
+      -13.0
+     ],
+     "size": [
+      0.63,
+      2.0,
+      0.63
+     ]
+    },
+    {
+     "id": "ot_dead_tree_65",
+     "center": [
+      9.0,
+      1.0,
+      13.5
+     ],
+     "size": [
+      0.56,
+      2.0,
+      0.56
+     ]
+    },
+    {
+     "id": "ot_signpost_66",
+     "center": [
+      3.2,
+      1.3,
+      27.0
+     ],
+     "size": [
+      0.3,
+      2.6,
+      0.3
+     ]
+    },
+    {
+     "id": "ot_gate_67_l",
+     "center": [
+      -3.6,
+      4.0,
+      40.0
+     ],
+     "size": [
+      3.0,
+      8.0,
+      3.0
+     ]
+    },
+    {
+     "id": "ot_gate_67_r",
+     "center": [
+      3.6,
+      4.0,
+      40.0
+     ],
+     "size": [
+      3.0,
+      8.0,
+      3.0
+     ]
+    },
+    {
+     "id": "ot_wall_68",
+     "center": [
+      -12.0,
+      2.1,
+      40.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_69",
+     "center": [
+      -24.0,
+      2.1,
+      40.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_70",
+     "center": [
+      -36.0,
+      2.1,
+      40.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_71",
+     "center": [
+      12.0,
+      2.1,
+      40.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_72",
+     "center": [
+      24.0,
+      2.1,
+      40.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_73",
+     "center": [
+      36.0,
+      2.1,
+      40.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_74",
+     "center": [
+      -44.0,
+      2.1,
+      -36.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_75",
+     "center": [
+      46.0,
+      2.1,
+      -36.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_76",
+     "center": [
+      -44.0,
+      2.1,
+      -24.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_77",
+     "center": [
+      46.0,
+      2.1,
+      -24.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_78",
+     "center": [
+      -44.0,
+      2.1,
+      -12.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_79",
+     "center": [
+      46.0,
+      2.1,
+      -12.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_80",
+     "center": [
+      -44.0,
+      2.1,
+      0.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_81",
+     "center": [
+      46.0,
+      2.1,
+      0.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_82",
+     "center": [
+      -44.0,
+      2.1,
+      12.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_83",
+     "center": [
+      46.0,
+      2.1,
+      12.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_84",
+     "center": [
+      -44.0,
+      2.1,
+      24.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_85",
+     "center": [
+      46.0,
+      2.1,
+      24.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_86",
+     "center": [
+      -44.0,
+      2.1,
+      34.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_87",
+     "center": [
+      46.0,
+      2.1,
+      34.0
+     ],
+     "size": [
+      1.4,
+      4.2,
+      12.0
+     ]
+    },
+    {
+     "id": "ot_wall_88",
+     "center": [
+      -36.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_89",
+     "center": [
+      -24.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_90",
+     "center": [
+      -12.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_91",
+     "center": [
+      0.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_92",
+     "center": [
+      12.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_93",
+     "center": [
+      24.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "ot_wall_94",
+     "center": [
+      36.0,
+      2.1,
+      -42.0
+     ],
+     "size": [
+      12.0,
+      4.2,
+      1.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      15.47,
+      0.6,
+      53.0
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      30.56,
+      0.6,
+      57.72
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      27.86,
+      0.6,
+      65.01
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      8.01,
+      0.6,
+      61.9
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -14.06,
+      0.6,
+      61.43
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -11.79,
+      0.6,
+      62.21
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -50.47,
+      0.6,
+      60.02
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_102",
+     "center": [
+      -13.88,
+      1.0,
+      49.71
+     ],
+     "size": [
+      0.668,
+      2.0,
+      0.668
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      31.66,
+      0.6,
+      65.26
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_104",
+     "center": [
+      36.35,
+      1.0,
+      66.14
+     ],
+     "size": [
+      0.618,
+      2.0,
+      0.618
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      21.0,
+      0.6,
+      64.77
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_106",
+     "center": [
+      -11.65,
+      1.0,
+      55.4
+     ],
+     "size": [
+      0.721,
+      2.0,
+      0.721
+     ]
+    },
+    {
+     "id": "ot_dead_tree_107",
+     "center": [
+      -4.01,
+      1.0,
+      65.66
+     ],
+     "size": [
+      0.608,
+      2.0,
+      0.608
+     ]
+    },
+    {
+     "id": "ot_dead_tree_108",
+     "center": [
+      -38.32,
+      1.0,
+      62.81
+     ],
+     "size": [
+      0.818,
+      2.0,
+      0.818
+     ]
+    },
+    {
+     "id": "ot_dead_tree_109",
+     "center": [
+      25.93,
+      1.0,
+      49.48
+     ],
+     "size": [
+      0.842,
+      2.0,
+      0.842
+     ]
+    },
+    {
+     "id": "ot_dead_tree_110",
+     "center": [
+      -49.47,
+      1.0,
+      58.4
+     ],
+     "size": [
+      0.637,
+      2.0,
+      0.637
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -35.01,
+      0.6,
+      65.11
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -12.7,
+      0.6,
+      68.17
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_113",
+     "center": [
+      31.5,
+      1.0,
+      58.71
+     ],
+     "size": [
+      0.863,
+      2.0,
+      0.863
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      25.56,
+      0.6,
+      63.77
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_115",
+     "center": [
+      -17.76,
+      1.0,
+      51.92
+     ],
+     "size": [
+      0.728,
+      2.0,
+      0.728
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      32.1,
+      0.6,
+      55.81
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -38.32,
+      0.6,
+      58.25
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_118",
+     "center": [
+      -23.17,
+      1.0,
+      49.34
+     ],
+     "size": [
+      0.623,
+      2.0,
+      0.623
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -3.59,
+      0.6,
+      64.6
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      27.36,
+      0.6,
+      62.81
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      66.3,
+      0.6,
+      7.6
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -58.59,
+      0.6,
+      -1.49
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -67.27,
+      0.6,
+      32.8
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_124",
+     "center": [
+      -62.9,
+      1.0,
+      -4.74
+     ],
+     "size": [
+      0.662,
+      2.0,
+      0.662
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      55.34,
+      0.6,
+      -16.24
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_126",
+     "center": [
+      65.76,
+      1.0,
+      -4.38
+     ],
+     "size": [
+      0.781,
+      2.0,
+      0.781
+     ]
+    },
+    {
+     "id": "ot_dead_tree_127",
+     "center": [
+      56.11,
+      1.0,
+      29.47
+     ],
+     "size": [
+      0.858,
+      2.0,
+      0.858
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      60.8,
+      0.6,
+      -49.72
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -60.55,
+      0.6,
+      -32.19
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -65.83,
+      0.6,
+      -49.67
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_131",
+     "center": [
+      61.53,
+      1.0,
+      -19.51
+     ],
+     "size": [
+      0.784,
+      2.0,
+      0.784
+     ]
+    },
+    {
+     "id": "ot_dead_tree_132",
+     "center": [
+      -65.89,
+      1.0,
+      -41.09
+     ],
+     "size": [
+      0.626,
+      2.0,
+      0.626
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      52.73,
+      0.6,
+      32.06
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      64.56,
+      0.6,
+      -7.99
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_135",
+     "center": [
+      59.65,
+      1.0,
+      34.12
+     ],
+     "size": [
+      0.605,
+      2.0,
+      0.605
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -52.29,
+      0.6,
+      -20.89
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -55.94,
+      0.6,
+      -11.69
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -53.08,
+      0.6,
+      3.58
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      50.73,
+      0.6,
+      -22.82
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_140",
+     "center": [
+      -53.94,
+      1.0,
+      10.93
+     ],
+     "size": [
+      0.81,
+      2.0,
+      0.81
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      62.66,
+      0.6,
+      -20.18
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_142",
+     "center": [
+      65.15,
+      1.0,
+      -24.37
+     ],
+     "size": [
+      0.645,
+      2.0,
+      0.645
+     ]
+    },
+    {
+     "id": "ot_dead_tree_143",
+     "center": [
+      -59.68,
+      1.0,
+      28.57
+     ],
+     "size": [
+      0.605,
+      2.0,
+      0.605
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      56.4,
+      0.6,
+      2.06
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      50.05,
+      0.6,
+      8.76
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      54.52,
+      0.6,
+      -0.68
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_147",
+     "center": [
+      -52.11,
+      1.0,
+      14.59
+     ],
+     "size": [
+      0.74,
+      2.0,
+      0.74
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      61.43,
+      0.6,
+      -3.9
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "ot_dead_tree_149",
+     "center": [
+      -65.05,
+      1.0,
+      28.1
+     ],
+     "size": [
+      0.857,
+      2.0,
+      0.857
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      61.28,
+      0.6,
+      21.41
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -19.83,
+      0.6,
+      -49.06
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -46.11,
+      0.6,
+      -53.35
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      28.06,
+      0.6,
+      -52.37
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -32.5,
+      0.6,
+      -57.04
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -35.48,
+      0.6,
+      -48.37
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -28.69,
+      0.6,
+      -48.54
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -12.92,
+      0.6,
+      -48.2
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -19.81,
+      0.6,
+      -53.97
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      5.66,
+      0.6,
+      -50.39
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -54.02,
+      0.6,
+      -55.25
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -51.84,
+      0.6,
+      -51.04
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      11.22,
+      0.6,
+      -55.66
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -30.04,
+      0.6,
+      -48.86
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -19.96,
+      0.6,
+      -53.71
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      31.15,
+      0.6,
+      -51.39
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -21.31,
+      0.6,
+      -49.83
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "home_to_square",
+     "points": [
+      [
+       -11.0,
+       0.0,
+       18.7
+      ],
+      [
+       -3.0,
+       0.0,
+       8.0
+      ],
+      [
+       0.0,
+       0.0,
+       2.5
+      ]
+     ],
+     "connects": [
+      "home_door",
+      "square_center"
+     ]
+    },
+    {
+     "id": "square_to_gate",
+     "points": [
+      [
+       0.0,
+       0.0,
+       2.5
+      ],
+      [
+       0.0,
+       0.0,
+       37.8
+      ]
+     ],
+     "connects": [
+      "square_center",
+      "town_gate"
+     ]
+    },
+    {
+     "id": "to_graveyard",
+     "points": [
+      [
+       0.0,
+       0.0,
+       2.5
+      ],
+      [
+       26.4,
+       0.0,
+       2.2
+      ]
+     ],
+     "connects": [
+      "square_center",
+      "graveyard_gate"
+     ]
+    }
+   ],
+   "bounds": {
+    "min": [
+     -50.0,
+     0.0,
+     -52.0
+    ],
+    "max": [
+     50.0,
+     40.0,
+     52.0
+    ]
+   }
+  }
+ ]
+}

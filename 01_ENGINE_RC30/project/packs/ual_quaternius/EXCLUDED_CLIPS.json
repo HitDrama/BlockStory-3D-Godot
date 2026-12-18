@@ -1,0 +1,38 @@
+[
+ {
+  "id": "act_ual1_a_tpose",
+  "reason": "reference T-pose"
+ },
+ {
+  "id": "act_ual1_death01",
+  "reason": "lying/rolling body cannot be shown by the single-spine blocky rig"
+ },
+ {
+  "id": "act_ual1_jump_start",
+  "reason": "knee snaps 1.3 rad in 1/30 s (source keyframe step)"
+ },
+ {
+  "id": "act_ual1_roll",
+  "reason": "same"
+ },
+ {
+  "id": "act_ual2_a_tpose",
+  "reason": "reference T-pose"
+ },
+ {
+  "id": "act_ual2_hit_knockback",
+  "reason": "same"
+ },
+ {
+  "id": "act_ual2_laytoidle",
+  "reason": "same"
+ },
+ {
+  "id": "act_ual2_ninjajump_start",
+  "reason": "knee snaps 1.9 rad in 1/30 s (source keyframe step)"
+ },
+ {
+  "id": "act_ual2_slide_start",
+  "reason": "same"
+ }
+]

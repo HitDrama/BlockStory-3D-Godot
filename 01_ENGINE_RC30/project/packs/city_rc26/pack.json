@@ -1,0 +1,4149 @@
+{
+ "schema": "blockstory.pack/1",
+ "pack": {
+  "pack_id": "city_rc26",
+  "name": "RC26 Thành phố BLOCKVILLE",
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Thành phố Roblox dựng sẵn: 9 cửa hàng/công trình có cửa vào, công viên, bệnh viện, cứu hỏa, cây xăng, đại lộ có xe chạy, đường chân trời nhà cao tầng.",
+  "license": {
+   "spdx": "LicenseRef-Own",
+   "redistributable": true,
+   "notes": "Tài sản tự làm cho BlockStory"
+  },
+  "compat": {
+   "engine": "godot-4.6",
+   "blockstory_min": "1.0.0",
+   "rigs": [
+    "blocky_v1"
+   ],
+   "face_systems": [
+    "texture_face_v1"
+   ]
+  }
+ },
+ "assets": [
+  {
+   "id": "env_city_01",
+   "type": "environment",
+   "name": {
+    "vi": "Thành phố BLOCKVILLE",
+    "en": "Blockville City"
+   },
+   "version": "1.0.0",
+   "status": "stable",
+   "license": {
+    "spdx": "LicenseRef-Own",
+    "redistributable": true,
+    "notes": "Tài sản tự làm cho BlockStory"
+   },
+   "ai_hint": "Thành phố Roblox dựng sẵn BLOCKVILLE: đại lộ 4 làn có xe chạy, ngã tư đèn giao thông, nhà cao tầng kính, đường chân trời. Phía bắc: đồn cảnh sát, ngân hàng, BLOX BURGER, PIZZA PALACE, TOY TOWN, đài BLOCK NEWS, rạp STAR CINEMA. Phía nam: công viên (đài phun nước, sân chơi, sân bóng rổ, xe hot dog), bệnh viện, trạm cứu hỏa, cây xăng + MINI MART. Ban đêm cửa sổ các tòa nhà tự sáng đèn. Điểm đứng: police_door (đồn cảnh sát), bank_door (ngân hàng), burger_door (BLOX BURGER), pizza_door (PIZZA PALACE), toy_door (TOY TOWN), news_door (đài BLOCK NEWS), cinema_door (rạp STAR CINEMA), hospital_door, fire_station_door, mart_door (MINI MART), gas_pump_1/2, bus_stop, hotdog_stand, park_fountain, park_bench_1..3, playground, basketball_court, picnic_table, park_lawn, park_entrance, sidewalk_north/south, crosswalk_north/south, intersection, street_middle, side_street_north, hospital_front, gas_station",
+   "tags": [
+    "city",
+    "town",
+    "exterior",
+    "traffic",
+    "roblox",
+    "rc26"
+   ],
+   "interior": false,
+   "derived": true,
+   "builder": {
+    "kit": "city_v1",
+    "seed": 2612,
+    "layout": {
+     "type": "exterior",
+     "size": [
+      120,
+      60,
+      72
+     ],
+     "ground_extra": 260,
+     "floor": {
+      "material": "pavers",
+      "color": "#a9a59e"
+     },
+     "street": {
+      "axis": "x",
+      "road_width": 10,
+      "sidewalk_width": 3.5,
+      "lanes": 2,
+      "crosswalks": [
+       -11,
+       11
+      ],
+      "length": 240,
+      "traffic_span": 115
+     },
+     "areas": [
+      {
+       "material": "grass",
+       "center": [
+        -32.5,
+        23
+       ],
+       "size": [
+        51,
+        26
+       ]
+      },
+      {
+       "material": "pavers",
+       "shape": "circle",
+       "center": [
+        -32,
+        21
+       ],
+       "radius": 7.2,
+       "layer": 1
+      },
+      {
+       "material": "path",
+       "center": [
+        -32.5,
+        14.2
+       ],
+       "size": [
+        51,
+        2.2
+       ],
+       "layer": 1
+      },
+      {
+       "material": "path",
+       "center": [
+        -32,
+        29.5
+       ],
+       "size": [
+        2.2,
+        3.5
+       ],
+       "layer": 1
+      },
+      {
+       "material": "sand",
+       "center": [
+        -48,
+        28.5
+       ],
+       "size": [
+        11,
+        10
+       ],
+       "layer": 1
+      },
+      {
+       "material": "court",
+       "center": [
+        -15.5,
+        22
+       ],
+       "size": [
+        9,
+        13
+       ],
+       "layer": 1
+      },
+      {
+       "material": "asphalt",
+       "center": [
+        0,
+        -22.25
+       ],
+       "size": [
+        8,
+        27.5
+       ]
+      },
+      {
+       "material": "asphalt",
+       "center": [
+        0,
+        22.25
+       ],
+       "size": [
+        8,
+        27.5
+       ]
+      },
+      {
+       "material": "pavers",
+       "center": [
+        -5.5,
+        -22.25
+       ],
+       "size": [
+        3,
+        27.5
+       ],
+       "layer": 1,
+       "color": "#c9c6bf"
+      },
+      {
+       "material": "pavers",
+       "center": [
+        5.5,
+        -22.25
+       ],
+       "size": [
+        3,
+        27.5
+       ],
+       "layer": 1,
+       "color": "#c9c6bf"
+      },
+      {
+       "material": "pavers",
+       "center": [
+        5.5,
+        22.25
+       ],
+       "size": [
+        3,
+        27.5
+       ],
+       "layer": 1,
+       "color": "#c9c6bf"
+      },
+      {
+       "material": "asphalt",
+       "center": [
+        51,
+        15.5
+       ],
+       "size": [
+        16,
+        12
+       ],
+       "layer": 1,
+       "color": "#55585d"
+      }
+     ],
+     "items": [
+      {
+       "piece": "city_police",
+       "position": [
+        -49,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "police_door",
+       "text": "POLICE"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        -31,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "bank_door",
+       "text": "BLOCKVILLE BANK",
+       "floors": 14,
+       "w": 12,
+       "d": 12,
+       "style": "glass",
+       "awning": "#1f3a6e",
+       "title": "BANK"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        -17,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "burger_door",
+       "text": "BLOX BURGER",
+       "floors": 4,
+       "w": 10,
+       "d": 10,
+       "style": "brick",
+       "awning": "#d0322b"
+      },
+      {
+       "piece": "city_newsstand",
+       "position": [
+        -9.6,
+        0,
+        -10.4
+       ],
+       "rotation_deg": 180,
+       "text": "NEWS"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        13.5,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "pizza_door",
+       "text": "PIZZA PALACE",
+       "floors": 3,
+       "w": 11,
+       "d": 10,
+       "style": "apartment",
+       "color": "#f3d9b0",
+       "awning": "#27ae60",
+       "roof": "ac"
+      },
+      {
+       "piece": "city_billboard",
+       "position": [
+        13.5,
+        0,
+        -14.0
+       ],
+       "rotation_deg": 180,
+       "text": "BLOXY COLA",
+       "lift": 9.95,
+       "w": 8,
+       "color": "#d0322b"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        26,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "toy_door",
+       "text": "TOY TOWN",
+       "floors": 5,
+       "w": 10,
+       "d": 10,
+       "style": "pastel",
+       "color": "#ffd1e8",
+       "awning": "#8e44ad"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        39,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "news_door",
+       "text": "BLOCK NEWS",
+       "floors": 18,
+       "w": 12,
+       "d": 12,
+       "style": "glass",
+       "awning": "#16a085",
+       "title": "BLOCK NEWS",
+       "roof": "antenna"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        52,
+        0,
+        -9.5
+       ],
+       "rotation_deg": 180,
+       "spot": "cinema_door",
+       "text": "STAR CINEMA",
+       "floors": 6,
+       "w": 11,
+       "d": 10,
+       "style": "concrete",
+       "awning": "#f2b51c",
+       "roof": "water_tank"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        -47,
+        0,
+        -24.5
+       ],
+       "rotation_deg": 180,
+       "floors": 10,
+       "w": 14,
+       "d": 10,
+       "style": "apartment",
+       "shop": false
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        -29,
+        0,
+        -24.5
+       ],
+       "rotation_deg": 180,
+       "floors": 12,
+       "w": 12,
+       "d": 10,
+       "style": "office",
+       "shop": false
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        -15,
+        0,
+        -24.5
+       ],
+       "rotation_deg": 180,
+       "floors": 7,
+       "w": 10,
+       "d": 10,
+       "style": "brick",
+       "shop": false
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        15,
+        0,
+        -24.5
+       ],
+       "rotation_deg": 180,
+       "floors": 9,
+       "w": 12,
+       "d": 10,
+       "style": "apartment",
+       "shop": false
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        31,
+        0,
+        -24.5
+       ],
+       "rotation_deg": 180,
+       "floors": 22,
+       "w": 13,
+       "d": 10,
+       "style": "glass",
+       "shop": false
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        49,
+        0,
+        -24.5
+       ],
+       "rotation_deg": 180,
+       "floors": 11,
+       "w": 12,
+       "d": 10,
+       "style": "office",
+       "shop": false
+      },
+      {
+       "piece": "fountain",
+       "position": [
+        -32,
+        0,
+        21
+       ]
+      },
+      {
+       "piece": "bench",
+       "position": [
+        -32,
+        0,
+        27.8
+       ],
+       "rotation_deg": 180,
+       "spot": "park_bench_1"
+      },
+      {
+       "piece": "bench",
+       "position": [
+        -25.6,
+        0,
+        21
+       ],
+       "rotation_deg": 90,
+       "spot": "park_bench_2"
+      },
+      {
+       "piece": "bench",
+       "position": [
+        -38.4,
+        0,
+        21
+       ],
+       "rotation_deg": -90,
+       "spot": "park_bench_3"
+      },
+      {
+       "piece": "swing_set",
+       "position": [
+        -50,
+        0,
+        26
+       ]
+      },
+      {
+       "piece": "slide",
+       "position": [
+        -44,
+        0,
+        27
+       ]
+      },
+      {
+       "piece": "sandbox",
+       "position": [
+        -46,
+        0,
+        31.5
+       ]
+      },
+      {
+       "piece": "picnic_table",
+       "position": [
+        -17,
+        0,
+        30
+       ],
+       "spot": "picnic_table"
+      },
+      {
+       "piece": "city_kiosk",
+       "position": [
+        -40,
+        0,
+        12.6
+       ],
+       "text": "HOT DOG",
+       "color": "#d0322b",
+       "spot": "hotdog_stand",
+       "slot": "hotdog_counter"
+      },
+      {
+       "piece": "banner_sign",
+       "position": [
+        -32,
+        0,
+        13.2
+       ],
+       "text": "BLOCKVILLE CITY PARK"
+      },
+      {
+       "piece": "tree_round",
+       "position": [
+        -56,
+        0,
+        13
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -56,
+        0,
+        33
+       ]
+      },
+      {
+       "piece": "tree_round",
+       "position": [
+        -22,
+        0,
+        13
+       ]
+      },
+      {
+       "piece": "tree_round",
+       "position": [
+        -12,
+        0,
+        33
+       ]
+      },
+      {
+       "piece": "tree_round",
+       "position": [
+        -44,
+        0,
+        15
+       ]
+      },
+      {
+       "piece": "tree_round",
+       "position": [
+        -36,
+        0,
+        33
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -26,
+        0,
+        33
+       ]
+      },
+      {
+       "piece": "tree_pine",
+       "position": [
+        -12,
+        0,
+        17
+       ]
+      },
+      {
+       "piece": "tree_autumn",
+       "position": [
+        -56,
+        0,
+        23
+       ]
+      },
+      {
+       "piece": "flower_bed",
+       "position": [
+        -20,
+        0,
+        25
+       ]
+      },
+      {
+       "piece": "flower_bed",
+       "position": [
+        -44,
+        0,
+        20
+       ]
+      },
+      {
+       "piece": "basketball_hoop",
+       "position": [
+        -12.5,
+        0,
+        22.0
+       ],
+       "rotation_deg": 90
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -38,
+        0,
+        16
+       ]
+      },
+      {
+       "piece": "lamp_lantern",
+       "position": [
+        -26,
+        0,
+        16
+       ]
+      },
+      {
+       "piece": "trash_can",
+       "position": [
+        -29.5,
+        0,
+        28.6
+       ]
+      },
+      {
+       "piece": "hospital_building",
+       "position": [
+        16,
+        0,
+        12.0
+       ],
+       "spot": "hospital_door",
+       "text": "BLOCKVILLE HOSPITAL"
+      },
+      {
+       "piece": "city_fire_station",
+       "position": [
+        34,
+        0,
+        9.5
+       ],
+       "spot": "fire_station_door",
+       "text": "FIRE STATION 1"
+      },
+      {
+       "piece": "fuel_canopy",
+       "position": [
+        51,
+        0,
+        15.5
+       ],
+       "text": "BLOX GAS"
+      },
+      {
+       "piece": "fuel_pump",
+       "position": [
+        48,
+        0,
+        15.5
+       ],
+       "spot": "gas_pump_1"
+      },
+      {
+       "piece": "fuel_pump",
+       "position": [
+        54,
+        0,
+        15.5
+       ],
+       "spot": "gas_pump_2"
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        51,
+        0,
+        22.5
+       ],
+       "spot": "mart_door",
+       "text": "MINI MART",
+       "floors": 1,
+       "w": 10,
+       "d": 6,
+       "style": "concrete",
+       "awning": "#d0322b",
+       "roof": "ac"
+      },
+      {
+       "piece": "price_sign",
+       "position": [
+        57.5,
+        0,
+        10.5
+       ]
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        16,
+        0,
+        25.0
+       ],
+       "floors": 8,
+       "w": 14,
+       "d": 10,
+       "style": "apartment",
+       "shop": false
+      },
+      {
+       "piece": "city_tower",
+       "position": [
+        34,
+        0,
+        25.0
+       ],
+       "floors": 6,
+       "w": 14,
+       "d": 10,
+       "style": "brick",
+       "shop": false
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -56,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -56,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -42,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -37.5,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -28,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -28,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -14,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        -14,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        16.5,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        13.5,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        17.0,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        18.5,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        29.5,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        28,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        42,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        42,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        56,
+        0,
+        -5.7
+       ]
+      },
+      {
+       "piece": "city_lamp",
+       "position": [
+        56,
+        0,
+        5.7
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "city_tree_planter",
+       "position": [
+        -35,
+        0,
+        -7.7
+       ]
+      },
+      {
+       "piece": "city_tree_planter",
+       "position": [
+        -21,
+        0,
+        -7.7
+       ]
+      },
+      {
+       "piece": "city_tree_planter",
+       "position": [
+        35,
+        0,
+        -7.7
+       ]
+      },
+      {
+       "piece": "bus_stop",
+       "position": [
+        -20,
+        0,
+        7.6
+       ],
+       "spot": "bus_stop",
+       "slot": "bus_stop_seat"
+      },
+      {
+       "piece": "hydrant",
+       "position": [
+        -26.5,
+        0,
+        -6.2
+       ]
+      },
+      {
+       "piece": "hydrant",
+       "position": [
+        30.5,
+        0,
+        6.2
+       ]
+      },
+      {
+       "piece": "trash_can",
+       "position": [
+        -13.5,
+        0,
+        -7.9
+       ]
+      },
+      {
+       "piece": "trash_can",
+       "position": [
+        20.5,
+        0,
+        7.9
+       ]
+      },
+      {
+       "piece": "city_bike_rack",
+       "position": [
+        21,
+        0,
+        -7.6
+       ]
+      },
+      {
+       "piece": "mailbox",
+       "position": [
+        6.0,
+        0,
+        -8.0
+       ]
+      },
+      {
+       "piece": "traffic_light",
+       "position": [
+        -5.4,
+        0,
+        -6.0
+       ],
+       "text": "0"
+      },
+      {
+       "piece": "traffic_light",
+       "position": [
+        5.4,
+        0,
+        6.0
+       ],
+       "rotation_deg": 180,
+       "text": "0"
+      },
+      {
+       "piece": "traffic_light",
+       "position": [
+        5.4,
+        0,
+        -6.0
+       ],
+       "rotation_deg": -90,
+       "text": "7"
+      },
+      {
+       "piece": "traffic_light",
+       "position": [
+        -5.4,
+        0,
+        6.0
+       ],
+       "rotation_deg": 90,
+       "text": "7"
+      },
+      {
+       "piece": "stop_sign",
+       "position": [
+        5.6,
+        0,
+        -10.5
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "street_sign",
+       "position": [
+        -5.6,
+        0,
+        -9.0
+       ],
+       "text": "MAIN ST"
+      },
+      {
+       "piece": "street_sign",
+       "position": [
+        5.6,
+        0,
+        9.0
+       ],
+       "text": "OAK AVE"
+      },
+      {
+       "piece": "zebra_crossing",
+       "position": [
+        -2.0,
+        0,
+        -10.2
+       ]
+      },
+      {
+       "piece": "zebra_crossing",
+       "position": [
+        2.0,
+        0,
+        -10.2
+       ]
+      },
+      {
+       "piece": "zebra_crossing",
+       "position": [
+        -2.0,
+        0,
+        10.2
+       ]
+      },
+      {
+       "piece": "zebra_crossing",
+       "position": [
+        2.0,
+        0,
+        10.2
+       ]
+      },
+      {
+       "piece": "veh_police_car",
+       "position": [
+        -2.6,
+        0,
+        -16
+       ]
+      },
+      {
+       "piece": "veh_taxi",
+       "position": [
+        2.6,
+        0,
+        -22
+       ],
+       "rotation_deg": 180,
+       "color": "#f2c230"
+      },
+      {
+       "piece": "veh_car_sedan",
+       "position": [
+        -2.6,
+        0,
+        -30
+       ],
+       "color": "#2e86c1"
+      },
+      {
+       "piece": "veh_ambulance",
+       "position": [
+        2.6,
+        0,
+        16
+       ],
+       "rotation_deg": 180
+      },
+      {
+       "piece": "veh_car_sedan",
+       "position": [
+        -2.6,
+        0,
+        26
+       ],
+       "color": "#ffffff"
+      },
+      {
+       "piece": "city_billboard",
+       "position": [
+        34,
+        0,
+        16.0
+       ],
+       "text": "BLOCKVILLE",
+       "lift": 8.5,
+       "w": 9,
+       "color": "#2e86c1"
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -109.26330742285722,
+        0,
+        -55.25427795743224
+       ],
+       "rotation_deg": 180,
+       "floors": 21,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -102.14968440501308,
+        0,
+        -70.09591424881637
+       ],
+       "rotation_deg": 180,
+       "floors": 28,
+       "w": 14,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -97.2059255215376,
+        0,
+        -49.77529141037495
+       ],
+       "rotation_deg": 180,
+       "floors": 32,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -79.79644553656408,
+        0,
+        -52.40618401541419
+       ],
+       "rotation_deg": 180,
+       "floors": 19,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -74.77064042495716,
+        0,
+        -67.63762466917044
+       ],
+       "rotation_deg": 180,
+       "floors": 30,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -66.98887808552962,
+        0,
+        -49.33228297865563
+       ],
+       "rotation_deg": 180,
+       "floors": 27,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -59.84701894605807,
+        0,
+        -69.72138145184941
+       ],
+       "rotation_deg": 180,
+       "floors": 32,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -47.27244547326908,
+        0,
+        -47.214911065352254
+       ],
+       "rotation_deg": 180,
+       "floors": 16,
+       "w": 16,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -42.649990302226485,
+        0,
+        -69.2916741473018
+       ],
+       "rotation_deg": 180,
+       "floors": 26,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -37.03554296893088,
+        0,
+        -49.00186201186302
+       ],
+       "rotation_deg": 180,
+       "floors": 16,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -29.43099008575922,
+        0,
+        -67.92211383958337
+       ],
+       "rotation_deg": 180,
+       "floors": 29,
+       "w": 14,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -22.366169929240538,
+        0,
+        -53.169243122045074
+       ],
+       "rotation_deg": 180,
+       "floors": 22,
+       "w": 16,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -7.6699685030733855,
+        0,
+        -53.84738338729639
+       ],
+       "rotation_deg": 180,
+       "floors": 32,
+       "w": 16,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        0.08558270263330403,
+        0,
+        -66.70924803810684
+       ],
+       "rotation_deg": 180,
+       "floors": 45,
+       "w": 16,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        10.41772230228246,
+        0,
+        -52.60859565665121
+       ],
+       "rotation_deg": 180,
+       "floors": 21,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        16.216706526478998,
+        0,
+        -68.24120548885153
+       ],
+       "rotation_deg": 180,
+       "floors": 29,
+       "w": 16,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        26.556790066127874,
+        0,
+        -49.579113123613546
+       ],
+       "rotation_deg": 180,
+       "floors": 26,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        31.602494858172484,
+        0,
+        -69.6052421561627
+       ],
+       "rotation_deg": 180,
+       "floors": 33,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        38.79593328010958,
+        0,
+        -51.809441554435054
+       ],
+       "rotation_deg": 180,
+       "floors": 28,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        47.364128887945974,
+        0,
+        -69.90425036611708
+       ],
+       "rotation_deg": 180,
+       "floors": 35,
+       "w": 16,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        53.337646565755435,
+        0,
+        -49.24969396919925
+       ],
+       "rotation_deg": 180,
+       "floors": 25,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        60.68490691170386,
+        0,
+        -69.7434844748738
+       ],
+       "rotation_deg": 180,
+       "floors": 38,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        70.3890397798211,
+        0,
+        -50.46537891152247
+       ],
+       "rotation_deg": 180,
+       "floors": 29,
+       "w": 16,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        77.59058052896619,
+        0,
+        -72.12020479035509
+       ],
+       "rotation_deg": 180,
+       "floors": 39,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        86.71387237483424,
+        0,
+        -52.41356064991741
+       ],
+       "rotation_deg": 180,
+       "floors": 17,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        93.018243073539,
+        0,
+        -73.0823935341992
+       ],
+       "rotation_deg": 180,
+       "floors": 28,
+       "w": 16,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        100.52124329962504,
+        0,
+        -49.60224354037404
+       ],
+       "rotation_deg": 180,
+       "floors": 31,
+       "w": 16,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        105.57921796553735,
+        0,
+        -70.53314355928907
+       ],
+       "rotation_deg": 180,
+       "floors": 36,
+       "w": 18,
+       "d": 14
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -103.00712558233009,
+        0,
+        50.04158449334802
+       ],
+       "floors": 17,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -85.46058279633728,
+        0,
+        47.9688704128419
+       ],
+       "floors": 15,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -69.82628045611688,
+        0,
+        46.63324515458723
+       ],
+       "floors": 12,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -56.02491744482972,
+        0,
+        44.768088789975536
+       ],
+       "floors": 17,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -39.856026801593245,
+        0,
+        47.59773421500739
+       ],
+       "floors": 19,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -17.47913035057016,
+        0,
+        49.36110944560034
+       ],
+       "floors": 14,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -3.895440569202139,
+        0,
+        45.815319294833834
+       ],
+       "floors": 14,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        14.075162840976159,
+        0,
+        45.839943891489305
+       ],
+       "floors": 17,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        33.850076655486056,
+        0,
+        51.089922861814586
+       ],
+       "floors": 21,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        47.35039452282783,
+        0,
+        51.26331543653625
+       ],
+       "floors": 19,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        66.33411326533357,
+        0,
+        49.14779079856886
+       ],
+       "floors": 13,
+       "w": 14,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        79.93603453037682,
+        0,
+        49.35291476633427
+       ],
+       "floors": 11,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        98.56812522929296,
+        0,
+        44.01758380584525
+       ],
+       "floors": 11,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -74.39005939301897,
+        0,
+        -28
+       ],
+       "rotation_deg": -90,
+       "floors": 13,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -80.47132730562278,
+        0,
+        -16
+       ],
+       "rotation_deg": -90,
+       "floors": 14,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -80.76908158396732,
+        0,
+        16
+       ],
+       "rotation_deg": -90,
+       "floors": 14,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        -79.56465346206204,
+        0,
+        28
+       ],
+       "rotation_deg": -90,
+       "floors": 19,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        74.39380547181511,
+        0,
+        -28
+       ],
+       "rotation_deg": 90,
+       "floors": 21,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        79.85704739968487,
+        0,
+        -16
+       ],
+       "rotation_deg": 90,
+       "floors": 15,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        79.35588390499287,
+        0,
+        16
+       ],
+       "rotation_deg": 90,
+       "floors": 18,
+       "w": 12,
+       "d": 12
+      },
+      {
+       "piece": "city_skyline",
+       "position": [
+        76.69517790144714,
+        0,
+        28
+       ],
+       "rotation_deg": 90,
+       "floors": 26,
+       "w": 12,
+       "d": 12
+      }
+     ],
+     "extra_spots": [
+      {
+       "id": "sidewalk_north",
+       "kind": "stand",
+       "position": [
+        -24,
+        0,
+        -7.0
+       ],
+       "facing_deg": 90,
+       "capacity": 4
+      },
+      {
+       "id": "sidewalk_south",
+       "kind": "stand",
+       "position": [
+        26,
+        0,
+        7.0
+       ],
+       "facing_deg": -90,
+       "capacity": 4
+      },
+      {
+       "id": "crosswalk_north",
+       "kind": "stand",
+       "position": [
+        -11,
+        0,
+        -6.6
+       ],
+       "facing_deg": 180,
+       "capacity": 3
+      },
+      {
+       "id": "crosswalk_south",
+       "kind": "stand",
+       "position": [
+        11,
+        0,
+        6.6
+       ],
+       "facing_deg": 0,
+       "capacity": 3
+      },
+      {
+       "id": "street_middle",
+       "kind": "stand",
+       "position": [
+        -30,
+        0,
+        0
+       ],
+       "facing_deg": 90,
+       "capacity": 2
+      },
+      {
+       "id": "intersection",
+       "kind": "stand",
+       "position": [
+        0,
+        0,
+        0
+       ],
+       "facing_deg": 0,
+       "capacity": 2
+      },
+      {
+       "id": "side_street_north",
+       "kind": "stand",
+       "position": [
+        0.5,
+        0,
+        -19
+       ],
+       "facing_deg": 180,
+       "capacity": 3
+      },
+      {
+       "id": "park_fountain",
+       "kind": "stand",
+       "position": [
+        -32,
+        0,
+        26.0
+       ],
+       "facing_deg": 0,
+       "capacity": 4
+      },
+      {
+       "id": "park_entrance",
+       "kind": "stand",
+       "position": [
+        -32,
+        0,
+        11.2
+       ],
+       "facing_deg": 180,
+       "capacity": 3
+      },
+      {
+       "id": "park_lawn",
+       "kind": "stand",
+       "position": [
+        -22,
+        0,
+        30
+       ],
+       "facing_deg": -45,
+       "capacity": 4
+      },
+      {
+       "id": "playground",
+       "kind": "stand",
+       "position": [
+        -47,
+        0,
+        23.5
+       ],
+       "facing_deg": 0,
+       "capacity": 4
+      },
+      {
+       "id": "basketball_court",
+       "kind": "stand",
+       "position": [
+        -17,
+        0,
+        22
+       ],
+       "facing_deg": 90,
+       "capacity": 4
+      },
+      {
+       "id": "gas_station",
+       "kind": "stand",
+       "position": [
+        51,
+        0,
+        12.5
+       ],
+       "facing_deg": 180,
+       "capacity": 3
+      },
+      {
+       "id": "hospital_front",
+       "kind": "stand",
+       "position": [
+        12,
+        0,
+        7.4
+       ],
+       "facing_deg": 90,
+       "capacity": 3
+      }
+     ],
+     "extra_camera_points": [
+      {
+       "id": "city_aerial",
+       "position": [
+        -52,
+        34,
+        34.5
+       ],
+       "look_at": [
+        2,
+        2,
+        -12
+       ],
+       "fov": 55,
+       "shot": "establishing"
+      },
+      {
+       "id": "skyline_low",
+       "position": [
+        -4,
+        1.4,
+        28
+       ],
+       "look_at": [
+        8,
+        22,
+        -40
+       ],
+       "fov": 60,
+       "shot": "establishing"
+      },
+      {
+       "id": "boulevard_east",
+       "position": [
+        -58,
+        2.4,
+        1.5
+       ],
+       "look_at": [
+        0,
+        4,
+        0
+       ],
+       "fov": 50,
+       "shot": "wide"
+      },
+      {
+       "id": "boulevard_west",
+       "position": [
+        58,
+        2.4,
+        -1.5
+       ],
+       "look_at": [
+        0,
+        4,
+        0
+       ],
+       "fov": 50,
+       "shot": "wide"
+      },
+      {
+       "id": "intersection_high",
+       "position": [
+        14,
+        14,
+        16
+       ],
+       "look_at": [
+        0,
+        0,
+        0
+       ],
+       "fov": 55,
+       "shot": "establishing"
+      },
+      {
+       "id": "park_view",
+       "position": [
+        -10,
+        6.5,
+        35
+       ],
+       "look_at": [
+        -32,
+        1,
+        20
+       ],
+       "fov": 55,
+       "shot": "wide"
+      }
+     ],
+     "paths": [
+      {
+       "id": "north_walk",
+       "from": "sidewalk_north",
+       "to": "pizza_door"
+      },
+      {
+       "id": "cross_main",
+       "from": "crosswalk_north",
+       "to": "crosswalk_south"
+      },
+      {
+       "id": "to_park",
+       "from": "bus_stop",
+       "to": "park_fountain"
+      }
+     ]
+    }
+   },
+   "vram_mb_estimate": 700,
+   "defaults": {
+    "lighting": "lgt_day_soft",
+    "ambient": "amb_street_day_01",
+    "time_of_day": [
+     "morning",
+     "noon",
+     "afternoon",
+     "evening",
+     "night"
+    ]
+   },
+   "ambience": [
+    "amb_street_day_01"
+   ],
+   "surface": "tile",
+   "spots": [
+    {
+     "id": "police_door",
+     "kind": "door",
+     "position": [
+      -49.0,
+      0.0,
+      -7.9
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "bank_door",
+     "kind": "door",
+     "position": [
+      -31.0,
+      0.0,
+      -8.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "burger_door",
+     "kind": "door",
+     "position": [
+      -17.0,
+      0.0,
+      -8.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "pizza_door",
+     "kind": "door",
+     "position": [
+      13.5,
+      0.0,
+      -8.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "toy_door",
+     "kind": "door",
+     "position": [
+      26.0,
+      0.0,
+      -8.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "news_door",
+     "kind": "door",
+     "position": [
+      39.0,
+      0.0,
+      -8.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "cinema_door",
+     "kind": "door",
+     "position": [
+      52.0,
+      0.0,
+      -8.4
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3
+    },
+    {
+     "id": "park_bench_1",
+     "kind": "sit",
+     "position": [
+      -32.0,
+      0.0,
+      27.8
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3,
+     "sit_height": 0.42
+    },
+    {
+     "id": "park_bench_2",
+     "kind": "sit",
+     "position": [
+      -25.6,
+      0.0,
+      21.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 3,
+     "sit_height": 0.42
+    },
+    {
+     "id": "park_bench_3",
+     "kind": "sit",
+     "position": [
+      -38.4,
+      0.0,
+      21.0
+     ],
+     "facing_deg": -90.0,
+     "capacity": 3,
+     "sit_height": 0.42
+    },
+    {
+     "id": "picnic_table",
+     "kind": "sit",
+     "position": [
+      -17.0,
+      0.0,
+      30.65
+     ],
+     "facing_deg": 0.0,
+     "capacity": 2,
+     "sit_height": 0.46
+    },
+    {
+     "id": "hotdog_stand",
+     "kind": "door",
+     "position": [
+      -40.0,
+      0.0,
+      11.4
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3
+    },
+    {
+     "id": "hospital_door",
+     "kind": "door",
+     "position": [
+      16.0,
+      0.0,
+      8.6
+     ],
+     "facing_deg": 180.0,
+     "capacity": 1
+    },
+    {
+     "id": "fire_station_door",
+     "kind": "door",
+     "position": [
+      34.0,
+      0.0,
+      8.5
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3
+    },
+    {
+     "id": "gas_pump_1",
+     "kind": "stand",
+     "position": [
+      48.0,
+      0.0,
+      14.5
+     ],
+     "facing_deg": 180.0,
+     "capacity": 1
+    },
+    {
+     "id": "gas_pump_2",
+     "kind": "stand",
+     "position": [
+      54.0,
+      0.0,
+      14.5
+     ],
+     "facing_deg": 180.0,
+     "capacity": 1
+    },
+    {
+     "id": "mart_door",
+     "kind": "door",
+     "position": [
+      51.0,
+      0.0,
+      21.4
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3
+    },
+    {
+     "id": "bus_stop",
+     "kind": "sit",
+     "position": [
+      -20.0,
+      0.0,
+      7.6
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3,
+     "sit_height": 0.42
+    },
+    {
+     "id": "sidewalk_north",
+     "kind": "stand",
+     "position": [
+      -24.0,
+      0.0,
+      -7.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "sidewalk_south",
+     "kind": "stand",
+     "position": [
+      26.0,
+      0.0,
+      7.0
+     ],
+     "facing_deg": -90.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "crosswalk_north",
+     "kind": "stand",
+     "position": [
+      -11.0,
+      0.0,
+      -6.6
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "crosswalk_south",
+     "kind": "stand",
+     "position": [
+      11.0,
+      0.0,
+      6.6
+     ],
+     "facing_deg": 0.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "street_middle",
+     "kind": "stand",
+     "position": [
+      -30.0,
+      0.0,
+      0.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 2.0
+    },
+    {
+     "id": "intersection",
+     "kind": "stand",
+     "position": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "facing_deg": 0.0,
+     "capacity": 2.0
+    },
+    {
+     "id": "side_street_north",
+     "kind": "stand",
+     "position": [
+      0.5,
+      0.0,
+      -19.0
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "park_fountain",
+     "kind": "stand",
+     "position": [
+      -32.0,
+      0.0,
+      26.0
+     ],
+     "facing_deg": 0.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "park_entrance",
+     "kind": "stand",
+     "position": [
+      -32.0,
+      0.0,
+      11.2
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "park_lawn",
+     "kind": "stand",
+     "position": [
+      -22.0,
+      0.0,
+      30.0
+     ],
+     "facing_deg": -45.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "playground",
+     "kind": "stand",
+     "position": [
+      -47.0,
+      0.0,
+      23.5
+     ],
+     "facing_deg": 0.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "basketball_court",
+     "kind": "stand",
+     "position": [
+      -17.0,
+      0.0,
+      22.0
+     ],
+     "facing_deg": 90.0,
+     "capacity": 4.0
+    },
+    {
+     "id": "gas_station",
+     "kind": "stand",
+     "position": [
+      51.0,
+      0.0,
+      12.5
+     ],
+     "facing_deg": 180.0,
+     "capacity": 3.0
+    },
+    {
+     "id": "hospital_front",
+     "kind": "stand",
+     "position": [
+      12.0,
+      0.0,
+      7.4
+     ],
+     "facing_deg": 90.0,
+     "capacity": 3.0
+    }
+   ],
+   "prop_slots": [
+    {
+     "id": "hotdog_counter",
+     "position": [
+      -39.5,
+      1.17,
+      12.3
+     ],
+     "accepts": [
+      "small",
+      "food",
+      "drink"
+     ]
+    },
+    {
+     "id": "bus_stop_seat",
+     "position": [
+      -19.4,
+      0.44,
+      7.65
+     ],
+     "accepts": [
+      "small",
+      "bag"
+     ]
+    }
+   ],
+   "camera_points": [
+    {
+     "id": "street_establishing",
+     "position": [
+      -60.0,
+      4.5,
+      -1.5
+     ],
+     "look_at": [
+      -19.2,
+      1.0,
+      3.5
+     ],
+     "fov": 50,
+     "shot": "establishing"
+    },
+    {
+     "id": "street_low",
+     "position": [
+      36.0,
+      1.5,
+      0.0
+     ],
+     "look_at": [
+      0.0,
+      1.4,
+      0.0
+     ],
+     "fov": 45,
+     "shot": "wide"
+    },
+    {
+     "id": "police_front",
+     "position": [
+      -49.0,
+      1.7,
+      1.1
+     ],
+     "look_at": [
+      -49.0,
+      1.5,
+      -8.5
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "bank_front",
+     "position": [
+      -31.0,
+      1.7,
+      0.6
+     ],
+     "look_at": [
+      -31.0,
+      1.5,
+      -9.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "burger_front",
+     "position": [
+      -17.0,
+      1.7,
+      0.6
+     ],
+     "look_at": [
+      -17.0,
+      1.5,
+      -9.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "pizza_front",
+     "position": [
+      13.5,
+      1.7,
+      0.6
+     ],
+     "look_at": [
+      13.5,
+      1.5,
+      -9.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "toy_front",
+     "position": [
+      26.0,
+      1.7,
+      0.6
+     ],
+     "look_at": [
+      26.0,
+      1.5,
+      -9.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "news_front",
+     "position": [
+      39.0,
+      1.7,
+      0.6
+     ],
+     "look_at": [
+      39.0,
+      1.5,
+      -9.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "cinema_front",
+     "position": [
+      52.0,
+      1.7,
+      0.6
+     ],
+     "look_at": [
+      52.0,
+      1.5,
+      -9.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "hotdog_stand_front",
+     "position": [
+      -40.0,
+      1.7,
+      2.4
+     ],
+     "look_at": [
+      -40.0,
+      1.5,
+      12.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "hospital_front",
+     "position": [
+      16.0,
+      1.7,
+      -0.4
+     ],
+     "look_at": [
+      16.0,
+      1.5,
+      9.2
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "fire_station_front",
+     "position": [
+      34.0,
+      1.7,
+      -0.5
+     ],
+     "look_at": [
+      34.0,
+      1.5,
+      9.1
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "mart_front",
+     "position": [
+      51.0,
+      1.7,
+      12.4
+     ],
+     "look_at": [
+      51.0,
+      1.5,
+      22.0
+     ],
+     "fov": 45,
+     "shot": "medium"
+    },
+    {
+     "id": "city_aerial",
+     "position": [
+      -52.0,
+      34.0,
+      34.5
+     ],
+     "look_at": [
+      2.0,
+      2.0,
+      -12.0
+     ],
+     "fov": 55.0,
+     "shot": "establishing"
+    },
+    {
+     "id": "skyline_low",
+     "position": [
+      -4.0,
+      1.4,
+      28.0
+     ],
+     "look_at": [
+      8.0,
+      22.0,
+      -40.0
+     ],
+     "fov": 60.0,
+     "shot": "establishing"
+    },
+    {
+     "id": "boulevard_east",
+     "position": [
+      -58.0,
+      2.4,
+      1.5
+     ],
+     "look_at": [
+      0.0,
+      4.0,
+      0.0
+     ],
+     "fov": 50.0,
+     "shot": "wide"
+    },
+    {
+     "id": "boulevard_west",
+     "position": [
+      58.0,
+      2.4,
+      -1.5
+     ],
+     "look_at": [
+      0.0,
+      4.0,
+      0.0
+     ],
+     "fov": 50.0,
+     "shot": "wide"
+    },
+    {
+     "id": "intersection_high",
+     "position": [
+      18.638,
+      14.0,
+      10.229
+     ],
+     "look_at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "fov": 55.0,
+     "shot": "establishing"
+    },
+    {
+     "id": "park_view",
+     "position": [
+      -10.0,
+      6.5,
+      35.0
+     ],
+     "look_at": [
+      -32.0,
+      1.0,
+      20.0
+     ],
+     "fov": 55.0,
+     "shot": "wide"
+    }
+   ],
+   "obstacles": [
+    {
+     "id": "city_police_431",
+     "center": [
+      -49.0,
+      4.8,
+      -15.0
+     ],
+     "size": [
+      16.0,
+      9.6,
+      11.0
+     ]
+    },
+    {
+     "id": "city_police_porch_431",
+     "center": [
+      -46.3,
+      1.65,
+      -6.7
+     ],
+     "size": [
+      0.3,
+      3.3,
+      0.3
+     ]
+    },
+    {
+     "id": "city_police_porch2_431",
+     "center": [
+      -51.7,
+      1.65,
+      -6.7
+     ],
+     "size": [
+      0.3,
+      3.3,
+      0.3
+     ]
+    },
+    {
+     "id": "city_tower_432",
+     "center": [
+      -31.0,
+      22.4,
+      -15.5
+     ],
+     "size": [
+      12.0,
+      44.8,
+      12.0
+     ]
+    },
+    {
+     "id": "city_tower_433",
+     "center": [
+      -17.0,
+      6.4,
+      -14.5
+     ],
+     "size": [
+      10.0,
+      12.8,
+      10.0
+     ]
+    },
+    {
+     "id": "city_newsstand_434",
+     "center": [
+      -9.6,
+      1.1,
+      -10.6
+     ],
+     "size": [
+      1.6,
+      2.2,
+      1.2
+     ]
+    },
+    {
+     "id": "city_tower_435",
+     "center": [
+      13.5,
+      4.8,
+      -14.5
+     ],
+     "size": [
+      11.0,
+      9.6,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_437",
+     "center": [
+      26.0,
+      8.0,
+      -14.5
+     ],
+     "size": [
+      10.0,
+      16.0,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_438",
+     "center": [
+      39.0,
+      28.8,
+      -15.5
+     ],
+     "size": [
+      12.0,
+      57.6,
+      12.0
+     ]
+    },
+    {
+     "id": "city_tower_439",
+     "center": [
+      52.0,
+      9.6,
+      -14.5
+     ],
+     "size": [
+      11.0,
+      19.2,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_440",
+     "center": [
+      -47.0,
+      16.0,
+      -29.5
+     ],
+     "size": [
+      14.0,
+      32.0,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_441",
+     "center": [
+      -29.0,
+      19.2,
+      -29.5
+     ],
+     "size": [
+      12.0,
+      38.4,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_442",
+     "center": [
+      -15.0,
+      11.2,
+      -29.5
+     ],
+     "size": [
+      10.0,
+      22.4,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_443",
+     "center": [
+      15.0,
+      14.4,
+      -29.5
+     ],
+     "size": [
+      12.0,
+      28.8,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_444",
+     "center": [
+      31.0,
+      35.2,
+      -29.5
+     ],
+     "size": [
+      13.0,
+      70.4,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_445",
+     "center": [
+      49.0,
+      17.6,
+      -29.5
+     ],
+     "size": [
+      12.0,
+      35.2,
+      10.0
+     ]
+    },
+    {
+     "id": "fountain_1",
+     "center": [
+      -32.0,
+      1.4,
+      21.0
+     ],
+     "size": [
+      6.2,
+      2.8,
+      6.2
+     ],
+     "view_h": 0.6,
+     "poles": [
+      [
+       -31.25,
+       21.0,
+       1.243,
+       2.057,
+       0.238
+      ],
+      [
+       -32.0,
+       21.75,
+       1.243,
+       2.057,
+       0.238
+      ],
+      [
+       -32.75,
+       21.0,
+       1.243,
+       2.057,
+       0.238
+      ],
+      [
+       -32.0,
+       20.25,
+       1.243,
+       2.057,
+       0.238
+      ]
+     ]
+    },
+    {
+     "id": "bench_1",
+     "center": [
+      -32.0,
+      0.45,
+      27.75
+     ],
+     "size": [
+      1.8,
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "id": "bench_1",
+     "center": [
+      -25.65,
+      0.45,
+      21.0
+     ],
+     "size": [
+      0.6,
+      0.9,
+      1.8
+     ]
+    },
+    {
+     "id": "bench_1",
+     "center": [
+      -38.35,
+      0.45,
+      21.0
+     ],
+     "size": [
+      0.6,
+      0.9,
+      1.8
+     ]
+    },
+    {
+     "id": "swing_set_1",
+     "center": [
+      -50.0,
+      1.266,
+      26.0
+     ],
+     "size": [
+      3.3,
+      2.532,
+      1.36
+     ],
+     "view_h": 2.532
+    },
+    {
+     "id": "slide_1",
+     "center": [
+      -44.0,
+      0.8,
+      27.096
+     ],
+     "size": [
+      0.9,
+      1.6,
+      3.107
+     ],
+     "view_h": 1.6
+    },
+    {
+     "id": "sandbox_1",
+     "center": [
+      -46.0,
+      0.132,
+      31.5
+     ],
+     "size": [
+      2.4,
+      0.265,
+      2.4
+     ],
+     "view_h": 0.265
+    },
+    {
+     "id": "picnic_table_1",
+     "center": [
+      -17.0,
+      0.4,
+      30.0
+     ],
+     "size": [
+      1.8,
+      0.8,
+      1.6
+     ],
+     "view_h": 0.8
+    },
+    {
+     "id": "city_kiosk_454",
+     "center": [
+      -40.0,
+      0.6,
+      12.7
+     ],
+     "size": [
+      2.5,
+      1.2,
+      1.6
+     ]
+    },
+    {
+     "id": "banner_sign_1",
+     "center": [
+      -32.0,
+      1.6,
+      13.2
+     ],
+     "size": [
+      4.504,
+      3.2,
+      0.12
+     ],
+     "view_h": 3.2
+    },
+    {
+     "id": "tree_round_1",
+     "center": [
+      -56.0,
+      1.1,
+      13.0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -56.0,
+      0.6,
+      33.0
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_round_1",
+     "center": [
+      -22.0,
+      1.1,
+      13.0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "id": "tree_round_1",
+     "center": [
+      -12.0,
+      1.1,
+      33.0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "id": "tree_round_1",
+     "center": [
+      -44.0,
+      1.1,
+      15.0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "id": "tree_round_1",
+     "center": [
+      -36.0,
+      1.1,
+      33.0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -26.0,
+      0.6,
+      33.0
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_pine_1",
+     "center": [
+      -12.0,
+      0.6,
+      17.0
+     ],
+     "size": [
+      0.4,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "id": "tree_autumn_1",
+     "center": [
+      -55.953,
+      2.275,
+      22.998
+     ],
+     "size": [
+      3.151,
+      4.55,
+      2.668
+     ],
+     "view_h": 4.55
+    },
+    {
+     "id": "flower_bed_1",
+     "center": [
+      -20.0,
+      0.286,
+      25.0
+     ],
+     "size": [
+      2.4,
+      0.571,
+      0.8
+     ],
+     "view_h": 0.3
+    },
+    {
+     "id": "flower_bed_1",
+     "center": [
+      -44.0,
+      0.286,
+      20.0
+     ],
+     "size": [
+      2.4,
+      0.571,
+      0.8
+     ],
+     "view_h": 0.3
+    },
+    {
+     "id": "basketball_hoop_1",
+     "center": [
+      -12.475,
+      1.825,
+      22.0
+     ],
+     "size": [
+      0.81,
+      3.65,
+      1.4
+     ],
+     "view_h": 3.65
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -38.0,
+      1.88,
+      16.0
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "lamp_lantern_1",
+     "center": [
+      -26.0,
+      1.88,
+      16.0
+     ],
+     "size": [
+      0.45,
+      3.76,
+      0.45
+     ],
+     "view_h": 3.675
+    },
+    {
+     "id": "trash_can_1",
+     "center": [
+      -29.5,
+      0.48,
+      28.6
+     ],
+     "size": [
+      0.62,
+      0.96,
+      0.62
+     ],
+     "view_h": 0.9
+    },
+    {
+     "id": "hospital_building_1",
+     "center": [
+      16.0,
+      4.65,
+      15.625
+     ],
+     "size": [
+      16.3,
+      9.3,
+      13.05
+     ],
+     "view_h": 9.0,
+     "poles": [
+      [
+       8.683,
+       11.95,
+       0.975,
+       2.325,
+       0.04
+      ],
+      [
+       9.333,
+       11.95,
+       0.975,
+       2.325,
+       0.04
+      ],
+      [
+       9.983,
+       11.95,
+       0.975,
+       2.325,
+       0.04
+      ],
+      [
+       11.35,
+       11.95,
+       0.975,
+       2.325,
+       0.04
+      ],
+      [
+       12.0,
+       11.95,
+       0.975,
+       2.325,
+       0.04
+      ],
+      [
+       12.65,
+       11.95,
+       0.975,
+       2.325,
+       0.04
+      ]
+     ]
+    },
+    {
+     "id": "city_fire_station_472",
+     "center": [
+      34.0,
+      4.0,
+      15.5
+     ],
+     "size": [
+      16.0,
+      8.0,
+      12.0
+     ]
+    },
+    {
+     "id": "fuel_pump_1",
+     "center": [
+      48.0,
+      1.038,
+      15.5
+     ],
+     "size": [
+      0.8,
+      2.075,
+      1.4
+     ],
+     "view_h": 2.075
+    },
+    {
+     "id": "fuel_pump_1",
+     "center": [
+      54.0,
+      1.038,
+      15.5
+     ],
+     "size": [
+      0.8,
+      2.075,
+      1.4
+     ],
+     "view_h": 2.075
+    },
+    {
+     "id": "city_tower_476",
+     "center": [
+      51.0,
+      1.6,
+      25.5
+     ],
+     "size": [
+      10.0,
+      3.2,
+      6.0
+     ]
+    },
+    {
+     "id": "price_sign_1",
+     "center": [
+      57.5,
+      2.6,
+      10.483
+     ],
+     "size": [
+      1.6,
+      5.2,
+      0.285
+     ],
+     "view_h": 5.2
+    },
+    {
+     "id": "city_tower_478",
+     "center": [
+      16.0,
+      12.8,
+      30.0
+     ],
+     "size": [
+      14.0,
+      25.6,
+      10.0
+     ]
+    },
+    {
+     "id": "city_tower_479",
+     "center": [
+      34.0,
+      9.6,
+      30.0
+     ],
+     "size": [
+      14.0,
+      19.2,
+      10.0
+     ]
+    },
+    {
+     "id": "city_lamp_480",
+     "center": [
+      -56.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_481",
+     "center": [
+      -56.0,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_482",
+     "center": [
+      -42.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_483",
+     "center": [
+      -37.5,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_484",
+     "center": [
+      -28.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_485",
+     "center": [
+      -28.0,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_486",
+     "center": [
+      -14.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_487",
+     "center": [
+      -14.0,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_488",
+     "center": [
+      16.5,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_489",
+     "center": [
+      13.5,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_490",
+     "center": [
+      17.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_491",
+     "center": [
+      18.5,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_492",
+     "center": [
+      29.5,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_493",
+     "center": [
+      28.0,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_494",
+     "center": [
+      42.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_495",
+     "center": [
+      42.0,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_496",
+     "center": [
+      56.0,
+      1.5,
+      -5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_lamp_497",
+     "center": [
+      56.0,
+      1.5,
+      5.7
+     ],
+     "size": [
+      0.3,
+      3.0,
+      0.3
+     ]
+    },
+    {
+     "id": "city_tree_planter_498",
+     "center": [
+      -35.0,
+      0.9,
+      -7.7
+     ],
+     "size": [
+      1.4,
+      1.8,
+      1.4
+     ]
+    },
+    {
+     "id": "city_tree_planter_499",
+     "center": [
+      -21.0,
+      0.9,
+      -7.7
+     ],
+     "size": [
+      1.4,
+      1.8,
+      1.4
+     ]
+    },
+    {
+     "id": "city_tree_planter_500",
+     "center": [
+      35.0,
+      0.9,
+      -7.7
+     ],
+     "size": [
+      1.4,
+      1.8,
+      1.4
+     ]
+    },
+    {
+     "id": "bus_stop_1",
+     "center": [
+      -20.0,
+      1.2,
+      7.8
+     ],
+     "size": [
+      3.0,
+      2.4,
+      0.6
+     ]
+    },
+    {
+     "id": "hydrant_1",
+     "center": [
+      -26.5,
+      0.35,
+      -6.2
+     ],
+     "size": [
+      0.35,
+      0.7,
+      0.35
+     ]
+    },
+    {
+     "id": "hydrant_1",
+     "center": [
+      30.5,
+      0.35,
+      6.2
+     ],
+     "size": [
+      0.35,
+      0.7,
+      0.35
+     ]
+    },
+    {
+     "id": "trash_can_1",
+     "center": [
+      -13.5,
+      0.48,
+      -7.9
+     ],
+     "size": [
+      0.62,
+      0.96,
+      0.62
+     ],
+     "view_h": 0.9
+    },
+    {
+     "id": "trash_can_1",
+     "center": [
+      20.5,
+      0.48,
+      7.9
+     ],
+     "size": [
+      0.62,
+      0.96,
+      0.62
+     ],
+     "view_h": 0.9
+    },
+    {
+     "id": "city_bike_rack_506",
+     "center": [
+      21.0,
+      0.45,
+      -7.6
+     ],
+     "size": [
+      2.2,
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "id": "mailbox_1",
+     "center": [
+      6.017,
+      0.67,
+      -8.0
+     ],
+     "size": [
+      0.335,
+      1.34,
+      0.5
+     ],
+     "view_h": 1.3
+    },
+    {
+     "id": "traffic_light_1",
+     "center": [
+      -5.4,
+      1.675,
+      -6.055
+     ],
+     "size": [
+      0.32,
+      3.35,
+      0.41
+     ],
+     "view_h": 3.35
+    },
+    {
+     "id": "traffic_light_1",
+     "center": [
+      5.4,
+      1.675,
+      6.055
+     ],
+     "size": [
+      0.32,
+      3.35,
+      0.41
+     ],
+     "view_h": 3.35
+    },
+    {
+     "id": "traffic_light_1",
+     "center": [
+      5.345,
+      1.675,
+      -6.0
+     ],
+     "size": [
+      0.41,
+      3.35,
+      0.32
+     ],
+     "view_h": 3.35
+    },
+    {
+     "id": "traffic_light_1",
+     "center": [
+      -5.345,
+      1.675,
+      6.0
+     ],
+     "size": [
+      0.41,
+      3.35,
+      0.32
+     ],
+     "view_h": 3.35
+    },
+    {
+     "id": "stop_sign_1",
+     "center": [
+      5.6,
+      1.26,
+      -10.47
+     ],
+     "size": [
+      0.64,
+      2.52,
+      0.13
+     ],
+     "view_h": 2.52
+    },
+    {
+     "id": "street_sign_1",
+     "center": [
+      -5.6,
+      1.4,
+      -9.0
+     ],
+     "size": [
+      1.3,
+      2.8,
+      0.08
+     ],
+     "view_h": 2.8
+    },
+    {
+     "id": "street_sign_1",
+     "center": [
+      5.6,
+      1.4,
+      9.0
+     ],
+     "size": [
+      1.3,
+      2.8,
+      0.08
+     ],
+     "view_h": 2.8
+    },
+    {
+     "id": "veh_police_car_1",
+     "center": [
+      -2.6,
+      1.057,
+      -16.01
+     ],
+     "size": [
+      2.11,
+      2.097,
+      4.48
+     ],
+     "view_h": 1.93,
+     "poles": [
+      [
+       -3.432,
+       -16.836,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       -3.432,
+       -14.724,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       -1.767,
+       -16.836,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       -1.767,
+       -14.724,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       -3.007,
+       -15.28,
+       0.425,
+       1.275,
+       0.24
+      ],
+      [
+       -2.193,
+       -15.28,
+       0.425,
+       1.275,
+       0.24
+      ]
+     ]
+    },
+    {
+     "id": "veh_taxi_1",
+     "center": [
+      2.6,
+      1.069,
+      -21.99
+     ],
+     "size": [
+      2.06,
+      2.122,
+      4.28
+     ],
+     "view_h": 1.93,
+     "poles": [
+      [
+       3.41,
+       -21.202,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       3.41,
+       -23.218,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       1.79,
+       -21.202,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       1.79,
+       -23.218,
+       0.87,
+       1.95,
+       0.035
+      ],
+      [
+       2.996,
+       -22.71,
+       0.425,
+       1.275,
+       0.24
+      ],
+      [
+       2.204,
+       -22.71,
+       0.425,
+       1.275,
+       0.24
+      ]
+     ]
+    },
+    {
+     "id": "veh_car_sedan_1",
+     "center": [
+      -2.6,
+      0.979,
+      -30.01
+     ],
+     "size": [
+      2.06,
+      1.942,
+      4.28
+     ],
+     "view_h": 1.93
+    },
+    {
+     "id": "veh_ambulance_1",
+     "center": [
+      2.6,
+      1.327,
+      16.0
+     ],
+     "size": [
+      2.38,
+      2.635,
+      5.2
+     ],
+     "view_h": 2.5,
+     "poles": [
+      [
+       1.53,
+       15.3,
+       1.6,
+       2.2,
+       0.3
+      ],
+      [
+       3.67,
+       15.3,
+       1.6,
+       2.2,
+       0.3
+      ]
+     ]
+    },
+    {
+     "id": "veh_car_sedan_1",
+     "center": [
+      -2.6,
+      0.979,
+      25.99
+     ],
+     "size": [
+      2.06,
+      1.942,
+      4.28
+     ],
+     "view_h": 1.93
+    }
+   ],
+   "paths": [
+    {
+     "id": "north_walk",
+     "points": [
+      [
+       -24.0,
+       0.0,
+       -7.0
+      ],
+      [
+       -22.0,
+       0.0,
+       -8.75
+      ],
+      [
+       13.5,
+       0.0,
+       -8.5
+      ],
+      [
+       13.5,
+       0.0,
+       -8.4
+      ]
+     ],
+     "connects": [
+      "sidewalk_north",
+      "pizza_door"
+     ]
+    },
+    {
+     "id": "cross_main",
+     "points": [
+      [
+       -11.0,
+       0.0,
+       -6.6
+      ],
+      [
+       11.0,
+       0.0,
+       6.6
+      ]
+     ],
+     "connects": [
+      "crosswalk_north",
+      "crosswalk_south"
+     ]
+    },
+    {
+     "id": "to_park",
+     "points": [
+      [
+       -20.0,
+       0.0,
+       7.6
+      ],
+      [
+       -20.0,
+       0.0,
+       7.0
+      ],
+      [
+       -22.25,
+       0.0,
+       7.25
+      ],
+      [
+       -27.25,
+       0.0,
+       16.75
+      ],
+      [
+       -28.5,
+       0.0,
+       24.5
+      ],
+      [
+       -32.0,
+       0.0,
+       26.0
+      ]
+     ],
+     "connects": [
+      "bus_stop",
+      "park_fountain"
+     ]
+    }
+   ],
+   "bounds": {
+    "min": [
+     -60.0,
+     0.0,
+     -36.0
+    ],
+    "max": [
+     60.0,
+     60.0,
+     36.0
+    ]
+   }
+  }
+ ]
+}

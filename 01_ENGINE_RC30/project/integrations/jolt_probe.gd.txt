@@ -1,0 +1,13 @@
+extends SceneTree
+func _initialize() -> void:
+	var classes: PackedStringArray = ClassDB.get_class_list()
+	var jolt: Array[String] = []
+	for c: String in classes:
+		if c.begins_with("Jolt"):
+			jolt.append(c)
+	print("JOLT_CLASSES=", jolt)
+	if jolt.is_empty():
+		quit(1)
+		return
+	print("JOLT_EXTENSION_LOAD_PASS")
+	quit(0)

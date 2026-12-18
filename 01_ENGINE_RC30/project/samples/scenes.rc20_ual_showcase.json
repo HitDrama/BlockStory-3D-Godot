@@ -1,0 +1,286 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "RC20 — Quaternius UAL clips on blocky rig",
+  "language": "vi",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "none"
+ },
+ "director": {
+  "camera_safety": true,
+  "quality_review": true,
+  "protect_action_time": true,
+  "master_audio": true
+ },
+ "cast": [
+  {
+   "cast_id": "dad",
+   "character": "chr_marco",
+   "display_name": "Bố Minh",
+   "voice": "voc_ari",
+   "appearance": {
+    "body_type": "muscular",
+    "height_scale": 1.1,
+    "shirt": "#314e70",
+    "shirt_style": "tshirt",
+    "hair_color": "#30221d",
+    "sleeves": "short",
+    "accessories": []
+   }
+  },
+  {
+   "cast_id": "grandma",
+   "character": "chr_elena",
+   "display_name": "Bà Mai",
+   "voice": "voc_mina",
+   "appearance": {
+    "body_type": "elder",
+    "height_scale": 0.85,
+    "shirt_style": "apron",
+    "shirt": "#82609d",
+    "hair_style": "bun",
+    "hair_color": "#dddddd",
+    "accessories": [
+     "glasses"
+    ]
+   }
+  },
+  {
+   "cast_id": "child",
+   "character": "chr_ari",
+   "display_name": "Nam",
+   "voice": "voc_ari",
+   "appearance": {
+    "body_type": "child",
+    "height_scale": 0.65,
+    "shirt": "#e3aa40"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "RC20: clip Quaternius UAL retarget",
+   "environment": "env_park_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_rc12_day",
+   "world": {
+    "items": [
+     {
+      "id": "world_route_table",
+      "piece": "world_table",
+      "position": [
+       12,
+       0,
+       10
+      ],
+      "color": "#aa8356"
+     }
+    ],
+    "stand_spots": [
+     {
+      "id": "world_route_start",
+      "position": [
+       9.0,
+       0,
+       10
+      ],
+      "facing_deg": 90
+     },
+     {
+      "id": "world_route_end",
+      "position": [
+       15.0,
+       0,
+       10
+      ],
+      "facing_deg": -90
+     },
+     {
+      "id": "world_child_spot",
+      "position": [
+       12,
+       0,
+       7.0
+      ],
+      "facing_deg": 0
+     }
+    ]
+   },
+   "placements": [
+    {
+     "cast_id": "dad",
+     "spot": "world_route_start",
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "child",
+     "spot": "world_child_spot",
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "props": [],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "dad",
+      "depth_of_field": false
+     },
+     "min_duration": 7,
+     "events": [
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "shot_time": 0.2
+       },
+       "until": {
+        "shot_time": 3.2
+       },
+       "loop": true
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_ual1_dance_loop",
+       "at": {
+        "shot_time": 3.3
+       },
+       "until": {
+        "shot_time": 6.8
+       },
+       "loop": true
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual1_idle_loop",
+       "at": {
+        "shot_time": 0.2
+       },
+       "until": {
+        "shot_time": 6.8
+       },
+       "loop": true
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_full",
+      "target": "child",
+      "depth_of_field": false
+     },
+     "min_duration": 6,
+     "events": [
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual2_yes",
+       "at": {
+        "shot_time": 0.3
+       }
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual1_interact",
+       "at": {
+        "shot_time": 2.2
+       }
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual2_idle_foldarms_loop",
+       "at": {
+        "shot_time": 3.6
+       },
+       "until": {
+        "shot_time": 5.8
+       },
+       "loop": true
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_ual2_idle_talkingphone_loop",
+       "at": {
+        "shot_time": 0.2
+       },
+       "until": {
+        "shot_time": 5.8
+       },
+       "loop": true
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_full",
+      "target": "dad",
+      "depth_of_field": false
+     },
+     "min_duration": 6,
+     "events": [
+      {
+       "type": "move",
+       "target": "dad",
+       "to": "world_route_end",
+       "gait": "act_walk",
+       "at": {
+        "shot_time": 0.3
+       }
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "shot_time": 0.6
+       },
+       "until": {
+        "shot_time": 4.5
+       },
+       "loop": true,
+       "layer": "upper"
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual2_overhandthrow",
+       "at": {
+        "shot_time": 0.5
+       }
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual1_punch_jab",
+       "at": {
+        "shot_time": 2.0
+       }
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_ual1_punch_cross",
+       "at": {
+        "shot_time": 2.8
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

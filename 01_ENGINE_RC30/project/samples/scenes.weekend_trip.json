@@ -1,0 +1,588 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "Weekend trip",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "audio": {
+  "auto_ambient": true,
+  "auto_foley": true,
+  "auto_sfx": true,
+  "music_duck_db": -10
+ },
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "GRANDSON",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "FRIEND",
+   "voice": "voc_mina"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_village_road_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "bgm": {
+    "id": "bgm_daily_life_01",
+    "volume": 0.8,
+    "fade_in": 2.0
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "road_west",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "hen",
+     "prop": "prp_chicken_01",
+     "spot": "road_west",
+     "offset": [
+      5.0,
+      0.7
+     ],
+     "facing_deg": 200
+    },
+    {
+     "prop_id": "duck1",
+     "prop": "prp_duck_01",
+     "spot": "road_east",
+     "offset": [
+      -5.0,
+      -8.5
+     ]
+    },
+    {
+     "prop_id": "duck2",
+     "prop": "prp_goose_01",
+     "spot": "road_east",
+     "offset": [
+      -3.0,
+      -10.0
+     ],
+     "facing_deg": 120
+    },
+    {
+     "prop_id": "buffalo",
+     "prop": "prp_buffalo_01",
+     "spot": "paddy_edge",
+     "offset": [
+      3.5,
+      0.6
+     ],
+     "facing_deg": 90
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "road_west"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "Saturday morning. Ari visits his grandma's village."
+      }
+     ],
+     "events": [
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.2
+       },
+       "prop_id": "buffalo",
+       "behavior": "eat",
+       "duration": 8.0
+      },
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.0
+       },
+       "prop_id": "duck1",
+       "behavior": "swim",
+       "duration": 9.0
+      },
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.0
+       },
+       "prop_id": "duck2",
+       "behavior": "swim",
+       "duration": 9.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_tracking",
+      "target": "ari"
+     },
+     "min_duration": 5.0,
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "ari",
+       "text": "Whoa! Sorry, little chicken!",
+       "emotion": "exp_surprised"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.1
+       },
+       "target": "ari",
+       "to": "road_east",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc002",
+   "environment": "env_forest_01",
+   "time_of_day": "noon",
+   "weather": "wth_clear",
+   "transition_in": {
+    "id": "trn_dissolve",
+    "duration": 0.8
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "log_side",
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "log_side",
+     "pose": "act_idle",
+     "expression": "exp_excited"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "deer",
+     "prop": "prp_deer_01",
+     "spot": "clearing",
+     "offset": [
+      3.5,
+      -1.6
+     ],
+     "facing_deg": 250
+    },
+    {
+     "prop_id": "sparrow1",
+     "prop": "prp_sparrow_01",
+     "spot": "clearing",
+     "offset": [
+      -1.4,
+      0.9
+     ]
+    },
+    {
+     "prop_id": "sparrow2",
+     "prop": "prp_sparrow_01",
+     "spot": "clearing",
+     "offset": [
+      -0.9,
+      1.4
+     ],
+     "facing_deg": 90
+    },
+    {
+     "prop_id": "butterfly",
+     "prop": "prp_butterfly_01",
+     "spot": "log_side",
+     "offset": [
+      -1.6,
+      1.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "mina",
+      "with": "ari"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "mina",
+       "text": "Shh... look! A deer!",
+       "emotion": "exp_excited"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.4
+       },
+       "target": "mina",
+       "action": "act_point"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.5
+       },
+       "vfx": "vfx_exclaim",
+       "target": "mina",
+       "duration": 1.5
+      },
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.0
+       },
+       "prop_id": "deer",
+       "behavior": "eat",
+       "duration": 6.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "clearing"
+     },
+     "min_duration": 6.0,
+     "lines": [
+      {
+       "line_id": "L0004",
+       "speaker": "ari",
+       "text": "Let's get closer... oh no, it ran away!",
+       "emotion": "exp_disappointed"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.2
+       },
+       "target": "ari",
+       "to": "clearing",
+       "gait": "act_walk"
+      },
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.6
+       },
+       "target": "mina",
+       "to": "clearing",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "environment": "env_intersection_01",
+   "time_of_day": "afternoon",
+   "weather": "wth_clear",
+   "background": {
+    "pedestrians": 3,
+    "traffic": 2,
+    "seed": 5
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.4
+   },
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.6,
+    "fade_in": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "corner_sw",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "corner_sw",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "pigeon1",
+     "prop": "prp_pigeon_01",
+     "spot": "corner_nw",
+     "offset": [
+      0.6,
+      1.8
+     ]
+    },
+    {
+     "prop_id": "pigeon2",
+     "prop": "prp_pigeon_01",
+     "spot": "corner_nw",
+     "offset": [
+      -0.5,
+      2.3
+     ],
+     "facing_deg": 60
+    },
+    {
+     "prop_id": "pigeon3",
+     "prop": "prp_pigeon_01",
+     "spot": "corner_nw",
+     "offset": [
+      0.2,
+      2.9
+     ],
+     "facing_deg": 200
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "corner_sw"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "mina",
+       "text": "Back in the city. Wait for the green light!",
+       "emotion": "exp_smile"
+      }
+     ],
+     "events": [
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.0
+       },
+       "prop_id": "pigeon1",
+       "behavior": "eat",
+       "duration": 9.0
+      },
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.5
+       },
+       "prop_id": "pigeon2",
+       "behavior": "eat",
+       "duration": 9.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc003_sh02",
+     "camera": {
+      "preset": "cam_follow",
+      "target": "ari"
+     },
+     "min_duration": 5.5,
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "ari",
+       "text": "Green! Let's go!",
+       "emotion": "exp_excited"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "ari",
+       "to": "corner_nw",
+       "path": "cross_west",
+       "gait": "act_walk"
+      },
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.7
+       },
+       "target": "mina",
+       "to": "corner_nw",
+       "path": "cross_west",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc004",
+   "environment": "env_snowfield_01",
+   "time_of_day": "afternoon",
+   "weather": "wth_snow",
+   "transition_in": {
+    "id": "trn_fade_white",
+    "duration": 1.0
+   },
+   "bgm": {
+    "id": "bgm_adventure_01",
+    "volume": 0.7,
+    "fade_in": 1.5
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "snow_path",
+     "pose": "act_idle",
+     "expression": "exp_excited"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "snowman_side",
+     "pose": "act_idle",
+     "expression": "exp_laughing"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "crow",
+     "prop": "prp_crow_01",
+     "spot": "snowman_side",
+     "offset": [
+      1.4,
+      -1.6
+     ],
+     "facing_deg": 200
+    },
+    {
+     "prop_id": "bunny",
+     "prop": "prp_rabbit_01",
+     "spot": "snow_path",
+     "offset": [
+      -3.0,
+      -2.0
+     ],
+     "facing_deg": 90
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "snow_path"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "And next weekend... the snowy mountains!"
+      }
+     ],
+     "events": [
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 0.0
+       },
+       "prop_id": "bunny",
+       "behavior": "sit",
+       "duration": 4.0
+      },
+      {
+       "type": "animal",
+       "at": {
+        "shot_time": 1.0
+       },
+       "prop_id": "crow",
+       "behavior": "look",
+       "duration": 2.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "mina",
+      "with": "ari"
+     },
+     "min_duration": 5.0,
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "mina",
+       "text": "Our snowman needs a hat!",
+       "emotion": "exp_laughing"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.2
+       },
+       "target": "ari",
+       "to": "snowman_side",
+       "gait": "act_run"
+      },
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "mina",
+       "action": "act_laugh"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

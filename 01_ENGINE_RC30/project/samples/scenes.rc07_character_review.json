@@ -1,0 +1,249 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC07 - Character Design Review",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "Ari",
+      "role": "Character review",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "Mina",
+      "role": "Character review",
+      "voice": "voc_mina"
+    },
+    {
+      "cast_id": "leo",
+      "character": "chr_leo",
+      "display_name": "Leo",
+      "role": "Character review",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "zoe",
+      "character": "chr_zoe",
+      "display_name": "Zoe",
+      "role": "Character review",
+      "voice": "voc_mina"
+    },
+    {
+      "cast_id": "marco",
+      "character": "chr_marco",
+      "display_name": "Marco",
+      "role": "Character review",
+      "voice": "voc_narrator_01"
+    },
+    {
+      "cast_id": "elena",
+      "character": "chr_elena",
+      "display_name": "Elena",
+      "role": "Character review",
+      "voice": "voc_mina"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Ari & Mina - Lớp học",
+      "environment": "env_classroom_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_day_soft",
+      "ambient": {
+        "id": "amb_classroom_01",
+        "volume": 0.25
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "front_center",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "mina"
+          }
+        },
+        {
+          "cast_id": "mina",
+          "spot": "desk_02",
+          "pose": "act_sit",
+          "expression": "exp_happy",
+          "facing": {
+            "cast_id": "ari"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "with": "mina",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Leo & Zoe - Phòng khách",
+      "environment": "env_living_room_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_indoor_warm",
+      "ambient": {
+        "id": "amb_room_tone_01",
+        "volume": 0.25
+      },
+      "placements": [
+        {
+          "cast_id": "leo",
+          "spot": "room_center",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "zoe"
+          }
+        },
+        {
+          "cast_id": "zoe",
+          "spot": "sofa",
+          "pose": "act_sit",
+          "expression": "exp_happy",
+          "facing": {
+            "cast_id": "leo"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "leo",
+            "with": "zoe",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "leo",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "zoe",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "scene_id": "sc003",
+      "title": "Marco & Elena - Công viên",
+      "environment": "env_park_01",
+      "time_of_day": "evening",
+      "lighting": "lgt_cinema_park",
+      "ambient": {
+        "id": "amb_birds_01",
+        "volume": 0.25
+      },
+      "placements": [
+        {
+          "cast_id": "marco",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "elena"
+          }
+        },
+        {
+          "cast_id": "elena",
+          "spot": "pond_bench",
+          "pose": "act_sit",
+          "expression": "exp_happy",
+          "facing": {
+            "cast_id": "marco"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc003_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "marco",
+            "with": "elena",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc003_sh02",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "marco",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc003_sh03",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "elena",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": []
+        }
+      ]
+    }
+  ]
+}

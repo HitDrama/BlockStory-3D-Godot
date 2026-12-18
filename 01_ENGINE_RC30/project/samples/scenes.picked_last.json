@@ -1,0 +1,958 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "I Was ALWAYS Picked Last... Until the New Coach Picked ME",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 2,
+  "voice_speed": 1.2
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 1.9,
+  "hero": "max"
+ },
+ "narrator": {
+  "voice": "voc_hero_fast_01",
+  "display_name": "Max"
+ },
+ "cast": [
+  {
+   "cast_id": "max",
+   "character": "chr_ari",
+   "display_name": "MAX",
+   "role": "ME",
+   "voice": "voc_hero_fast_01",
+   "appearance": {
+    "shirt": "#1e88e5"
+   }
+  },
+  {
+   "cast_id": "marco",
+   "character": "chr_marco",
+   "display_name": "MARCO",
+   "role": "ALWAYS THE CAPTAIN",
+   "voice": "voc_boy_02",
+   "appearance": {
+    "shirt": "#d32f2f"
+   }
+  },
+  {
+   "cast_id": "leo",
+   "character": "chr_leo",
+   "display_name": "LEO",
+   "role": "MARCO'S BEST FRIEND",
+   "voice": "voc_ari",
+   "appearance": {
+    "shirt": "#f9a825"
+   }
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "MY ONLY FRIEND",
+   "voice": "voc_mina",
+   "appearance": {
+    "shirt": "#8e24aa"
+   }
+  },
+  {
+   "cast_id": "coach",
+   "character": "chr_elena",
+   "display_name": "COACH RIVERA",
+   "role": "THE NEW GYM TEACHER",
+   "voice": "voc_woman_01",
+   "appearance": {
+    "shirt": "#263238"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "Picked last",
+   "environment": "env_sports_hall_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.35
+   },
+   "bgm": {
+    "id": "bgm_light_comedy_01",
+    "volume": 0.28,
+    "fade_in": 0.6
+   },
+   "transition_in": {
+    "id": "trn_fade_black",
+    "duration": 0.4
+   },
+   "placements": [
+    {
+     "cast_id": "marco",
+     "spot": "center_court",
+     "facing": {
+      "spot": "sideline"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smug"
+    },
+    {
+     "cast_id": "leo",
+     "spot": "center_court",
+     "facing": {
+      "spot": "sideline"
+     },
+     "pose": "act_idle",
+     "expression": "exp_grin"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "sideline",
+     "facing": {
+      "spot": "center_court"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "max",
+     "spot": "sideline",
+     "facing": {
+      "spot": "center_court"
+     },
+     "pose": "act_idle",
+     "expression": "exp_sad"
+    },
+    {
+     "cast_id": "coach",
+     "spot": "door",
+     "facing": {
+      "spot": "center_court"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "ball",
+     "prop": "prp_basketball_01",
+     "spot": "center_court",
+     "offset": [
+      1.6,
+      1.4
+     ],
+     "facing_deg": 0
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "max",
+      "move": "push_in"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "Every single year, in every single gym class, I get picked last."
+      },
+      {
+       "line_id": "L0002",
+       "speaker": "narrator",
+       "text": "Not second to last. LAST."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "LINCOLN MIDDLE SCHOOL",
+       "subtext": "GYM CLASS",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.6
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_school_bell_01",
+       "at": {
+        "shot_time": 0.0
+       },
+       "volume": 0.4
+      },
+      {
+       "type": "expression",
+       "target": "max",
+       "expression": "exp_sad",
+       "at": {
+        "shot_time": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "marco"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "narrator",
+       "text": "This is Marco. He's always the captain. Nobody knows why."
+      },
+      {
+       "line_id": "L0004",
+       "speaker": "marco",
+       "text": "Leo! You're with me. Obviously.",
+       "emotion": "exp_smug"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "MARCO",
+       "subtext": "ALWAYS THE CAPTAIN",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.8
+      },
+      {
+       "type": "action",
+       "target": "marco",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "upper",
+       "loop": true,
+       "until": {
+        "line": "L0004",
+        "edge": "end",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_ual2_yes",
+       "at": {
+        "line": "L0004",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "leo",
+      "with": "marco"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "leo",
+       "text": "Mina! Get over here!",
+       "emotion": "exp_excited"
+      },
+      {
+       "line_id": "L0006",
+       "speaker": "narrator",
+       "text": "And just like that, everyone got picked. Everyone except me."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_wave",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "arm_r"
+      },
+      {
+       "type": "expression",
+       "target": "mina",
+       "expression": "exp_happy",
+       "at": {
+        "line": "L0005",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "max"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "I stood there. Alone. Again."
+      },
+      {
+       "line_id": "L0008",
+       "speaker": "max",
+       "text": "It's fine. I'm used to it.",
+       "emotion": "exp_sad"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_sweat",
+       "target": "max",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "action",
+       "target": "max",
+       "action": "act_disappointed",
+       "at": {
+        "line": "L0008",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh05",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "marco"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0009",
+       "speaker": "marco",
+       "text": "Ugh. Fine. We'll take Max. I guess.",
+       "emotion": "exp_eye_roll"
+      },
+      {
+       "line_id": "L0010",
+       "speaker": "narrator",
+       "text": "Leo laughed so hard he almost fell over."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "marco",
+       "action": "act_shrug",
+       "at": {
+        "line": "L0009",
+        "word": 2
+       }
+      },
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_laugh",
+       "at": {
+        "line": "L0010",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "additive",
+       "loop": true,
+       "until": {
+        "line": "L0010",
+        "edge": "end",
+        "offset": 0.3
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_comedy_hit_01",
+       "at": {
+        "line": "L0010",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh06",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "coach"
+     },
+     "min_duration": 2.5,
+     "lines": [
+      {
+       "line_id": "L0011",
+       "speaker": "narrator",
+       "text": "But then the gym door slammed open."
+      },
+      {
+       "line_id": "L0012",
+       "speaker": "coach",
+       "text": "Stop right there. Nobody is playing yet.",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_open_01",
+       "at": {
+        "shot_time": 0.0
+       },
+       "volume": 0.9
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "COACH RIVERA",
+       "subtext": "THE NEW GYM TEACHER",
+       "at": {
+        "line": "L0012",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "move",
+       "target": "coach",
+       "to": "center_court",
+       "path": "door_to_court",
+       "gait": "act_walk_fast",
+       "at": {
+        "shot_time": 0.1
+       }
+      },
+      {
+       "type": "expression",
+       "target": "marco",
+       "expression": "exp_surprised",
+       "at": {
+        "shot_time": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh07",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "coach"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0013",
+       "speaker": "coach",
+       "text": "From today, I pick the captains.",
+       "emotion": "exp_smile"
+      },
+      {
+       "line_id": "L0014",
+       "speaker": "coach",
+       "text": "And my first captain is... Max.",
+       "emotion": "exp_smug"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "coach",
+       "action": "act_point",
+       "at": {
+        "line": "L0014",
+        "word": 6
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0014",
+        "word": 6
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "action",
+       "target": "coach",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "line": "L0013",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "upper",
+       "loop": true,
+       "until": {
+        "line": "L0013",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh08",
+     "camera": {
+      "preset": "cam_reaction",
+      "target": "marco"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0015",
+       "speaker": "marco",
+       "text": "WHAT? Him? He can't even catch a ball!",
+       "emotion": "exp_shocked"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "marco",
+       "action": "act_startled",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "camera_shake",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "intensity": 0.5,
+       "duration": 0.4
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh09",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "max"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0016",
+       "speaker": "narrator",
+       "text": "But here's the thing nobody knew."
+      },
+      {
+       "line_id": "L0017",
+       "speaker": "narrator",
+       "text": "When you get picked last for six years, everyone throws the ball at you."
+      },
+      {
+       "line_id": "L0018",
+       "speaker": "narrator",
+       "text": "So I learned to catch everything."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "SECRET SKILL",
+       "subtext": "Catches EVERYTHING",
+       "at": {
+        "line": "L0018",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 2.4
+      },
+      {
+       "type": "expression",
+       "target": "max",
+       "expression": "exp_determined",
+       "at": {
+        "line": "L0018",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_reveal_01",
+       "at": {
+        "line": "L0018",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh10",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "marco",
+      "with": "max"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0019",
+       "speaker": "narrator",
+       "text": "Marco threw the first ball. Hard. Right at my face."
+      },
+      {
+       "line_id": "L0020",
+       "speaker": "narrator",
+       "text": "I caught it. With one hand."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "marco",
+       "action": "act_ual2_overhandthrow",
+       "at": {
+        "line": "L0019",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_ball_kick_01",
+       "at": {
+        "line": "L0019",
+        "word": 5
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "action",
+       "target": "max",
+       "action": "act_shield",
+       "at": {
+        "line": "L0020",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_impact_01",
+       "at": {
+        "line": "L0020",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "expression",
+       "target": "marco",
+       "expression": "exp_speechless",
+       "at": {
+        "line": "L0020",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh11",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mina"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0021",
+       "speaker": "mina",
+       "text": "Max! That was AMAZING!",
+       "emotion": "exp_very_happy"
+      },
+      {
+       "line_id": "L0022",
+       "speaker": "narrator",
+       "text": "We won ten to zero. Marco didn't say a single word."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mina",
+       "action": "act_cheer",
+       "at": {
+        "line": "L0021",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_success_01",
+       "at": {
+        "line": "L0022",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "action",
+       "target": "max",
+       "action": "act_celebrate",
+       "at": {
+        "line": "L0022",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc002",
+   "title": "The offer",
+   "environment": "env_school_hallway_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.35
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "coach",
+     "spot": "hall_center",
+     "facing": {
+      "spot": "locker_front"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "max",
+     "spot": "locker_front",
+     "facing": {
+      "spot": "hall_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    },
+    {
+     "cast_id": "marco",
+     "spot": "hall_east",
+     "facing": {
+      "spot": "locker_front"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smug"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "coach",
+      "with": "max"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0023",
+       "speaker": "narrator",
+       "text": "After class, Coach Rivera stopped me in the hallway."
+      },
+      {
+       "line_id": "L0024",
+       "speaker": "coach",
+       "text": "Max. I didn't pick you by accident.",
+       "emotion": "exp_neutral"
+      },
+      {
+       "line_id": "L0025",
+       "speaker": "coach",
+       "text": "I've watched you catch for weeks. The city team needs a goalkeeper.",
+       "emotion": "exp_smile"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "THE HALLWAY",
+       "subtext": "AFTER CLASS",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "action",
+       "target": "coach",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "line": "L0025",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "upper",
+       "loop": true,
+       "until": {
+        "line": "L0025",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "max"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0026",
+       "speaker": "max",
+       "text": "A goalkeeper? Me?",
+       "emotion": "exp_shocked"
+      },
+      {
+       "line_id": "L0027",
+       "speaker": "narrator",
+       "text": "The tryout was tomorrow. And guess who else was trying out."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "max",
+       "action": "act_hand_forehead",
+       "at": {
+        "line": "L0026",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh03",
+     "camera": {
+      "preset": "cam_low_angle",
+      "target": "marco"
+     },
+     "min_duration": 2.6,
+     "hold_after": 0.6,
+     "lines": [
+      {
+       "line_id": "L0028",
+       "speaker": "marco",
+       "text": "See you tomorrow, goalkeeper.",
+       "emotion": "exp_smug"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "marco",
+       "action": "act_cross_arms",
+       "at": {
+        "line": "L0028",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0028",
+        "edge": "end",
+        "offset": 0.0
+       },
+       "volume": 0.9
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "TO BE CONTINUED",
+       "subtext": "Part 2: The Tryout",
+       "at": {
+        "line": "L0028",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "duration": 2.6
+      },
+      {
+       "type": "bgm_change",
+       "at": {
+        "line": "L0028",
+        "edge": "end",
+        "offset": -0.4
+       },
+       "bgm": {
+        "id": "bgm_tension_01",
+        "volume": 0.4,
+        "fade_in": 0.4
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

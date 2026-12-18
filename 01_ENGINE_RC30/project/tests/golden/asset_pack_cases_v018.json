@@ -1,0 +1,49 @@
+[
+ {
+  "pack": "bad_generator",
+  "codes": [
+   "A016"
+  ],
+  "n_errors": 1
+ },
+ {
+  "pack": "bad_glb",
+  "codes": [
+   "A008"
+  ],
+  "n_errors": 1
+ },
+ {
+  "pack": "bad_license",
+  "codes": [
+   "A006"
+  ],
+  "n_errors": 1
+ },
+ {
+  "pack": "bad_rig",
+  "codes": [
+   "A013"
+  ],
+  "n_errors": 1
+ },
+ {
+  "pack": "bad_script",
+  "codes": [
+   "A004"
+  ],
+  "n_errors": 1
+ },
+ {
+  "pack": "bad_uri",
+  "codes": [
+   "A010"
+  ],
+  "n_errors": 1
+ },
+ {
+  "pack": "demo_robot",
+  "codes": [],
+  "n_errors": 0
+ }
+]

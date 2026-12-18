@@ -1,0 +1,523 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "Một chai nước tiết kiệm - Cinema Test RC05",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "line"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "Ari",
+      "role": "Bạn nam",
+      "voice": "voc_ari",
+      "appearance": {
+        "shirt": "#F07C4A"
+      }
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "Mina",
+      "role": "Bạn nữ",
+      "voice": "voc_mina",
+      "appearance": {
+        "shirt": "#DF547B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Trong siêu thị",
+      "environment": "env_supermarket_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_cinema_market",
+      "ambient": {
+        "id": "amb_crowd_01",
+        "volume": 0.22
+      },
+      "bgm": {
+        "id": "bgm_light_comedy_01",
+        "volume": 0.22,
+        "fade_in": 0.5
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "shelf_02",
+          "pose": "act_idle",
+          "facing": {
+            "cast_id": "mina"
+          }
+        },
+        {
+          "cast_id": "mina",
+          "spot": "aisle_1",
+          "pose": "act_idle",
+          "facing": {
+            "cast_id": "ari"
+          }
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "basket",
+          "prop": "prp_shopping_basket_01",
+          "held_by": "ari",
+          "hand": "left"
+        },
+        {
+          "prop_id": "water",
+          "prop": "prp_water_bottle_01",
+          "slot": "shelf_02_item"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "depth_of_field": false,
+            "with": "mina"
+          },
+          "lines": [
+            {
+              "line_id": "L0001",
+              "speaker": "ari",
+              "text": "Mina, hôm nay tớ quyết tâm tiết kiệm. Chỉ mua một chai nước thôi.",
+              "emotion": "exp_determined"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [],
+          "min_duration": 4.5
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0002",
+              "speaker": "mina",
+              "text": "Tốt đấy! Nhưng sao cậu lại mang theo một cái giỏ to thế?",
+              "emotion": "exp_curious"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0002",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_point",
+              "loop": false
+            }
+          ],
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0003",
+              "speaker": "ari",
+              "text": "Để phòng trường hợp có món gì đó giảm giá bất ngờ.",
+              "emotion": "exp_smug"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [],
+          "min_duration": 3.8
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0004",
+              "speaker": "mina",
+              "text": "Đó không phải tiết kiệm. Đó là chuẩn bị để tiêu tiền!",
+              "emotion": "exp_annoyed"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0004",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_shake_head",
+              "loop": false
+            }
+          ],
+          "min_duration": 4.2
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": {
+            "preset": "cam_object_close",
+            "target": "water",
+            "depth_of_field": false
+          },
+          "lines": [],
+          "min_duration": 1.6,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh06",
+          "camera": {
+            "preset": "cam_full",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0005",
+              "speaker": "ari",
+              "text": "Nhìn này, mua một chai nước thôi. Tớ rất có kỷ luật!",
+              "emotion": "exp_proud"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "prop_attach",
+              "at": {
+                "shot_time": 0.1
+              },
+              "target": "ari",
+              "prop_id": "water",
+              "hand": "right"
+            },
+            {
+              "type": "prop_detach",
+              "at": {
+                "shot_time": 2.5
+              },
+              "target": "ari",
+              "prop_id": "water",
+              "to": "basket"
+            }
+          ],
+          "min_duration": 5.0
+        },
+        {
+          "shot_id": "sc001_sh07",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0006",
+              "speaker": "mina",
+              "text": "Được rồi. Đi thanh toán trước khi cậu đổi ý.",
+              "emotion": "exp_happy"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0006",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_nod",
+              "loop": false
+            }
+          ],
+          "min_duration": 3.5
+        },
+        {
+          "shot_id": "sc001_sh08",
+          "camera": {
+            "preset": "cam_tracking",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 6.5,
+          "lines": [],
+          "events": [
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 0.0
+              },
+              "target": "ari",
+              "to": "checkout_01",
+              "gait": "act_walk_fast"
+            },
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 0.6
+              },
+              "target": "mina",
+              "to": "store_front",
+              "gait": "act_walk_fast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Sau khi mua hàng",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_cinema_park",
+      "weather": "wth_clear",
+      "ambient": {
+        "id": "amb_birds_01",
+        "volume": 0.26
+      },
+      "bgm": {
+        "id": "bgm_light_comedy_01",
+        "volume": 0.22
+      },
+      "background": {
+        "birds": 5,
+        "pedestrians": 0,
+        "seed": 12
+      },
+      "transition_in": {
+        "id": "trn_dissolve",
+        "duration": 0.45
+      },
+      "continuity": "reset",
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "pond_bench",
+          "pose": "act_sit",
+          "expression": "exp_happy"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "pond_bench",
+          "pose": "act_sit",
+          "expression": "exp_curious"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "water",
+          "prop": "prp_water_bottle_01",
+          "held_by": "ari",
+          "hand": "right"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_establishing",
+            "camera_point": "establishing_high",
+            "move": "static",
+            "depth_of_field": false
+          },
+          "lines": [],
+          "min_duration": 2.0,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "depth_of_field": false,
+            "with": "mina"
+          },
+          "lines": [
+            {
+              "line_id": "L0007",
+              "speaker": "ari",
+              "text": "Cuối cùng cũng được nghỉ. Hôm nay tớ chỉ mua đúng một chai nước.",
+              "emotion": "exp_happy"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0007",
+                "edge": "start"
+              },
+              "target": "ari",
+              "action": "act_drink",
+              "loop": false
+            }
+          ],
+          "min_duration": 4.5
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0008",
+              "speaker": "mina",
+              "text": "Thế tiền ăn trưa của cậu đâu rồi?",
+              "emotion": "exp_curious"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0008",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_nod",
+              "loop": false
+            }
+          ],
+          "min_duration": 3.5
+        },
+        {
+          "shot_id": "sc002_sh04",
+          "camera": {
+            "preset": "cam_dolly_in",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0009",
+              "speaker": "ari",
+              "text": "Tớ dùng hết để mua cái giỏ đựng đồ lúc nãy rồi.",
+              "emotion": "exp_embarrassed"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [],
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc002_sh05",
+          "camera": {
+            "preset": "cam_reaction",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0010",
+              "speaker": "mina",
+              "text": "Khoan! Cậu mua cả cái giỏ chỉ để đựng một chai nước á?",
+              "emotion": "exp_shocked"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0010",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_facepalm",
+              "loop": false
+            },
+            {
+              "type": "sfx",
+              "at": {
+                "line": "L0010",
+                "edge": "start"
+              },
+              "sound": "sfx_comedy_hit_01",
+              "volume": 0.28
+            }
+          ],
+          "min_duration": 4.5
+        },
+        {
+          "shot_id": "sc002_sh06",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0011",
+              "speaker": "ari",
+              "text": "Ừ. Nhưng cái giỏ được giảm giá tận năm mươi phần trăm!",
+              "emotion": "exp_proud"
+            }
+          ],
+          "hold_after": 0.45,
+          "events": [],
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc002_sh07",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "mina",
+            "depth_of_field": false,
+            "with": "ari"
+          },
+          "lines": [
+            {
+              "line_id": "L0012",
+              "speaker": "mina",
+              "text": "Tuyệt vời. Lần sau tớ sẽ giữ ví của cậu!",
+              "emotion": "exp_laughing"
+            }
+          ],
+          "hold_after": 1.1,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0012",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_giggle",
+              "loop": false
+            }
+          ],
+          "min_duration": 4.0
+        }
+      ]
+    }
+  ]
+}

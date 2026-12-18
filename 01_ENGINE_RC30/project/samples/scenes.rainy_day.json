@@ -1,0 +1,399 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "Rainy day",
+    "language": "en",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "word"
+  },
+  "narrator": {
+    "voice": "voc_narrator_01",
+    "display_name": "Narrator"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "ARI",
+      "role": "OPTIMIST",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "MINA",
+      "role": "SKEPTIC",
+      "voice": "voc_mina"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "weather": "wth_clear",
+      "background": {
+        "pedestrians": 3,
+        "birds": 8,
+        "seed": 7
+      },
+      "transition_in": {
+        "id": "trn_fade_black",
+        "duration": 0.6
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "pond_bench",
+          "pose": "act_sit"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "pond_bench",
+          "pose": "act_sit",
+          "expression": "exp_happy"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_wide",
+            "camera_point": "establishing_high",
+            "move": "push_in"
+          },
+          "min_duration": 3.5,
+          "lines": [
+            {
+              "line_id": "L0001",
+              "speaker": "narrator",
+              "text": "A quiet sunny morning in the park."
+            }
+          ],
+          "events": [
+            {
+              "type": "overlay",
+              "at": {
+                "shot_time": 0.3
+              },
+              "overlay": "ovl_location_tag",
+              "text": "MAPLE PARK",
+              "subtext": "8:30 AM",
+              "duration": 2.5
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "with": "mina"
+          },
+          "lines": [
+            {
+              "line_id": "L0002",
+              "speaker": "ari",
+              "text": "Those clouds look dark. It might rain.",
+              "emotion": "exp_worried"
+            },
+            {
+              "line_id": "L0003",
+              "speaker": "mina",
+              "text": "Rain? No way. Look at the sun!",
+              "emotion": "exp_smug"
+            }
+          ],
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0003",
+                "word": 4
+              },
+              "target": "mina",
+              "action": "act_point"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "environment": "env_street_01",
+      "time_of_day": "afternoon",
+      "weather": "wth_storm",
+      "lighting": "lgt_storm_dark",
+      "background": {
+        "pedestrians": 0,
+        "traffic": 1,
+        "birds": 0,
+        "seed": 3
+      },
+      "transition_in": {
+        "id": "trn_fade_black",
+        "duration": 0.4
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "sidewalk_b",
+          "pose": "act_idle",
+          "facing": {
+            "spot": "bus_stop_bench"
+          },
+          "expression": "exp_scared"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "shop_post_office_door",
+          "pose": "act_idle",
+          "expression": "exp_shocked"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_wide",
+            "camera_point": "street_establishing"
+          },
+          "min_duration": 8.2,
+          "lines": [
+            {
+              "line_id": "L0004",
+              "speaker": "narrator",
+              "text": "Ten minutes later, a storm!"
+            }
+          ],
+          "events": [
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 1.4
+              },
+              "target": "ari",
+              "to": "bus_stop_bench",
+              "gait": "act_run"
+            },
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 0.4
+              },
+              "target": "mina",
+              "to": "bus_stop_bench",
+              "gait": "act_run"
+            },
+            {
+              "type": "sit",
+              "at": {
+                "shot_time": 7.6
+              },
+              "target": "ari",
+              "spot": "bus_stop_bench"
+            },
+            {
+              "type": "sit",
+              "at": {
+                "shot_time": 6.8
+              },
+              "target": "mina",
+              "spot": "bus_stop_bench"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "mina",
+            "with": "ari"
+          },
+          "lines": [
+            {
+              "line_id": "L0005",
+              "speaker": "mina",
+              "text": "Okay. Maybe you were right.",
+              "emotion": "exp_embarrassed"
+            },
+            {
+              "line_id": "L0006",
+              "speaker": "ari",
+              "text": "Next time, we bring an umbrella!",
+              "emotion": "exp_happy"
+            }
+          ],
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0005",
+                "edge": "start"
+              },
+              "target": "mina",
+              "action": "act_shiver",
+              "loop": true,
+              "until": {
+                "line": "L0006",
+                "edge": "end"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "sc003",
+      "environment": "env_street_01",
+      "time_of_day": "night",
+      "weather": "wth_clear",
+      "background": {
+        "pedestrians": 2,
+        "traffic": 3,
+        "birds": 0,
+        "seed": 11
+      },
+      "transition_in": {
+        "id": "trn_fade_black",
+        "duration": 0.6
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "sidewalk_a",
+          "pose": "act_idle",
+          "facing": {
+            "spot": "sidewalk_b"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc003_sh01",
+          "camera": {
+            "preset": "cam_wide",
+            "camera_point": "street_low"
+          },
+          "min_duration": 4.0,
+          "lines": [
+            {
+              "line_id": "L0007",
+              "speaker": "narrator",
+              "text": "That night the rain was gone, and the street lights came on."
+            }
+          ],
+          "events": [
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 0.5
+              },
+              "target": "ari",
+              "to": "sidewalk_b",
+              "gait": "act_walk_slow"
+            },
+            {
+              "type": "light_change",
+              "at": {
+                "shot_time": 0.5
+              },
+              "lighting": "lgt_night_street",
+              "fade": 2.5
+            }
+          ]
+        },
+        {
+          "shot_id": "sc003_sh02",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari"
+          },
+          "lines": [
+            {
+              "line_id": "L0008",
+              "speaker": "ari",
+              "text": "What a day. I love this city at night.",
+              "emotion": "exp_relieved"
+            }
+          ]
+        }
+      ],
+      "lighting": "lgt_evening_warm"
+    },
+    {
+      "scene_id": "sc004",
+      "environment": "env_riverside_01",
+      "time_of_day": "sunset",
+      "weather": "wth_cloudy",
+      "background": {
+        "birds": 10,
+        "seed": 21
+      },
+      "transition_in": {
+        "id": "trn_fade_black",
+        "duration": 0.6
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "river_bench",
+          "pose": "act_sit",
+          "expression": "exp_happy"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "river_bench",
+          "pose": "act_sit",
+          "expression": "exp_happy"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc004_sh01",
+          "camera": {
+            "preset": "cam_wide",
+            "camera_point": "establishing_high"
+          },
+          "min_duration": 3.5,
+          "lines": [
+            {
+              "line_id": "L0009",
+              "speaker": "narrator",
+              "text": "The next evening, the sky was perfect."
+            }
+          ]
+        },
+        {
+          "shot_id": "sc004_sh02",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "mina",
+            "with": "ari"
+          },
+          "lines": [
+            {
+              "line_id": "L0010",
+              "speaker": "mina",
+              "text": "See? No rain today.",
+              "emotion": "exp_smug"
+            }
+          ],
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "line": "L0010",
+                "edge": "end"
+              },
+              "target": "ari",
+              "action": "act_laugh"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

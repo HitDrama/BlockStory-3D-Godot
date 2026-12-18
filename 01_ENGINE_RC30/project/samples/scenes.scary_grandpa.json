@@ -1,0 +1,937 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "Everyone Is Scared of My Grandpa... Until I Followed Him at Midnight",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 2,
+  "voice_speed": 1.2
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 1.8,
+  "hero": "tim",
+  "auto_acting": true
+ },
+ "narrator": {
+  "voice": "voc_hero_fast_01",
+  "display_name": "Tim"
+ },
+ "cast": [
+  {
+   "cast_id": "tim",
+   "character": "chr_tim",
+   "display_name": "TIM",
+   "role": "ME",
+   "voice": "voc_hero_fast_01"
+  },
+  {
+   "cast_id": "joe",
+   "character": "chr_grandpa_joe",
+   "display_name": "GRANDPA JOE",
+   "role": "THE SCARIEST MAN IN TOWN",
+   "voice": "voc_man_01"
+  },
+  {
+   "cast_id": "ben",
+   "character": "chr_ben",
+   "display_name": "DAD",
+   "role": "ALSO SCARED",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "rose",
+   "character": "chr_grandma_rose",
+   "display_name": "GRANDMA ROSE",
+   "role": "KNOWS EVERYTHING",
+   "voice": "voc_woman_01"
+  },
+  {
+   "cast_id": "gus",
+   "character": "chr_chef_gus",
+   "display_name": "CHEF GUS",
+   "role": "???",
+   "voice": "voc_boy_02"
+  },
+  {
+   "cast_id": "tony",
+   "character": "chr_tony",
+   "display_name": "OFFICER TONY",
+   "role": "TOWN POLICE",
+   "voice": "voc_narrator_01"
+  },
+  {
+   "cast_id": "lily",
+   "character": "chr_lily",
+   "display_name": "LILY",
+   "role": "MY COUSIN",
+   "voice": "voc_mina"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "Scary grandpa",
+   "environment": "env_living_room_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_fade_black",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "joe",
+     "spot": "room_center",
+     "facing": {
+      "spot": "door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_angry"
+    },
+    {
+     "cast_id": "ben",
+     "spot": "by_window",
+     "facing": {
+      "spot": "room_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "door",
+     "facing": {
+      "spot": "room_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "joe",
+      "move": "push_in"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "Everyone in my family is scared of my grandpa."
+      },
+      {
+       "line_id": "L0002",
+       "speaker": "narrator",
+       "text": "Even my dad."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "GRANDPA JOE",
+       "subtext": "THE SCARIEST MAN IN TOWN",
+       "at": {
+        "shot_time": 0.3
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ben",
+      "with": "joe"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "ben",
+       "text": "G-good morning, Dad!",
+       "emotion": "exp_scared"
+      },
+      {
+       "line_id": "L0004",
+       "speaker": "joe",
+       "text": "Hmph.",
+       "emotion": "exp_angry"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "ben",
+       "action": "act_back_away",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_comedy_hit_01",
+       "at": {
+        "line": "L0004",
+        "edge": "end",
+        "offset": 0.0
+       },
+       "volume": 0.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "joe"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "narrator",
+       "text": "Grandpa Joe never smiles. Not once. Not even on Christmas."
+      }
+     ],
+     "events": []
+    }
+   ],
+   "bgm": {
+    "id": "bgm_light_comedy_01",
+    "volume": 0.26,
+    "fade_in": 0.5
+   }
+  },
+  {
+   "scene_id": "sc002",
+   "title": "The rule",
+   "environment": "env_kitchen_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "rose",
+     "spot": "stove_front",
+     "facing": {
+      "spot": "kitchen_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "kitchen_center",
+     "facing": {
+      "spot": "stove_front"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "rose",
+      "with": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "rose",
+       "text": "Tim, sweetie. Never go in the garage. That's Grandpa's rule.",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "THE KITCHEN",
+       "subtext": "8:00 AM",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.6
+      },
+      {
+       "type": "action",
+       "target": "rose",
+       "action": "act_point",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "Every night at midnight, Grandpa goes into the garage."
+      },
+      {
+       "line_id": "L0008",
+       "speaker": "narrator",
+       "text": "And we hear... noises."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_object_drop_01",
+       "at": {
+        "line": "L0008",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_startled",
+       "at": {
+        "line": "L0008",
+        "edge": "end",
+        "offset": -0.15
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "title": "Midnight",
+   "environment": "env_kids_bedroom_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_day_to_night",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "play_area",
+     "facing": {
+      "spot": "door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_determined"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0009",
+       "speaker": "narrator",
+       "text": "So tonight, I'm finding out what he's hiding."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "MY ROOM",
+       "subtext": "11:59 PM",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.6
+      },
+      {
+       "type": "move",
+       "target": "tim",
+       "to": "door",
+       "path": "door_to_shelf",
+       "gait": "act_tiptoe",
+       "at": {
+        "line": "L0009",
+        "edge": "start",
+        "offset": 0.3
+       }
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_mystery_01",
+    "volume": 0.3,
+    "fade_in": 0.4
+   }
+  },
+  {
+   "scene_id": "sc004",
+   "title": "The garage",
+   "environment": "env_garage_01",
+   "time_of_day": "night",
+   "lighting": "lgt_indoor_warm",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "joe",
+     "spot": "workbench",
+     "facing": {
+      "spot": "garage_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_determined"
+    },
+    {
+     "cast_id": "gus",
+     "spot": "garage_center",
+     "facing": {
+      "spot": "workbench"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "door",
+     "facing": {
+      "spot": "garage_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_over_shoulder",
+      "target": "joe",
+      "with": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0010",
+       "speaker": "narrator",
+       "text": "Grandpa wasn't alone."
+      },
+      {
+       "line_id": "L0011",
+       "speaker": "gus",
+       "text": "More frosting, Joe?",
+       "emotion": "exp_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_open_01",
+       "at": {
+        "shot_time": 0.0
+       },
+       "volume": 0.5
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "CHEF GUS",
+       "subtext": "BEST BAKER IN TOWN",
+       "at": {
+        "line": "L0011",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 1.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "joe"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0012",
+       "speaker": "joe",
+       "text": "More. The boy deserves the biggest cake in town.",
+       "emotion": "exp_smile"
+      }
+     ],
+     "events": []
+    },
+    {
+     "shot_id": "sc004_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 1.4,
+     "lines": [
+      {
+       "line_id": "L0013",
+       "speaker": "tim",
+       "text": "A CAKE?!",
+       "emotion": "exp_shocked"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0013",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "camera_shake",
+       "at": {
+        "line": "L0013",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "intensity": 0.4,
+       "duration": 0.35
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh04",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "joe",
+      "with": "tim"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0014",
+       "speaker": "joe",
+       "text": "TIM?! ...Fine. You caught me.",
+       "emotion": "exp_surprised"
+      },
+      {
+       "line_id": "L0015",
+       "speaker": "narrator",
+       "text": "And for the first time ever... Grandpa smiled."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "joe",
+       "action": "act_startled",
+       "at": {
+        "line": "L0014",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "expression",
+       "target": "joe",
+       "expression": "exp_very_happy",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.6
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_reveal_01",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "volume": 0.7
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_touching_01",
+    "volume": 0.3,
+    "fade_in": 0.6
+   }
+  },
+  {
+   "scene_id": "sc005",
+   "title": "Birthday",
+   "environment": "env_birthday_party_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_zoom",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "party_center",
+     "facing": {
+      "spot": "party_table"
+     },
+     "pose": "act_idle",
+     "expression": "exp_very_happy"
+    },
+    {
+     "cast_id": "joe",
+     "spot": "party_table",
+     "facing": {
+      "spot": "party_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "ben",
+     "spot": "door",
+     "facing": {
+      "spot": "party_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_surprised"
+    },
+    {
+     "cast_id": "lily",
+     "spot": "party_center",
+     "facing": {
+      "spot": "party_table"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc005_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0016",
+       "speaker": "narrator",
+       "text": "The next day was my birthday."
+      },
+      {
+       "line_id": "L0017",
+       "speaker": "lily",
+       "text": "Happy birthday, Tim!",
+       "emotion": "exp_very_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "MY BIRTHDAY",
+       "subtext": "THE NEXT DAY",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.6
+      },
+      {
+       "type": "action",
+       "target": "lily",
+       "action": "act_cheer",
+       "at": {
+        "line": "L0017",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_success_01",
+       "at": {
+        "line": "L0017",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.5
+      }
+     ]
+    },
+    {
+     "shot_id": "sc005_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ben",
+      "with": "joe"
+     },
+     "min_duration": 1.8,
+     "lines": [
+      {
+       "line_id": "L0018",
+       "speaker": "ben",
+       "text": "Dad... you made this cake?",
+       "emotion": "exp_shocked"
+      },
+      {
+       "line_id": "L0019",
+       "speaker": "joe",
+       "text": "Tell anyone and you're grounded.",
+       "emotion": "exp_smug"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "joe",
+       "action": "act_cross_arms",
+       "at": {
+        "line": "L0019",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.28,
+    "fade_in": 0.4
+   }
+  },
+  {
+   "scene_id": "sc006",
+   "title": "General",
+   "environment": "env_birthday_party_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "tony",
+     "spot": "door",
+     "facing": {
+      "spot": "party_table"
+     },
+     "pose": "act_idle",
+     "expression": "exp_determined"
+    },
+    {
+     "cast_id": "joe",
+     "spot": "party_table",
+     "facing": {
+      "spot": "door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "party_center",
+     "facing": {
+      "spot": "door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc006_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tony"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0020",
+       "speaker": "narrator",
+       "text": "Then the doorbell rang."
+      },
+      {
+       "line_id": "L0021",
+       "speaker": "tony",
+       "text": "Good evening, General Joe.",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_open_01",
+       "at": {
+        "shot_time": 0.0
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "action",
+       "target": "tony",
+       "action": "act_raise_hand",
+       "at": {
+        "line": "L0021",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "OFFICER TONY",
+       "subtext": "TOWN POLICE",
+       "at": {
+        "line": "L0021",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "duration": 1.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc006_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "tim"
+     },
+     "min_duration": 2.4,
+     "hold_after": 0.6,
+     "lines": [
+      {
+       "line_id": "L0022",
+       "speaker": "tim",
+       "text": "Wait. GENERAL?",
+       "emotion": "exp_shocked"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0022",
+        "edge": "end",
+        "offset": 0.0
+       },
+       "volume": 0.9
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "TO BE CONTINUED",
+       "subtext": "Part 2: Grandpa's Secret",
+       "at": {
+        "line": "L0022",
+        "edge": "end",
+        "offset": -0.1
+       },
+       "duration": 2.4
+      },
+      {
+       "type": "bgm_change",
+       "at": {
+        "line": "L0022",
+        "edge": "end",
+        "offset": -0.3
+       },
+       "bgm": {
+        "id": "bgm_suspense_01",
+        "volume": 0.4,
+        "fade_in": 0.3
+       }
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.2
+   }
+  }
+ ]
+}

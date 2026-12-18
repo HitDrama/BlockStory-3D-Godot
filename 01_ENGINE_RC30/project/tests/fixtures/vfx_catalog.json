@@ -1,0 +1,611 @@
+{
+ "schema": "blockstory.scenes/1",
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "project": {
+  "title": "VFX catalog",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "PLAYER",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "CAPTAIN",
+   "voice": "voc_mina"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "ball",
+     "prop": "prp_basketball_01",
+     "spot": "playground"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_thought_bubble",
+       "duration": 3.0,
+       "target": "ari",
+       "item": "prp_banh_chung_01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_speech_bubble",
+       "duration": 3.0,
+       "target": "ari",
+       "text": "Hello! Nice day, right?"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_question",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_exclaim",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh05",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_idea",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh06",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_heart",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh07",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_sweat",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh08",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "expression",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "ari",
+       "expression": "exp_crying"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_tears",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh09",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_surprise",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh10",
+     "camera": {
+      "preset": "cam_tracking",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "ari",
+       "to": "playground",
+       "path": "path_to_playground",
+       "gait": "act_run"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_speed_lines",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh11",
+     "camera": {
+      "preset": "cam_high_angle",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_direction_line",
+       "duration": 3.0,
+       "target": "ari",
+       "to": "dock_end"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh12",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_arrow",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh13",
+     "camera": {
+      "preset": "cam_object_close",
+      "target": "ball"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_highlight",
+       "duration": 3.0,
+       "target": "ball"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh14",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_sparkle",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh15",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "expression",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "ari",
+       "expression": "exp_sleepy"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_zzz",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh16",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_anger",
+       "duration": 3.0,
+       "target": "ari"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh17",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_text_3d",
+       "duration": 3.0,
+       "target": "ari",
+       "text": "GOAL!"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh18",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_flashback",
+       "duration": 3.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh19",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_imagination",
+       "duration": 3.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh20",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_text_overlay",
+       "duration": 3.0,
+       "text": "One week later"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh21",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_countdown",
+       "duration": 3.0,
+       "value_from": 10,
+       "value_to": 0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh22",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_progress_bar",
+       "duration": 3.0,
+       "text": "Loading courage",
+       "value_from": 0,
+       "value_to": 80
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh23",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_chart",
+       "duration": 3.0,
+       "text": "Votes",
+       "values": [
+        12,
+        30,
+        21
+       ],
+       "labels": [
+        "Ari",
+        "Mina",
+        "Leo"
+       ]
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh24",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_money",
+       "duration": 3.0,
+       "value_from": 0,
+       "value_to": 250000,
+       "text": "đ"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh25",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_phone_screen",
+       "duration": 3.0,
+       "text": "Mina",
+       "lines": [
+        "Where are you?",
+        "> On my way!"
+       ]
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh26",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 3.0,
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_computer_screen",
+       "duration": 3.0,
+       "text": "Homework.docx",
+       "lines": [
+        "Chapter 1",
+        "Once upon a time..."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

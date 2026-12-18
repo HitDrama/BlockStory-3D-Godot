@@ -1,0 +1,308 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC17 — Bữa sáng gia đình",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "director": {
+    "camera_safety": true,
+    "quality_review": true,
+    "protect_action_time": true,
+    "master_audio": true
+  },
+  "cast": [
+    {
+      "cast_id": "dad",
+      "character": "chr_marco",
+      "display_name": "Bố Minh",
+      "voice": "voc_ari",
+      "appearance": {
+        "body_type": "muscular",
+        "height_scale": 1.1,
+        "shirt": "#314e70",
+        "shirt_style": "tshirt",
+        "hair_color": "#30221d",
+        "sleeves": "short",
+        "accessories": []
+      }
+    },
+    {
+      "cast_id": "grandma",
+      "character": "chr_elena",
+      "display_name": "Bà Mai",
+      "voice": "voc_mina",
+      "appearance": {
+        "body_type": "elder",
+        "height_scale": 0.85,
+        "shirt_style": "apron",
+        "shirt": "#82609d",
+        "hair_style": "bun",
+        "hair_color": "#dddddd",
+        "accessories": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Nhặt cốc, uống và đặt lại",
+      "environment": "env_kitchen_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_rc12_home",
+      "world": {
+        "items": [
+          {
+            "id": "world_drink_table",
+            "piece": "world_table",
+            "position": [
+              2.05,
+              0,
+              0.0
+            ],
+            "rotation_deg": 0,
+            "color": "#ae8356",
+            "surfaces": [
+              {
+                "id": "world_cup_top",
+                "offset": [
+                  0,
+                  0.3
+                ]
+              },
+              {
+                "id": "world_banana_top",
+                "offset": [
+                  0.3,
+                  0.3
+                ]
+              }
+            ]
+          }
+        ],
+        "stand_spots": [
+          {
+            "id": "world_drink_spot",
+            "position": [
+              2.05,
+              0,
+              0.78
+            ],
+            "facing_deg": 0
+          },
+          {
+            "id": "world_food_spot",
+            "position": [
+              2.5,
+              0,
+              0.78
+            ],
+            "facing_deg": 0
+          }
+        ]
+      },
+      "placements": [
+        {
+          "cast_id": "dad",
+          "spot": "world_drink_spot",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "cup_one",
+          "prop": "prp_cup_01",
+          "slot": "world_cup_top"
+        },
+        {
+          "prop_id": "banana_one",
+          "prop": "prp_banana_01",
+          "slot": "world_banana_top"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "prop_attach",
+              "target": "dad",
+              "at": {
+                "shot_time": 0.6
+              },
+              "prop_id": "cup_one",
+              "hand": "right"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_medium_close",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "prop_use",
+              "target": "dad",
+              "at": {
+                "shot_time": 0.3
+              },
+              "prop_id": "cup_one",
+              "use_kind": "drink",
+              "duration": 3.0
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "prop_detach",
+              "target": "dad",
+              "at": {
+                "shot_time": 0.6
+              },
+              "prop_id": "cup_one",
+              "to": "world_cup_top"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "cup_one",
+            "depth_of_field": false
+          },
+          "min_duration": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Ngồi ăn và đứng dậy",
+      "environment": "env_kitchen_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_rc12_home",
+      "placements": [
+        {
+          "cast_id": "grandma",
+          "spot": "dining",
+          "pose": "act_sit",
+          "expression": "exp_neutral"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "banana_two",
+          "prop": "prp_banana_01",
+          "held_by": "grandma",
+          "hand": "right"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_medium_close",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "prop_use",
+              "target": "grandma",
+              "at": {
+                "shot_time": 0.3
+              },
+              "prop_id": "banana_two",
+              "use_kind": "eat",
+              "duration": 3.0
+            }
+          ]
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "stand",
+              "target": "grandma",
+              "at": {
+                "shot_time": 0.6
+              }
+            }
+          ]
+        },
+        {
+          "shot_id": "sc002_sh04",
+          "camera": {
+            "preset": "cam_full",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "move",
+              "target": "grandma",
+              "at": {
+                "shot_time": 0.5
+              },
+              "to": "kitchen_center",
+              "gait": "act_walk"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

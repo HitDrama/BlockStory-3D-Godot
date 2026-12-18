@@ -1,0 +1,202 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC08 - Advanced Animation Review",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "Ari",
+      "role": "Character review",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "Mina",
+      "role": "Character review",
+      "voice": "voc_mina"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Park - motion review",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_day_soft",
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "mina"
+          }
+        },
+        {
+          "cast_id": "mina",
+          "spot": "path_bench",
+          "pose": "act_sit",
+          "expression": "exp_happy",
+          "facing": {
+            "cast_id": "ari"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari"
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 0.4
+              },
+              "target": "ari",
+              "action": "act_wave",
+              "speed": 0.65
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari"
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 0.4
+              },
+              "target": "ari",
+              "action": "act_point"
+            },
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 2.0
+              },
+              "target": "ari",
+              "action": "act_shrug"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_tracking",
+            "target": "ari"
+          },
+          "min_duration": 6,
+          "events": [
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 0.25
+              },
+              "target": "ari",
+              "to": "path_bench",
+              "gait": "act_walk"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "with": "mina"
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "sit",
+              "at": {
+                "shot_time": 0.4
+              },
+              "target": "ari",
+              "spot": "path_bench"
+            },
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 1.8
+              },
+              "target": "mina",
+              "action": "act_nod"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari"
+          },
+          "min_duration": 4,
+          "events": [
+            {
+              "type": "stand",
+              "at": {
+                "shot_time": 0.25
+              },
+              "target": "ari"
+            },
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 1.7
+              },
+              "target": "ari",
+              "action": "act_jump"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh06",
+          "camera": {
+            "preset": "cam_tracking",
+            "target": "ari"
+          },
+          "min_duration": 9,
+          "events": [
+            {
+              "type": "move",
+              "at": {
+                "shot_time": 0.25
+              },
+              "target": "ari",
+              "to": "playground",
+              "gait": "act_run"
+            },
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 7.2
+              },
+              "target": "ari",
+              "action": "act_wave",
+              "speed": 1.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

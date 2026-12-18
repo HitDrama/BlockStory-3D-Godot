@@ -1,0 +1,825 @@
+{
+ "schema": "blockstory.scenes/1",
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "project": {
+  "title": "Transition catalog",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "PLAYER",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "CAPTAIN",
+   "voice": "voc_mina"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc002",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_fade_out",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc003",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_fade_black",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc004",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_fade_white",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc005",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc005_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_dissolve",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc006",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc006_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_slide_left",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc007",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc007_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_slide_right",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc008",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc008_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_wipe_left",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc009",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc009_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_wipe_right",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc010",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc010_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_zoom",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc011",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc011_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc012",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc012_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_blur",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc013",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc013_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_match_cut",
+    "duration": 1.0,
+    "match_from": "ari",
+    "match_to": "mina"
+   }
+  },
+  {
+   "scene_id": "sc014",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc014_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_flashback",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc015",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc015_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_dream",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc016",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc016_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_day_to_night",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc017",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc017_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_timelapse",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc018",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc018_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_iris",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc019",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc019_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "mina",
+       "to": "park_path",
+       "gait": "act_run"
+      }
+     ]
+    }
+   ],
+   "transition_in": {
+    "id": "trn_motion",
+    "duration": 1.0
+   }
+  },
+  {
+   "scene_id": "sc020",
+   "environment": "env_park_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "dock_end",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc020_sh01",
+     "camera": {
+      "preset": "cam_full",
+      "target": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ],
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 1.0
+   }
+  }
+ ]
+}

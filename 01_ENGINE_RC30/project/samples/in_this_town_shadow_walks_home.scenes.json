@@ -1,0 +1,1613 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "In This Town, Your Shadow Walks Home Without You",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 3,
+  "voice_speed": 1.0,
+  "target_wpm": 230,
+  "text_style": "kinh_di"
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 2.0,
+  "hero": "kit",
+  "auto_acting": true
+ },
+ "narrator": {
+  "voice": "voc_hero_fast_01",
+  "display_name": "Kit"
+ },
+ "cast": [
+  {
+   "cast_id": "kit",
+   "character": "chr_hz_kit",
+   "display_name": "KIT",
+   "role": "ME",
+   "voice": "voc_hero_fast_01"
+  },
+  {
+   "cast_id": "poppy",
+   "character": "chr_hz_poppy",
+   "display_name": "POPPY",
+   "role": "MY LITTLE SISTER",
+   "voice": "voc_girl_02"
+  },
+  {
+   "cast_id": "gran",
+   "character": "chr_hz_gran",
+   "display_name": "GRANNY EDDA",
+   "role": "KNOWS THE OLD RULES",
+   "voice": "voc_woman_01"
+  },
+  {
+   "cast_id": "mom",
+   "character": "chr_hz_mom",
+   "display_name": "MOM",
+   "role": "",
+   "voice": "voc_woman_01"
+  },
+  {
+   "cast_id": "dad",
+   "character": "chr_hz_dad",
+   "display_name": "DAD",
+   "role": "",
+   "voice": "voc_man_01"
+  },
+  {
+   "cast_id": "uncle",
+   "character": "chr_hz_shade",
+   "display_name": "GREAT UNCLE",
+   "role": "LATE, FIFTY YEARS AGO",
+   "voice": "voc_man_01"
+  },
+  {
+   "cast_id": "pshadow",
+   "character": "chr_hz_shade_child",
+   "display_name": "",
+   "role": "",
+   "voice": "voc_girl_02",
+   "appearance": {
+    "accessories": [
+     "red_string"
+    ]
+   }
+  },
+  {
+   "cast_id": "kshadow",
+   "character": "chr_hz_shade_child",
+   "display_name": "",
+   "role": "",
+   "voice": "voc_boy_02",
+   "appearance": {
+    "height_scale": 1.05
+   }
+  },
+  {
+   "cast_id": "fake",
+   "character": "chr_hz_poppy",
+   "display_name": "POPPY?",
+   "role": "",
+   "voice": "voc_girl_02",
+   "appearance": {
+    "accessories": [],
+    "shirt_style": "nightgown",
+    "shirt": "#efe9dc"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "Six bells",
+   "environment": "env_old_town_01",
+   "time_of_day": "sunset",
+   "lighting": "lgt_rc12_golden",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.35
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "square_center",
+     "facing": {
+      "spot": "tower_door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "pshadow",
+     "spot": "street_south",
+     "facing": {
+      "spot": "home_path"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "camera_point": "town_aerial",
+      "preset": "cam_establishing"
+     },
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "In this town, your shadow walks home without you."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "HOLLOWMERE",
+       "subtext": "6:00 PM",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.2
+      }
+     ],
+     "min_duration": 2.6,
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "camera_point": "tower_low",
+      "preset": "cam_establishing",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "narrator",
+       "text": "Every evening, when the clock tower rings six times, every shadow peels off the ground and walks home on its own."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 0.2
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 2.4
+       },
+       "volume": 0.6
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "pshadow"
+     },
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "narrator",
+       "text": "It's not scary. It's just rude. They never wait for you."
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "target": "pshadow",
+       "to": "home_path",
+       "gait": "act_walk",
+       "at": {
+        "line": "L0003",
+        "edge": "start",
+        "offset": 0.1
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0004",
+       "speaker": "narrator",
+       "text": "There's only one rule. Get home before your shadow does."
+      },
+      {
+       "line_id": "L0005",
+       "speaker": "narrator",
+       "text": "Because if your shadow gets there first, it locks the door, and it lives your life instead."
+      }
+     ],
+     "events": [
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_worried",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0005",
+        "edge": "end",
+        "offset": -0.4
+       },
+       "volume": 0.55
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_creepy_lullaby_01",
+    "volume": 0.22,
+    "fade_in": 0.8
+   },
+   "background": {
+    "birds": 6,
+    "wind": 0.3
+   }
+  },
+  {
+   "scene_id": "sc002",
+   "title": "Granny's rules",
+   "environment": "env_old_town_01",
+   "time_of_day": "sunset",
+   "lighting": "lgt_rc12_golden",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.35
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "gran",
+     "spot": "square_center",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "under_tower",
+     "facing": {
+      "cast_id": "gran"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    },
+    {
+     "cast_id": "uncle",
+     "spot": "dark_corner",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "gran",
+      "with": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "narrator",
+       "text": "Granny Edda says it happened to her big brother fifty years ago."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "gran",
+       "action": "act_explain",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.3
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "uncle",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "He's been standing in the dark ever since. Knocking on windows. Waiting for someone to be late."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_whisper_01",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "volume": 0.5
+      },
+      {
+       "type": "action",
+       "target": "uncle",
+       "action": "act_ual2_zombie_idle_loop",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "loop": true
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc002_sh03",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "gran"
+     },
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "narrator",
+       "text": "Granny has one more rule, and she makes me repeat it every night."
+      },
+      {
+       "line_id": "L0009",
+       "speaker": "gran",
+       "text": "In the dark, nobody has a shadow. So in the dark, nobody can take your place.",
+       "emotion": "exp_neutral"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "gran",
+       "action": "act_point",
+       "at": {
+        "line": "L0009",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_highlight",
+       "target": "gran",
+       "at": {
+        "line": "L0009",
+        "edge": "start",
+        "offset": 0.3
+       },
+       "duration": 2.0
+      }
+     ],
+     "pace": "normal"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "title": "The red string",
+   "environment": "env_old_town_01",
+   "time_of_day": "sunset",
+   "lighting": "lgt_sunset",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_wind_light_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "poppy",
+     "spot": "square_center",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "square_center",
+     "facing": {
+      "cast_id": "poppy"
+     },
+     "pose": "act_idle",
+     "expression": "exp_annoyed"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "poppy",
+      "with": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0010",
+       "speaker": "narrator",
+       "text": "My little sister Poppy is six, and she is the slowest walker in the whole world."
+      },
+      {
+       "line_id": "L0011",
+       "speaker": "narrator",
+       "text": "She stops for every cat, every puddle, every shiny stone."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "poppy",
+       "action": "act_crouch_pickup",
+       "at": {
+        "line": "L0011",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_sparkle",
+       "target": "poppy",
+       "at": {
+        "line": "L0011",
+        "edge": "start",
+        "offset": 0.6
+       },
+       "duration": 1.4
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc003_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0012",
+       "speaker": "narrator",
+       "text": "That's why Mom ties a red string around her wrist. The other end goes in my pocket."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_pull",
+       "at": {
+        "line": "L0012",
+        "edge": "start",
+        "offset": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc003_sh03",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "kit",
+      "move": "handheld"
+     },
+     "lines": [
+      {
+       "line_id": "L0013",
+       "speaker": "narrator",
+       "text": "On Friday, the string snapped."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0013",
+        "edge": "end",
+        "offset": -0.3
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_shocked",
+       "at": {
+        "line": "L0013",
+        "edge": "end",
+        "offset": -0.2
+       }
+      },
+      {
+       "type": "camera_shake",
+       "intensity": 0.3,
+       "duration": 0.4,
+       "at": {
+        "line": "L0013",
+        "edge": "end",
+        "offset": -0.2
+       }
+      }
+     ],
+     "hold_after": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "cat",
+     "prop": "prp_cat_01",
+     "spot": "square_center",
+     "offset": [
+      1.6,
+      0.8
+     ],
+     "facing_deg": -90
+    }
+   ]
+  },
+  {
+   "scene_id": "sc004",
+   "title": "Late",
+   "environment": "env_old_town_01",
+   "time_of_day": "sunset",
+   "lighting": "lgt_rc12_golden",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.5
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "poppy",
+     "spot": "graveyard",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "graveyard_gate",
+     "facing": {
+      "cast_id": "poppy"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "camera_point": "graveyard_view",
+      "preset": "cam_wide"
+     },
+     "lines": [
+      {
+       "line_id": "L0014",
+       "speaker": "narrator",
+       "text": "She'd seen a kitten in the graveyard. And the bell started ringing."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0014",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "volume": 0.8
+      }
+     ],
+     "min_duration": 1.8,
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "kit",
+      "move": "handheld"
+     },
+     "lines": [
+      {
+       "line_id": "L0015",
+       "speaker": "narrator",
+       "text": "One. Two. Three."
+      },
+      {
+       "line_id": "L0016",
+       "speaker": "narrator",
+       "text": "I grabbed her hand and ran. Four. Five."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_heartbeat_01",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "move",
+       "target": "kit",
+       "to": "graveyard",
+       "gait": "act_run",
+       "at": {
+        "line": "L0015",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_shout",
+       "at": {
+        "line": "L0016",
+        "edge": "start",
+        "offset": 0.1
+       }
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_dread_01",
+    "volume": 0.26,
+    "fade_in": 0.3
+   }
+  },
+  {
+   "scene_id": "sc005",
+   "title": "One step",
+   "environment": "env_old_town_01",
+   "time_of_day": "evening",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_fog",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.5
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "home_path",
+     "facing": {
+      "spot": "home_door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_terrified"
+    },
+    {
+     "cast_id": "pshadow",
+     "spot": "home_path",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "fake",
+     "spot": "home_door",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc005_sh01",
+     "camera": {
+      "camera_point": "home_street",
+      "preset": "cam_wide"
+     },
+     "lines": [
+      {
+       "line_id": "L0017",
+       "speaker": "narrator",
+       "text": "Our shadows were already sprinting down the street ahead of us."
+      },
+      {
+       "line_id": "L0018",
+       "speaker": "narrator",
+       "text": "Six. I hit the door first. Poppy was one step behind me. One step. That's all it takes."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0018",
+        "edge": "start",
+        "offset": 0.1
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_heartbeat_01",
+       "at": {
+        "line": "L0018",
+        "edge": "end",
+        "offset": -1.4
+       },
+       "volume": 0.8
+      }
+     ],
+     "min_duration": 2.0,
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc005_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "fake",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0019",
+       "speaker": "narrator",
+       "text": "Mom opened the door. And there was Poppy. Already inside. Smiling at me."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_creak_01",
+       "at": {
+        "line": "L0019",
+        "edge": "start",
+        "offset": 0.1
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "action",
+       "target": "fake",
+       "action": "act_wave",
+       "at": {
+        "line": "L0019",
+        "edge": "end",
+        "offset": -0.8
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc005_sh03",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "pshadow",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0020",
+       "speaker": "narrator",
+       "text": "So what was holding my hand? It was small, and dark all over, with two yellow eyes."
+      },
+      {
+       "line_id": "L0021",
+       "speaker": "narrator",
+       "text": "And it had a red string on its wrist."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0020",
+        "edge": "start",
+        "offset": 0.9
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "camera_shake",
+       "intensity": 0.35,
+       "duration": 0.4,
+       "at": {
+        "line": "L0020",
+        "edge": "start",
+        "offset": 0.9
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_highlight",
+       "target": "pshadow",
+       "at": {
+        "line": "L0021",
+        "edge": "start",
+        "offset": 0.2
+       },
+       "duration": 1.8
+      }
+     ],
+     "pace": "normal",
+     "hold_after": 0.4
+    }
+   ]
+  },
+  {
+   "scene_id": "sc006",
+   "title": "New Poppy",
+   "environment": "env_old_house_living_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_night",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "fake",
+     "spot": "sofa",
+     "facing": {
+      "cast_id": "mom"
+     },
+     "pose": "act_sit",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "mom",
+     "spot": "room_center",
+     "facing": {
+      "cast_id": "fake"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "door",
+     "facing": {
+      "cast_id": "fake"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc006_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mom",
+      "with": "fake"
+     },
+     "lines": [
+      {
+       "line_id": "L0022",
+       "speaker": "narrator",
+       "text": "Nobody else noticed. Mom kissed the new Poppy goodnight. Dad read her a story."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "mom",
+       "action": "act_hug",
+       "at": {
+        "line": "L0022",
+        "edge": "start",
+        "offset": 0.6
+       }
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc006_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "fake"
+     },
+     "lines": [
+      {
+       "line_id": "L0023",
+       "speaker": "narrator",
+       "text": "She laughed in all the right places. But when she walked past the fireplace, she didn't have a shadow."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "fake",
+       "action": "act_giggle",
+       "at": {
+        "line": "L0023",
+        "edge": "start",
+        "offset": 0.3
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0023",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "volume": 0.6
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc006_sh03",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0024",
+       "speaker": "narrator",
+       "text": "And all night, something small knocked on my window. Tap. Tap. Tap."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_shiver",
+       "at": {
+        "line": "L0024",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_object_drop_01",
+       "at": {
+        "line": "L0024",
+        "edge": "end",
+        "offset": -1.4
+       },
+       "volume": 0.25
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_object_drop_01",
+       "at": {
+        "line": "L0024",
+        "edge": "end",
+        "offset": -0.9
+       },
+       "volume": 0.25
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_object_drop_01",
+       "at": {
+        "line": "L0024",
+        "edge": "end",
+        "offset": -0.4
+       },
+       "volume": 0.25
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_creepy_lullaby_01",
+    "volume": 0.2
+   }
+  },
+  {
+   "scene_id": "sc007",
+   "title": "Every light",
+   "environment": "env_old_house_bedroom_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_night",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "play_area",
+     "facing": {
+      "spot": "door"
+     },
+     "pose": "act_idle",
+     "expression": "exp_determined"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc007_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0025",
+       "speaker": "narrator",
+       "text": "Then I remembered Granny's rule. In the dark, nobody has a shadow."
+      },
+      {
+       "line_id": "L0026",
+       "speaker": "narrator",
+       "text": "So the copy can only exist where there's light."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "vfx": "vfx_idea",
+       "target": "kit",
+       "at": {
+        "line": "L0025",
+        "edge": "start",
+        "offset": 0.9
+       },
+       "duration": 1.4
+      },
+      {
+       "type": "expression",
+       "target": "kit",
+       "expression": "exp_determined",
+       "at": {
+        "line": "L0026",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc007_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0027",
+       "speaker": "narrator",
+       "text": "At midnight, I crept through our house and blew out every candle. Every lamp. Every last light."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_tiptoe",
+       "at": {
+        "line": "L0027",
+        "edge": "start",
+        "offset": 0.2
+       }
+      },
+      {
+       "type": "light_change",
+       "lighting": "lgt_night_moon",
+       "at": {
+        "line": "L0027",
+        "edge": "end",
+        "offset": -1.0
+       },
+       "fade": 0.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_whoosh_01",
+       "at": {
+        "line": "L0027",
+        "edge": "end",
+        "offset": -1.0
+       },
+       "volume": 0.4
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "candle",
+     "prop": "prp_candle_01",
+     "held_by": "kit",
+     "hand": "right"
+    }
+   ]
+  },
+  {
+   "scene_id": "sc008",
+   "title": "Face to face",
+   "environment": "env_old_house_living_01",
+   "time_of_day": "night",
+   "lighting": "lgt_night_moon",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_cut",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "door",
+     "facing": {
+      "spot": "room_center"
+     },
+     "pose": "act_idle",
+     "expression": "exp_scared"
+    },
+    {
+     "cast_id": "pshadow",
+     "spot": "room_center",
+     "facing": {
+      "cast_id": "fake"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "fake",
+     "spot": "room_center",
+     "facing": {
+      "cast_id": "pshadow"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc008_sh01",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "pshadow",
+      "with": "fake"
+     },
+     "lines": [
+      {
+       "line_id": "L0028",
+       "speaker": "narrator",
+       "text": "Then I opened the front door, and I let my real sister in."
+      },
+      {
+       "line_id": "L0029",
+       "speaker": "narrator",
+       "text": "In the dark, they looked exactly the same. Two little girls, standing face to face."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_door_creak_01",
+       "at": {
+        "line": "L0028",
+        "edge": "start",
+        "offset": 0.3
+       },
+       "volume": 0.6
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_heartbeat_01",
+       "at": {
+        "line": "L0029",
+        "edge": "end",
+        "offset": -1.2
+       },
+       "volume": 0.7
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc008_sh02",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0030",
+       "speaker": "narrator",
+       "text": "Then I struck one match."
+      }
+     ],
+     "events": [
+      {
+       "type": "light_change",
+       "lighting": "lgt_rc12_night",
+       "at": {
+        "line": "L0030",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "fade": 0.15
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0030",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "volume": 0.6
+      }
+     ],
+     "hold_after": 0.3
+    }
+   ],
+   "bgm": {
+    "id": "bgm_dread_01",
+    "volume": 0.24
+   }
+  },
+  {
+   "scene_id": "sc009",
+   "title": "Under her feet",
+   "environment": "env_old_house_living_01",
+   "time_of_day": "night",
+   "lighting": "lgt_rc12_night",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "poppy",
+     "spot": "room_center",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_crying"
+    },
+    {
+     "cast_id": "kit",
+     "spot": "room_center",
+     "facing": {
+      "cast_id": "poppy"
+     },
+     "pose": "act_idle",
+     "expression": "exp_relieved"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc009_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "poppy",
+      "with": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0031",
+       "speaker": "narrator",
+       "text": "Light needs something to stand on. The shadow slid back to where shadows belong. Under her feet."
+      },
+      {
+       "line_id": "L0032",
+       "speaker": "narrator",
+       "text": "And the girl standing in the light had a red string on her wrist."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "poppy",
+       "action": "act_cry",
+       "at": {
+        "line": "L0031",
+        "edge": "end",
+        "offset": -0.6
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_highlight",
+       "target": "poppy",
+       "at": {
+        "line": "L0032",
+        "edge": "start",
+        "offset": 0.3
+       },
+       "duration": 2.0
+      }
+     ],
+     "pace": "normal"
+    },
+    {
+     "shot_id": "sc009_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "kit",
+      "with": "poppy"
+     },
+     "lines": [
+      {
+       "line_id": "L0033",
+       "speaker": "narrator",
+       "text": "Poppy cried so loud she woke the whole house. Mom never understood why I was crying too."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "kit",
+       "action": "act_hug",
+       "at": {
+        "line": "L0033",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "action",
+       "target": "poppy",
+       "action": "act_hug",
+       "at": {
+        "line": "L0033",
+        "edge": "start",
+        "offset": 0.4
+       }
+      },
+      {
+       "type": "vfx",
+       "vfx": "vfx_heart",
+       "target": "kit",
+       "at": {
+        "line": "L0033",
+        "edge": "end",
+        "offset": -1.0
+       },
+       "duration": 1.6
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_creepy_lullaby_01",
+    "volume": 0.2,
+    "fade_in": 0.6
+   }
+  },
+  {
+   "scene_id": "sc010",
+   "title": "Except mine",
+   "environment": "env_old_town_01",
+   "time_of_day": "sunset",
+   "lighting": "lgt_rc12_golden",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_horror_drone_01",
+    "volume": 0.4
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.3
+   },
+   "placements": [
+    {
+     "cast_id": "kit",
+     "spot": "street_south",
+     "facing": {
+      "angle_deg": 0
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "kshadow",
+     "spot": "street_south",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "poppy",
+     "spot": "home_path",
+     "facing": {
+      "cast_id": "kit"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc010_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "kit"
+     },
+     "lines": [
+      {
+       "line_id": "L0034",
+       "speaker": "narrator",
+       "text": "Now I tie the string twice, and I never let go."
+      },
+      {
+       "line_id": "L0035",
+       "speaker": "narrator",
+       "text": "But yesterday, when the bell rang six times, every shadow in town walked home."
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_bell_toll_01",
+       "at": {
+        "line": "L0035",
+        "edge": "start",
+        "offset": 1.0
+       },
+       "volume": 0.7
+      }
+     ]
+    },
+    {
+     "shot_id": "sc010_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "kshadow",
+      "with": "kit",
+      "move": "push_in"
+     },
+     "lines": [
+      {
+       "line_id": "L0036",
+       "speaker": "narrator",
+       "text": "Except mine. It just stood there beside me, and waved."
+      },
+      {
+       "line_id": "L0037",
+       "speaker": "narrator",
+       "text": "It isn't waiting to go home anymore. It's waiting for me to be late."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "kshadow",
+       "action": "act_wave",
+       "at": {
+        "line": "L0036",
+        "edge": "end",
+        "offset": -0.9
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_horror_stinger_01",
+       "at": {
+        "line": "L0037",
+        "edge": "end",
+        "offset": -0.4
+       },
+       "volume": 0.7
+      }
+     ],
+     "pace": "normal",
+     "hold_after": 0.8
+    }
+   ],
+   "bgm": {
+    "id": "bgm_dread_01",
+    "volume": 0.24
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": { "title": "Brightvale on the move", "language": "en", "aspect": "16:9", "resolution": "1080p", "fps": 30, "subtitles": "word" },
+  "narrator": { "voice": "voc_narrator_01", "display_name": "Narrator" },
+  "cast": [
+    { "cast_id": "ari", "character": "chr_ari", "display_name": "ARI", "role": "HUNGRY", "voice": "voc_ari" },
+    { "cast_id": "mina", "character": "chr_mina", "display_name": "MINA", "role": "TOUR GUIDE", "voice": "voc_mina" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001", "environment": "env_market_street_01", "time_of_day": "morning",
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "placements": [
+        { "cast_id": "ari", "spot": "sidewalk_south", "facing": { "cast_id": "mina" }, "pose": "act_idle" },
+        { "cast_id": "mina", "spot": "sidewalk_south", "facing": { "angle_deg": -90 }, "pose": "act_idle", "expression": "exp_happy" }
+      ],
+      "props": [ { "prop_id": "taxi", "prop": "prp_taxi_01", "spot": "road_west" } ],
+      "shots": [
+        { "shot_id": "sc001_sh01", "camera": { "preset": "cam_wide", "camera_point": "street_establishing" },
+          "lines": [ { "line_id": "L0001", "speaker": "narrator", "text": "Shopping street, eight in the morning. Everyone is hungry." } ],
+          "events": [ { "type": "prop_move", "at": { "shot_time": 0.4 }, "prop_id": "taxi", "to": "road_east" },
+                      { "type": "overlay", "at": { "shot_time": 0.3 }, "overlay": "ovl_location_tag", "text": "MARKET STREET", "subtext": "8:00 AM", "duration": 2.5 } ] },
+        { "shot_id": "sc001_sh02", "camera": { "preset": "cam_two_shot", "target": "mina", "with": "ari" },
+          "lines": [ { "line_id": "L0002", "speaker": "mina", "text": "Breakfast? The best pho is right there.", "emotion": "exp_happy" } ],
+          "events": [ { "type": "action", "at": { "line": "L0002", "word": 4 }, "target": "mina", "action": "act_point" },
+                      { "type": "move", "at": { "line": "L0002", "edge": "end" }, "target": "ari", "to": "pho_door", "path": "south_walk", "gait": "act_walk" } ] }
+      ]
+    },
+    {
+      "scene_id": "sc002", "environment": "env_noodle_shop_01", "time_of_day": "morning",
+      "transition_in": { "id": "trn_whip", "duration": 0.3 },
+      "placements": [
+        { "cast_id": "ari", "spot": "seat_01", "pose": "act_sit", "expression": "exp_happy" },
+        { "cast_id": "mina", "spot": "seat_01", "pose": "act_sit" }
+      ],
+      "props": [ { "prop_id": "pho1", "prop": "prp_pho_bowl_01", "slot": "table_01_top" }, { "prop_id": "tea", "prop": "prp_boba_tea_01", "slot": "table_02_top" } ],
+      "shots": [
+        { "shot_id": "sc002_sh01", "camera": { "preset": "cam_wide", "camera_point": "establishing_back" },
+          "lines": [ { "line_id": "L0003", "speaker": "narrator", "text": "Two bowls of pho later..." } ] },
+        { "shot_id": "sc002_sh02", "camera": { "preset": "cam_close_up", "target": "ari", "move": "push_in" },
+          "lines": [ { "line_id": "L0004", "speaker": "ari", "text": "This is the best soup in the world!", "emotion": "exp_laughing" } ] }
+      ]
+    },
+    {
+      "scene_id": "sc003", "environment": "env_farm_01", "time_of_day": "afternoon",
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "placements": [
+        { "cast_id": "ari", "spot": "farm_road", "facing": { "spot": "dog_spot" }, "pose": "act_idle" },
+        { "cast_id": "mina", "spot": "farm_road", "facing": { "spot": "dog_spot" }, "pose": "act_idle", "expression": "exp_happy" }
+      ],
+      "props": [ { "prop_id": "puppy", "prop": "prp_dog_01", "spot": "dog_spot" }, { "prop_id": "hen", "prop": "prp_chicken_01", "spot": "cow_field" } ],
+      "shots": [
+        { "shot_id": "sc003_sh01", "camera": { "preset": "cam_wide", "camera_point": "establishing_high", "move": "push_in" },
+          "lines": [ { "line_id": "L0005", "speaker": "narrator", "text": "In the afternoon they visited Sunny Farm." } ],
+          "events": [ { "type": "overlay", "at": { "shot_time": 0.3 }, "overlay": "ovl_location_tag", "text": "SUNNY FARM", "subtext": "3:30 PM", "duration": 2.4 } ] },
+        { "shot_id": "sc003_sh02", "camera": { "preset": "cam_medium", "target": "ari" },
+          "lines": [ { "line_id": "L0006", "speaker": "ari", "text": "Look! A puppy is running to us!", "emotion": "exp_surprised" } ],
+          "events": [ { "type": "prop_move", "at": { "line": "L0006", "edge": "start" }, "prop_id": "puppy", "to": "farm_road", "speed": 1.5 },
+                      { "type": "action", "at": { "line": "L0006", "edge": "end" }, "target": "ari", "action": "act_jump" } ] }
+      ]
+    },
+    {
+      "scene_id": "sc004", "environment": "env_airport_01", "time_of_day": "evening", "lighting": "lgt_evening_warm",
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "placements": [
+        { "cast_id": "ari", "spot": "apron", "facing": { "angle_deg": 180 }, "pose": "act_idle" },
+        { "cast_id": "mina", "spot": "apron", "facing": { "angle_deg": 180 }, "pose": "act_idle", "expression": "exp_happy" }
+      ],
+      "props": [ { "prop_id": "jet", "prop": "prp_airplane_01", "spot": "taxi_start" } ],
+      "shots": [
+        { "shot_id": "sc004_sh01", "camera": { "preset": "cam_wide", "camera_point": "establishing_high" },
+          "lines": [ { "line_id": "L0007", "speaker": "narrator", "text": "And at sunset, a plane rolled out for its next trip." } ],
+          "events": [ { "type": "prop_move", "at": { "shot_time": 0.2 }, "prop_id": "jet", "to": "taxi_end", "speed": 0.8 } ] },
+        { "shot_id": "sc004_sh02", "camera": { "preset": "cam_two_shot", "target": "mina", "with": "ari" },
+          "lines": [ { "line_id": "L0008", "speaker": "mina", "text": "Next weekend, we fly!", "emotion": "exp_laughing" } ],
+          "events": [ { "type": "action", "at": { "line": "L0008", "edge": "start" }, "target": "ari", "action": "act_wave" } ] }
+      ]
+    }
+  ]
+}

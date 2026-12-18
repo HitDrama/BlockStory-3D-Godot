@@ -1,0 +1,222 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "Robot Beep",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "audio": {
+  "auto_ambient": true,
+  "auto_foley": true,
+  "auto_sfx": true,
+  "music_duck_db": -10
+ },
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "KID",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "beep",
+   "character": "chr_usr_robot",
+   "display_name": "BEEP",
+   "role": "ROBOT",
+   "voice": "voc_narrator_01"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_residential_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.6,
+    "fade_in": 1.5
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "beep",
+     "spot": "street_mid",
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "ari",
+     "spot": "house_2_door",
+     "pose": "act_idle",
+     "expression": "exp_surprised"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "mailbox",
+     "prop": "prp_usr_mailbox",
+     "spot": "street_mid",
+     "offset": [
+      1.6,
+      0.4
+     ],
+     "facing_deg": 180
+    },
+    {
+     "prop_id": "lamp",
+     "prop": "prp_usr_street_lamp",
+     "spot": "street_mid",
+     "offset": [
+      -2.4,
+      0.2
+     ],
+     "facing_deg": 180
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "street_mid"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "One morning, a new neighbor arrives: Beep the robot."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 1.0
+       },
+       "target": "beep",
+       "action": "act_wave"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "beep",
+      "with": "ari"
+     },
+     "min_duration": 5.0,
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "beep",
+       "text": "Beep boop! I deliver the mail now!",
+       "emotion": "exp_excited"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.4
+       },
+       "target": "ari",
+       "to": "street_mid",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc002",
+   "environment": "env_meadow_01",
+   "time_of_day": "afternoon",
+   "weather": "wth_clear",
+   "transition_in": {
+    "id": "trn_dissolve",
+    "duration": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "beep",
+     "spot": "meadow_path",
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    },
+    {
+     "cast_id": "ari",
+     "spot": "picnic",
+     "pose": "act_sit",
+     "expression": "exp_happy"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "mill",
+     "prop": "prp_usr_windmill",
+     "spot": "hill_top",
+     "facing_deg": 0
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "mill"
+     },
+     "min_duration": 5.0,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "ari",
+       "text": "Look, Beep! The windmill never stops.",
+       "emotion": "exp_happy"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_follow",
+      "target": "beep"
+     },
+     "min_duration": 5.0,
+     "lines": [
+      {
+       "line_id": "L0004",
+       "speaker": "beep",
+       "text": "Just like me. Beep!",
+       "emotion": "exp_very_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "beep",
+       "to": "picnic",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

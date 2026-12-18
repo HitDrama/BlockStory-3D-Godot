@@ -1,0 +1,31 @@
+{
+ "schema": "blockstory.asset_pack/1",
+ "pack": {
+  "pack_id": "bad_license",
+  "name": {
+   "vi": "Gói thử",
+   "en": "Test pack"
+  },
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Gói tài nguyên GLB mẫu cho V0.18"
+ },
+ "assets": [
+  {
+   "id": "prp_usr_lamp_c",
+   "type": "prop",
+   "file": "lamp.glb",
+   "name": {
+    "vi": "Đèn",
+    "en": "Lamp"
+   },
+   "license": {
+    "spdx": "Proprietary",
+    "author": "?"
+   },
+   "ai_hint": "Thử.",
+   "tags": [],
+   "height_m": 2.0
+  }
+ ]
+}

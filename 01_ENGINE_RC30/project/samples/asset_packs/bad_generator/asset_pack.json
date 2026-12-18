@@ -1,0 +1,50 @@
+{
+ "schema": "blockstory.asset_pack/1",
+ "pack": {
+  "pack_id": "bad_generator",
+  "name": {
+   "vi": "Gói thử",
+   "en": "Test pack"
+  },
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Gói tài nguyên GLB mẫu cho V0.18"
+ },
+ "assets": [
+  {
+   "id": "prp_usr_blob",
+   "type": "prop",
+   "generator": {
+    "kind": "blockstory_parts",
+    "parts": [
+     {
+      "shape": "teapot",
+      "size": [
+       1,
+       1,
+       1
+      ],
+      "center": [
+       0,
+       0,
+       0
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "name": {
+    "vi": "X",
+    "en": "X"
+   },
+   "license": {
+    "spdx": "CC0-1.0",
+    "author": "BlockStory",
+    "source": "Tạo bằng bs_dev/gen_demo_pack.py (tài sản tự làm)"
+   },
+   "ai_hint": "Thử.",
+   "tags": [],
+   "height_m": 1.0
+  }
+ ]
+}

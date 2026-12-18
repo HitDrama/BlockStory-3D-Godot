@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "project": {"id": "episode_001", "title": "The Lost Key", "fps": 30},
+  "characters": [
+    {"id": "ari", "profile": 0, "appearance": {"shirt_color": "#F07C4A", "skin_color": "#F6C39B", "hair_color": "#5A321F"}, "voice_id": "voice_ari"},
+    {"id": "mina", "profile": 1, "appearance": {"shirt_color": "#DF547B", "skin_color": "#D9986B", "hair_color": "#C58B45"}, "voice_id": "voice_mina"}
+  ],
+  "environments": [
+    {"id": "forest_path", "type": "forest", "time_of_day": "afternoon", "lighting": "warm"}
+  ],
+  "scenes": [
+    {"id": "scene_001", "environment_id": "forest_path", "duration": 12.5,
+      "shots": [
+        {"id": "shot_001", "duration": 12.5, "camera": {"type": "wide", "movement": "slow_push_in"},
+          "actors": [
+            {"character_id": "ari", "position": [-1.0, 0.0, 0.0], "expression": "confused", "action": "idle"},
+            {"character_id": "mina", "position": [1.0, 0.0, -0.5], "expression": "happy", "action": "idle"}
+          ],
+          "dialogue": [
+            {"character_id": "ari", "text": "Where did the key go?", "start": 1.0, "voice_id": "voice_ari"},
+            {"character_id": "mina", "text": "Maybe we should look by the old tree.", "start": 4.0, "voice_id": "voice_mina"}
+          ],
+          "audio": {"background_music": "mystery_light", "ambient": "forest_day", "sound_effects": ["footstep_grass"]}
+        }
+      ],
+      "transition_out": {"type": "fade", "duration": 0.6}
+    }
+  ]
+}

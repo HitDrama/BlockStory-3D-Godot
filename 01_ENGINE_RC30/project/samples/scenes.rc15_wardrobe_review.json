@@ -1,0 +1,326 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC15 — Ba thế hệ, hai bộ đồ",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "cast": [
+    {
+      "cast_id": "dad",
+      "character": "chr_marco",
+      "display_name": "Bố Minh",
+      "voice": "voc_ari",
+      "appearance": {
+        "body_type": "muscular",
+        "height_scale": 1.1,
+        "shirt": "#314e70",
+        "shirt_style": "tshirt",
+        "hair_color": "#30221d",
+        "sleeves": "short",
+        "accessories": []
+      }
+    },
+    {
+      "cast_id": "kid",
+      "character": "chr_ari",
+      "display_name": "Bé Nam",
+      "voice": "voc_ari",
+      "appearance": {
+        "body_type": "child",
+        "height_scale": 0.68,
+        "shirt_style": "school_uniform",
+        "shirt": "#4388b8",
+        "hair_color": "#a96128",
+        "accessories": [
+          "backpack"
+        ]
+      }
+    },
+    {
+      "cast_id": "grandma",
+      "character": "chr_elena",
+      "display_name": "Bà Mai",
+      "voice": "voc_mina",
+      "appearance": {
+        "body_type": "elder",
+        "height_scale": 0.85,
+        "shirt_style": "apron",
+        "shirt": "#82609d",
+        "hair_style": "bun",
+        "hair_color": "#dddddd",
+        "accessories": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Gia đình trong công viên",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_rc12_day",
+      "placements": [
+        {
+          "cast_id": "dad",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "kid"
+          }
+        },
+        {
+          "cast_id": "kid",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "dad"
+          }
+        },
+        {
+          "cast_id": "grandma",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "dad"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_three_shot",
+            "target": "dad",
+            "group": [
+              "dad",
+              "kid",
+              "grandma"
+            ],
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_full",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_full",
+            "target": "kid",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_full",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": [],
+          "wardrobe": [
+            {
+              "cast_id": "dad",
+              "appearance": {
+                "shirt_style": "hero",
+                "shirt": "#235b9e",
+                "accessories": [
+                  "cape"
+                ],
+                "sleeves": "long"
+              }
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "kid",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "expression",
+              "target": "kid",
+              "at": {
+                "shot_time": 0.2
+              },
+              "expression": "exp_surprised"
+            },
+            {
+              "type": "action",
+              "target": "kid",
+              "at": {
+                "shot_time": 0.3
+              },
+              "action": "act_wave",
+              "until": {
+                "shot_time": 2.5
+              }
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh06",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "expression",
+              "target": "grandma",
+              "at": {
+                "shot_time": 0.2
+              },
+              "expression": "exp_happy"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "tickets",
+          "prop": "prp_cinema_tickets_01",
+          "held_by": "dad",
+          "hand": "right"
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Trang phục theo gia đình ra sân",
+      "environment": "env_house_yard_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_rc12_day",
+      "placements": [
+        {
+          "cast_id": "dad",
+          "spot": "front_yard",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "kid"
+          }
+        },
+        {
+          "cast_id": "kid",
+          "spot": "front_yard",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "dad"
+          }
+        },
+        {
+          "cast_id": "grandma",
+          "spot": "front_yard",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "dad"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "dad",
+            "depth_of_field": false,
+            "with": "kid"
+          },
+          "min_duration": 4,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_full",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_full",
+            "target": "kid",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [],
+          "wardrobe": [
+            {
+              "cast_id": "kid",
+              "appearance": {
+                "shirt_style": "athletic",
+                "shirt": "#3b9a77",
+                "accessories": []
+              }
+            }
+          ]
+        },
+        {
+          "shot_id": "sc002_sh04",
+          "camera": {
+            "preset": "cam_full",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [],
+          "wardrobe": [
+            {
+              "cast_id": "dad",
+              "appearance": {
+                "shirt_style": "tshirt",
+                "shirt": "#314e70",
+                "accessories": [],
+                "sleeves": "short"
+              }
+            }
+          ]
+        },
+        {
+          "shot_id": "sc002_sh05",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC09 - Chiec ve bi mat",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "line"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "Ari",
+      "role": "Character review",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "Mina",
+      "role": "Character review",
+      "voice": "voc_mina"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Ari va Mina - Chiec ve bi mat",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_cinema_park",
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "mina"
+          }
+        },
+        {
+          "cast_id": "mina",
+          "spot": "path_bench",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "ari"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "with": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0001",
+              "speaker": "ari",
+              "text": "Mina, tớ có hai vé xem phim miễn phí này!",
+              "emotion": "exp_excited"
+            }
+          ],
+          "min_duration": 4.0,
+          "hold_after": 0.75,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0002",
+              "speaker": "mina",
+              "text": "Thật à? Cậu lấy ở đâu thế?",
+              "emotion": "exp_surprised"
+            }
+          ],
+          "min_duration": 4.0,
+          "hold_after": 0.75,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0003",
+              "speaker": "ari",
+              "text": "Tớ đã thắng cuộc thi ở trường.",
+              "emotion": "exp_proud"
+            }
+          ],
+          "min_duration": 4.0,
+          "hold_after": 0.75,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0004",
+              "speaker": "mina",
+              "text": "Khoan, hai vé đó ghi ngày hôm qua mà!",
+              "emotion": "exp_confused"
+            }
+          ],
+          "min_duration": 4.0,
+          "hold_after": 0.75,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 2.0,
+          "events": [
+            {
+              "type": "expression",
+              "at": {
+                "shot_time": 0.1
+              },
+              "target": "ari",
+              "expression": "exp_shocked",
+              "intensity": 0.8
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh06",
+          "camera": {
+            "preset": "cam_close_up",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0005",
+              "speaker": "ari",
+              "text": "Ôi không, tớ đã nhìn nhầm ngày.",
+              "emotion": "exp_sad"
+            }
+          ],
+          "min_duration": 4.0,
+          "hold_after": 0.75,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh07",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "mina",
+            "with": "ari",
+            "depth_of_field": false
+          },
+          "lines": [
+            {
+              "line_id": "L0006",
+              "speaker": "mina",
+              "text": "Không sao, chúng ta đi ăn kem nhé!",
+              "emotion": "exp_happy"
+            }
+          ],
+          "min_duration": 4.0,
+          "hold_after": 0.75,
+          "events": []
+        }
+      ]
+    }
+  ]
+}

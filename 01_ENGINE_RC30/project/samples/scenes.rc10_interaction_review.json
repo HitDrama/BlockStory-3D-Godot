@@ -1,0 +1,371 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC10 - Trao ve, cam nuoc va nem bong",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "Ari",
+      "role": "Character review",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "Mina",
+      "role": "Character review",
+      "voice": "voc_mina"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Hai ve xem phim",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_cinema_park",
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "mina"
+          }
+        },
+        {
+          "cast_id": "mina",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "cast_id": "ari"
+          }
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "tickets",
+          "prop": "prp_cinema_tickets_01",
+          "held_by": "ari",
+          "hand": "right"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "depth_of_field": false,
+            "with": "mina"
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "expression",
+              "at": {
+                "shot_time": 0.1
+              },
+              "target": "ari",
+              "expression": "exp_happy"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 2.5,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 0.2
+              },
+              "target": "ari",
+              "action": "act_point"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "depth_of_field": false,
+            "with": "mina"
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "prop_attach",
+              "at": {
+                "shot_time": 0.65
+              },
+              "target": "mina",
+              "prop_id": "tickets",
+              "hand": "left"
+            },
+            {
+              "type": "sfx",
+              "at": {
+                "shot_time": 1.1
+              },
+              "sound": "sfx_paper_01",
+              "target": "tickets"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "tickets",
+            "depth_of_field": false
+          },
+          "min_duration": 2,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "mina",
+            "depth_of_field": false
+          },
+          "min_duration": 2.5,
+          "events": [
+            {
+              "type": "expression",
+              "at": {
+                "shot_time": 0.1
+              },
+              "target": "mina",
+              "expression": "exp_surprised"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Lay chai nuoc va bo vao gio",
+      "environment": "env_supermarket_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_cinema_market",
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "shelf_02",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "cashier_01",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "basket",
+          "prop": "prp_shopping_basket_01",
+          "held_by": "ari",
+          "hand": "left"
+        },
+        {
+          "prop_id": "water",
+          "prop": "prp_water_bottle_01",
+          "slot": "shelf_02_item"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 3.0,
+          "events": [
+            {
+              "type": "prop_attach",
+              "at": {
+                "shot_time": 0.8
+              },
+              "target": "ari",
+              "prop_id": "water",
+              "hand": "right"
+            }
+          ]
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "water",
+            "depth_of_field": false
+          },
+          "min_duration": 2,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_medium",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "prop_detach",
+              "at": {
+                "shot_time": 0.6
+              },
+              "target": "ari",
+              "prop_id": "water",
+              "to": "basket"
+            },
+            {
+              "type": "sfx",
+              "at": {
+                "shot_time": 1.05
+              },
+              "sound": "sfx_object_drop_01",
+              "target": "basket",
+              "volume": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "sc003",
+      "title": "Nem bong o cong vien",
+      "environment": "env_park_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_cinema_park",
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "park_path",
+          "pose": "act_idle",
+          "expression": "exp_neutral",
+          "facing": {
+            "spot": "ball_landing"
+          }
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "ball",
+          "prop": "prp_basketball_01",
+          "held_by": "ari",
+          "hand": "right"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc003_sh01",
+          "camera": {
+            "preset": "cam_full",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 2.5,
+          "events": []
+        },
+        {
+          "shot_id": "sc003_sh02",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "park_path",
+            "keyframes": [
+              {
+                "at": {
+                  "shot_time": 0
+                },
+                "position": [
+                  2.3,
+                  2.3,
+                  14.0
+                ],
+                "look_at": [
+                  2.1,
+                  1.05,
+                  10.0
+                ],
+                "fov": 60
+              }
+            ],
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": [
+            {
+              "type": "action",
+              "at": {
+                "shot_time": 0.1
+              },
+              "target": "ari",
+              "action": "act_throw"
+            },
+            {
+              "type": "prop_throw",
+              "at": {
+                "shot_time": 0.1
+              },
+              "target": "ari",
+              "prop_id": "ball",
+              "to": "ball_landing",
+              "duration": 1.2
+            },
+            {
+              "type": "sfx",
+              "at": {
+                "shot_time": 0.55
+              },
+              "sound": "sfx_whoosh_01",
+              "target": "ball",
+              "volume": 0.35
+            },
+            {
+              "type": "sfx",
+              "at": {
+                "shot_time": 1.75
+              },
+              "sound": "sfx_object_drop_01",
+              "target": "ball",
+              "volume": 0.5
+            }
+          ]
+        },
+        {
+          "shot_id": "sc003_sh03",
+          "camera": {
+            "preset": "cam_object_close",
+            "target": "ball",
+            "depth_of_field": false
+          },
+          "min_duration": 2,
+          "events": []
+        }
+      ]
+    }
+  ]
+}

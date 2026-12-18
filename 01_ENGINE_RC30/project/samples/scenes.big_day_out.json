@@ -1,0 +1,364 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "Big day out",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "audio": {
+  "auto_ambient": true,
+  "auto_foley": true,
+  "auto_sfx": true,
+  "music_duck_db": -10
+ },
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "SON",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "dad",
+   "character": "chr_marco",
+   "display_name": "DAD",
+   "role": "FATHER",
+   "voice": "voc_narrator_01"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_car_interior_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "bgm": {
+    "id": "bgm_happy_01",
+    "volume": 0.7,
+    "fade_in": 2.0
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "dad",
+     "spot": "car_driver",
+     "pose": "act_sit",
+     "expression": "exp_smile"
+    },
+    {
+     "cast_id": "ari",
+     "spot": "car_back",
+     "pose": "act_sit",
+     "expression": "exp_excited"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "camera_point": "dash_cam",
+      "preset": "cam_wide",
+      "target": "ari"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "Saturday! Dad drives Ari to the amusement park."
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "ari",
+      "with": "dad"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "ari",
+       "text": "Are we there yet? Are we there yet?",
+       "emotion": "exp_excited"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.4
+       },
+       "target": "ari",
+       "action": "act_jump"
+      },
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 2.0
+       },
+       "target": "dad",
+       "action": "act_laugh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc002",
+   "environment": "env_amusement_park_01",
+   "time_of_day": "noon",
+   "weather": "wth_clear",
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.4
+   },
+   "bgm": {
+    "id": "bgm_adventure_01",
+    "volume": 0.6,
+    "fade_in": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "main_path",
+     "pose": "act_idle",
+     "expression": "exp_very_happy"
+    },
+    {
+     "cast_id": "dad",
+     "spot": "main_path",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "main_path"
+     },
+     "min_duration": 5.0,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "ari",
+       "text": "Whoa! The big wheel touches the sky!",
+       "emotion": "exp_surprised"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.6
+       },
+       "target": "ari",
+       "action": "act_point"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "ari"
+     },
+     "min_duration": 5.5,
+     "lines": [
+      {
+       "line_id": "L0004",
+       "speaker": "dad",
+       "text": "Carousel first. Let's go!",
+       "emotion": "exp_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "ari",
+       "to": "carousel",
+       "gait": "act_run"
+      },
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.8
+       },
+       "target": "dad",
+       "to": "carousel",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "environment": "env_street_food_01",
+   "time_of_day": "evening",
+   "weather": "wth_clear",
+   "transition_in": {
+    "id": "trn_day_to_night",
+    "duration": 1.2
+   },
+   "bgm": {
+    "id": "bgm_daily_life_01",
+    "volume": 0.6,
+    "fade_in": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "stool_2",
+     "pose": "act_sit",
+     "expression": "exp_happy"
+    },
+    {
+     "cast_id": "dad",
+     "spot": "sidewalk",
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "cart_front"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "narrator",
+       "text": "In the evening, they stop for street food."
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "dad",
+       "to": "cart_front",
+       "gait": "act_walk"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc003_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "ari",
+       "text": "Banh mi is the best dinner ever!",
+       "emotion": "exp_very_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.5
+       },
+       "target": "ari",
+       "action": "act_celebrate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc004",
+   "environment": "env_moon_01",
+   "time_of_day": "night",
+   "weather": "wth_clear",
+   "transition_in": {
+    "id": "trn_dissolve",
+    "duration": 1.2
+   },
+   "bgm": {
+    "id": "bgm_touching_01",
+    "volume": 0.6,
+    "fade_in": 1.5
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "moon_walk",
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "moon_walk"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "narrator",
+       "text": "That night, Ari dreams of the Moon."
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_follow",
+      "target": "ari"
+     },
+     "min_duration": 5.5,
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "ari",
+       "text": "Next stop... the stars!",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "ari",
+       "to": "rocket",
+       "gait": "act_walk"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

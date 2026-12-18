@@ -1,0 +1,401 @@
+{
+ "schema": "blockstory.scenes/1",
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "project": {
+  "title": "Camera catalog",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "PLAYER",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "CAPTAIN",
+   "voice": "voc_mina"
+  },
+  {
+   "cast_id": "leo",
+   "character": "chr_leo",
+   "display_name": "LEO",
+   "role": "RIVAL",
+   "voice": "voc_ari"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 0,
+    "seed": 1
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "path_bench",
+     "pose": "act_idle",
+     "expression": "exp_happy",
+     "facing": {
+      "cast_id": "mina"
+     }
+    },
+    {
+     "cast_id": "mina",
+     "spot": "path_bench",
+     "pose": "act_idle",
+     "expression": "exp_smile",
+     "facing": {
+      "cast_id": "ari"
+     }
+    },
+    {
+     "cast_id": "leo",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "ball",
+     "prop": "prp_basketball_01",
+     "spot": "playground"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "path_bench"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_extreme_wide",
+      "target": "path_bench"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_full",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh05",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh06",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh07",
+     "camera": {
+      "preset": "cam_close_up",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh08",
+     "camera": {
+      "preset": "cam_extreme_close",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh09",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "ari",
+      "with": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh10",
+     "camera": {
+      "preset": "cam_three_shot",
+      "target": "ari",
+      "group": [
+       "mina",
+       "leo"
+      ]
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh11",
+     "camera": {
+      "preset": "cam_over_shoulder",
+      "target": "ari",
+      "with": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh12",
+     "camera": {
+      "preset": "cam_reverse_shot",
+      "target": "mina",
+      "with": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh13",
+     "camera": {
+      "preset": "cam_pov",
+      "target": "ari",
+      "with": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh14",
+     "camera": {
+      "preset": "cam_reaction",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh15",
+     "camera": {
+      "preset": "cam_low_angle",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh16",
+     "camera": {
+      "preset": "cam_high_angle",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh17",
+     "camera": {
+      "preset": "cam_dutch",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh18",
+     "camera": {
+      "preset": "cam_birds_eye",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh19",
+     "camera": {
+      "preset": "cam_worms_eye",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh20",
+     "camera": {
+      "preset": "cam_tracking",
+      "target": "leo"
+     },
+     "min_duration": 2.4,
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "leo",
+       "to": "picnic",
+       "gait": "act_run"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh21",
+     "camera": {
+      "preset": "cam_follow",
+      "target": "leo"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh22",
+     "camera": {
+      "preset": "cam_dolly_in",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh23",
+     "camera": {
+      "preset": "cam_dolly_out",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh24",
+     "camera": {
+      "preset": "cam_pan",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh25",
+     "camera": {
+      "preset": "cam_tilt",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh26",
+     "camera": {
+      "preset": "cam_orbit",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh27",
+     "camera": {
+      "preset": "cam_crane",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh28",
+     "camera": {
+      "preset": "cam_handheld",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh29",
+     "camera": {
+      "preset": "cam_punch_zoom",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh30",
+     "camera": {
+      "preset": "cam_rack_focus",
+      "target": "ari",
+      "with": "mina"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh31",
+     "camera": {
+      "preset": "cam_reveal",
+      "target": "ari"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh32",
+     "camera": {
+      "preset": "cam_insert",
+      "target": "ball"
+     },
+     "min_duration": 2.4,
+     "events": []
+    },
+    {
+     "shot_id": "sc001_sh33",
+     "camera": {
+      "preset": "cam_object_close",
+      "target": "ball"
+     },
+     "min_duration": 2.4,
+     "events": []
+    }
+   ]
+  }
+ ]
+}

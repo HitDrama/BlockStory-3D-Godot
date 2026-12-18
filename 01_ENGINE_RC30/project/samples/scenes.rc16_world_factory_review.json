@@ -1,0 +1,592 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC16 — Ba thế giới, một gia đình",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "cast": [
+    {
+      "cast_id": "dad",
+      "character": "chr_marco",
+      "display_name": "Bố Minh",
+      "voice": "voc_ari",
+      "appearance": {
+        "body_type": "muscular",
+        "height_scale": 1.1,
+        "shirt": "#314e70",
+        "shirt_style": "tshirt",
+        "hair_color": "#30221d",
+        "sleeves": "short",
+        "accessories": []
+      }
+    },
+    {
+      "cast_id": "kid",
+      "character": "chr_ari",
+      "display_name": "Bé Nam",
+      "voice": "voc_ari",
+      "appearance": {
+        "body_type": "child",
+        "height_scale": 0.68,
+        "shirt_style": "school_uniform",
+        "shirt": "#4388b8",
+        "hair_color": "#a96128",
+        "accessories": [
+          "backpack"
+        ]
+      }
+    },
+    {
+      "cast_id": "grandma",
+      "character": "chr_elena",
+      "display_name": "Bà Mai",
+      "voice": "voc_mina",
+      "appearance": {
+        "body_type": "elder",
+        "height_scale": 0.85,
+        "shirt_style": "apron",
+        "shirt": "#82609d",
+        "hair_style": "bun",
+        "hair_color": "#dddddd",
+        "accessories": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Sinh nhật Nam",
+      "environment": "env_living_room_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_rc12_home",
+      "world": {
+        "floor_color": "#b88255",
+        "wall_color": "#c8d8e9",
+        "items": [
+          {
+            "id": "world_birthday_table",
+            "piece": "world_table",
+            "position": [
+              1.9,
+              0,
+              -1.5
+            ],
+            "rotation_deg": 0,
+            "color": "#e8a86c",
+            "surfaces": [
+              {
+                "id": "world_cake_top",
+                "offset": [
+                  -0.3,
+                  0
+                ]
+              },
+              {
+                "id": "world_gift_top",
+                "offset": [
+                  0.3,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "world_birthday_sign",
+            "piece": "world_sign",
+            "position": [
+              1.9,
+              0,
+              -2.55
+            ],
+            "rotation_deg": 180,
+            "text": "CHUC MUNG SINH NHAT NAM",
+            "color": "#426b9b"
+          },
+          {
+            "id": "world_balloons_left",
+            "piece": "balloons",
+            "position": [
+              -0.9,
+              0,
+              -2.2
+            ],
+            "rotation_deg": 0
+          },
+          {
+            "id": "world_gift_floor",
+            "piece": "gift_pile",
+            "position": [
+              2.8,
+              0,
+              1.35
+            ],
+            "rotation_deg": 0
+          },
+          {
+            "id": "world_balloons_right",
+            "piece": "balloons",
+            "position": [
+              2.9,
+              0,
+              -2.1
+            ],
+            "rotation_deg": 0
+          }
+        ],
+        "stand_spots": [
+          {
+            "id": "world_dad_party",
+            "position": [
+              -0.9,
+              0,
+              -0.6
+            ],
+            "facing_deg": 90
+          },
+          {
+            "id": "world_kid_party",
+            "position": [
+              1.8,
+              0,
+              -0.35
+            ],
+            "facing_deg": 0
+          },
+          {
+            "id": "world_grandma_party",
+            "position": [
+              3.0,
+              0,
+              -0.35
+            ],
+            "facing_deg": -90
+          }
+        ]
+      },
+      "placements": [
+        {
+          "cast_id": "dad",
+          "spot": "world_dad_party",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "kid",
+          "spot": "world_kid_party",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "grandma",
+          "spot": "world_grandma_party",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "cake",
+          "prop": "prp_cake_01",
+          "slot": "world_cake_top"
+        },
+        {
+          "prop_id": "gift",
+          "prop": "prp_gift_01",
+          "slot": "world_gift_top"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_three_shot",
+            "target": "kid",
+            "depth_of_field": false,
+            "group": [
+              "dad",
+              "kid",
+              "grandma"
+            ]
+          },
+          "min_duration": 4,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "cake",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "kid",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": []
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "gift",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Quán cơm ở làng",
+      "environment": "env_village_road_01",
+      "time_of_day": "morning",
+      "lighting": "lgt_rc12_day",
+      "world": {
+        "items": [
+          {
+            "id": "world_market_table",
+            "piece": "world_table",
+            "position": [
+              -2.8,
+              0,
+              5.8
+            ],
+            "rotation_deg": 0,
+            "color": "#a9784f",
+            "surfaces": [
+              {
+                "id": "world_rice_top",
+                "offset": [
+                  -0.3,
+                  0
+                ]
+              },
+              {
+                "id": "world_pho_top",
+                "offset": [
+                  0.3,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "world_market_sign",
+            "piece": "world_sign",
+            "position": [
+              -2.8,
+              0,
+              4.8
+            ],
+            "rotation_deg": 180,
+            "text": "QUAN COM BA MAI",
+            "color": "#a44d39"
+          },
+          {
+            "id": "world_market_bamboo",
+            "piece": "bamboo",
+            "position": [
+              -5.0,
+              0,
+              4.5
+            ],
+            "rotation_deg": 0
+          },
+          {
+            "id": "world_market_fence",
+            "piece": "wood_fence",
+            "position": [
+              -5.5,
+              0,
+              6.5
+            ],
+            "rotation_deg": 90
+          },
+          {
+            "id": "world_market_hay",
+            "piece": "haystack",
+            "position": [
+              1.0,
+              0,
+              5.0
+            ],
+            "rotation_deg": 0
+          }
+        ],
+        "stand_spots": [
+          {
+            "id": "world_dad_market",
+            "position": [
+              -4.0,
+              0,
+              7
+            ],
+            "facing_deg": 90
+          },
+          {
+            "id": "world_kid_market",
+            "position": [
+              -2.8,
+              0,
+              7
+            ],
+            "facing_deg": 0
+          },
+          {
+            "id": "world_grandma_market",
+            "position": [
+              -1.6,
+              0,
+              7
+            ],
+            "facing_deg": -90
+          }
+        ]
+      },
+      "placements": [
+        {
+          "cast_id": "dad",
+          "spot": "world_dad_market",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "kid",
+          "spot": "world_kid_market",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "grandma",
+          "spot": "world_grandma_market",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "rice",
+          "prop": "prp_rice_bowl_01",
+          "slot": "world_rice_top"
+        },
+        {
+          "prop_id": "pho",
+          "prop": "prp_pho_bowl_01",
+          "slot": "world_pho_top"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_three_shot",
+            "target": "kid",
+            "depth_of_field": false,
+            "group": [
+              "dad",
+              "kid",
+              "grandma"
+            ]
+          },
+          "min_duration": 4,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "rice",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "grandma",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": []
+        }
+      ]
+    },
+    {
+      "scene_id": "sc003",
+      "title": "Tấm bản đồ trong rừng",
+      "environment": "env_forest_01",
+      "time_of_day": "evening",
+      "lighting": "lgt_rc12_night",
+      "world": {
+        "items": [
+          {
+            "id": "world_clue_sign",
+            "piece": "world_sign",
+            "position": [
+              1.2,
+              0,
+              -4.2
+            ],
+            "rotation_deg": 180,
+            "text": "TRAIL CLOSED",
+            "color": "#463c32"
+          },
+          {
+            "id": "world_clue_table",
+            "piece": "world_table",
+            "position": [
+              -1.1,
+              0,
+              -3.9
+            ],
+            "rotation_deg": 0,
+            "color": "#654b3c",
+            "surfaces": [
+              {
+                "id": "world_map_top",
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "world_pine_1",
+            "piece": "tree_pine",
+            "position": [
+              -3.6,
+              0,
+              -4.6
+            ],
+            "rotation_deg": 0
+          },
+          {
+            "id": "world_pine_2",
+            "piece": "tree_pine",
+            "position": [
+              4.0,
+              0,
+              -4.8
+            ],
+            "rotation_deg": 0
+          },
+          {
+            "id": "world_forest_rock",
+            "piece": "rock",
+            "position": [
+              3.6,
+              0,
+              -2.2
+            ],
+            "rotation_deg": 0
+          },
+          {
+            "id": "world_forest_bush",
+            "piece": "bush",
+            "position": [
+              -3.5,
+              0,
+              -1.8
+            ],
+            "rotation_deg": 0
+          }
+        ],
+        "stand_spots": [
+          {
+            "id": "world_dad_forest",
+            "position": [
+              -1.0,
+              0,
+              -2.4
+            ],
+            "facing_deg": 0
+          },
+          {
+            "id": "world_kid_forest",
+            "position": [
+              0.7,
+              0,
+              -2.5
+            ],
+            "facing_deg": 0
+          }
+        ]
+      },
+      "placements": [
+        {
+          "cast_id": "dad",
+          "spot": "world_dad_forest",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "kid",
+          "spot": "world_kid_forest",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "map",
+          "prop": "prp_map_01",
+          "slot": "world_map_top"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc003_sh01",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "kid",
+            "depth_of_field": false,
+            "with": "dad"
+          },
+          "min_duration": 4,
+          "events": []
+        },
+        {
+          "shot_id": "sc003_sh02",
+          "camera": {
+            "preset": "cam_insert",
+            "target": "map",
+            "depth_of_field": false
+          },
+          "min_duration": 3,
+          "events": []
+        },
+        {
+          "shot_id": "sc003_sh03",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "dad",
+            "depth_of_field": false
+          },
+          "min_duration": 4,
+          "events": []
+        }
+      ]
+    }
+  ],
+  "director": {
+    "camera_safety": true,
+    "quality_review": true
+  }
+}

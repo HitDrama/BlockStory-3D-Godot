@@ -1,0 +1,34 @@
+{
+ "schema": "blockstory.asset_pack/1",
+ "pack": {
+  "pack_id": "bad_rig",
+  "name": {
+   "vi": "Gói thử",
+   "en": "Test pack"
+  },
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Gói tài nguyên GLB mẫu cho V0.18"
+ },
+ "assets": [
+  {
+   "id": "chr_usr_onelegged",
+   "type": "character",
+   "file": "robot.glb",
+   "name": {
+    "vi": "Robot",
+    "en": "Robot"
+   },
+   "license": {
+    "spdx": "CC0-1.0",
+    "author": "BlockStory",
+    "source": "Tạo bằng bs_dev/gen_demo_pack.py (tài sản tự làm)"
+   },
+   "ai_hint": "Thử.",
+   "tags": [],
+   "height_m": 1.9,
+   "rig_map": "blockstory_parts",
+   "keep_face": true
+  }
+ ]
+}

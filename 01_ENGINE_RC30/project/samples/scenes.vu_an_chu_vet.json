@@ -1,0 +1,711 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "Vụ án chú vẹt biết nói",
+  "language": "vi",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Người kể"
+ },
+ "cast": [
+  {
+   "cast_id": "zoe",
+   "character": "chr_zoe",
+   "display_name": "THÁM TỬ ZOE",
+   "role": "THÁM TỬ NHÍ",
+   "voice": "voc_mina",
+   "appearance": {
+    "shirt": "#c62828"
+   }
+  },
+  {
+   "cast_id": "elena",
+   "character": "chr_elena",
+   "display_name": "CÔ HẠNH",
+   "role": "CHỦ TIỆM",
+   "voice": "voc_narrator_01",
+   "appearance": {
+    "shirt": "#f2f2f2"
+   }
+  },
+  {
+   "cast_id": "leo",
+   "character": "chr_leo",
+   "display_name": "ANH TÙNG",
+   "role": "NGƯỜI GIAO HÀNG",
+   "voice": "voc_ari",
+   "appearance": {
+    "shirt": "#2e7d32"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "Vụ án chú vẹt biết nói",
+   "environment": "env_pet_shop_01",
+   "time_of_day": "morning",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_room_tone_01",
+    "volume": 0.4
+   },
+   "bgm": {
+    "id": "bgm_mystery_01",
+    "volume": 0.3,
+    "fade_in": 1.0
+   },
+   "transition_in": {
+    "id": "trn_fade_black",
+    "duration": 0.6
+   },
+   "placements": [
+    {
+     "cast_id": "zoe",
+     "spot": "food_shelf",
+     "facing": {
+      "spot": "shop_middle"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    },
+    {
+     "cast_id": "elena",
+     "spot": "cashier",
+     "facing": {
+      "spot": "shop_middle"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    },
+    {
+     "cast_id": "leo",
+     "spot": "aquarium",
+     "facing": {
+      "spot": "shop_middle"
+     },
+     "pose": "act_idle",
+     "expression": "exp_smile"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "mit",
+     "prop": "prp_bird_01",
+     "spot": "shop_middle",
+     "offset": [
+      -0.4,
+      -1.0
+     ],
+     "facing_deg": 160
+    },
+    {
+     "prop_id": "bong",
+     "prop": "prp_cat_01",
+     "spot": "shop_middle",
+     "offset": [
+      1.3,
+      0.9
+     ],
+     "facing_deg": 200
+    },
+    {
+     "prop_id": "kinh_lup",
+     "prop": "prp_magnifier_01",
+     "held_by": "zoe",
+     "hand": "right"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_wide",
+      "camera_point": "establishing_back",
+      "move": "push_in"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "zoe",
+       "text": "Sáng nay, chú vẹt Mít của tiệm Lá Phong biến khỏi lồng.",
+       "emotion": "exp_curious"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "TIỆM THÚ CƯNG LÁ PHONG",
+       "subtext": "7:45 SÁNG",
+       "at": {
+        "shot_time": 0.3
+       },
+       "duration": 2.8
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "shot_time": 0.1
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "animal",
+       "prop_id": "bong",
+       "behavior": "sleep",
+       "at": {
+        "shot_time": 0.0
+       },
+       "duration": 8.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "zoe"
+     },
+     "min_duration": 3.5,
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "zoe",
+       "text": "Ba người có mặt. Một lồng mở. Và chỉ một manh mối.",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "ZOE",
+       "subtext": "THÁM TỬ NHÍ",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "VỤ ÁN CHÚ VẸT BIẾT NÓI",
+       "subtext": "Một vụ án nhỏ ở Lá Phong",
+       "at": {
+        "shot_time": 0.4
+       },
+       "duration": 3.0
+      },
+      {
+       "type": "action",
+       "target": "zoe",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "upper",
+       "loop": true,
+       "until": {
+        "line": "L0002",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "elena"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "elena",
+       "text": "Tối qua cô khóa lồng rồi mới về. Cô chắc chắn mà!",
+       "emotion": "exp_worried"
+      },
+      {
+       "line_id": "L0004",
+       "speaker": "zoe",
+       "text": "Cô có đụng vào túi hạt ở kệ thức ăn không?",
+       "emotion": "exp_suspicious"
+      },
+      {
+       "line_id": "L0005",
+       "speaker": "elena",
+       "text": "Không. Từ chiều cô chỉ đứng ở quầy tính tiền thôi.",
+       "emotion": "exp_nervous"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "CÔ HẠNH",
+       "subtext": "CHỦ TIỆM",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "action",
+       "target": "elena",
+       "action": "act_hand_forehead",
+       "at": {
+        "line": "L0003",
+        "word": 2
+       }
+      },
+      {
+       "type": "action",
+       "target": "elena",
+       "action": "act_ual1_idle_talking_loop",
+       "at": {
+        "line": "L0005",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "upper",
+       "loop": true,
+       "until": {
+        "line": "L0005",
+        "edge": "end",
+        "offset": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "leo"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "leo",
+       "text": "Anh chỉ giao hai thùng hàng rồi đi luôn. Anh còn chẳng nhìn con vẹt.",
+       "emotion": "exp_smile"
+      },
+      {
+       "line_id": "L0007",
+       "speaker": "zoe",
+       "text": "Anh giao xong lúc mấy giờ?",
+       "emotion": "exp_suspicious"
+      },
+      {
+       "line_id": "L0008",
+       "speaker": "leo",
+       "text": "Bảy giờ. Hai hộp, ký nhận, xong!",
+       "emotion": "exp_grin"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "ANH TÙNG",
+       "subtext": "NGƯỜI GIAO HÀNG",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_ual2_idle_foldarms_loop",
+       "at": {
+        "line": "L0006",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "loop": true,
+       "until": {
+        "line": "L0006",
+        "edge": "end",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_shrug",
+       "at": {
+        "line": "L0008",
+        "word": 3
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh05",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "bong"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0009",
+       "speaker": "zoe",
+       "text": "Nghi phạm thứ ba: mèo Bông. Không có lời khai.",
+       "emotion": "exp_squinting"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "MÈO BÔNG",
+       "subtext": "NGHI PHẠM SỐ 3",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_cat_meow_01",
+       "at": {
+        "line": "L0009",
+        "edge": "end",
+        "offset": 0.2
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "animal",
+       "prop_id": "bong",
+       "behavior": "look",
+       "at": {
+        "shot_time": 0.0
+       },
+       "duration": 3.0
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh06",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "mit"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0010",
+       "speaker": "zoe",
+       "text": "Rồi chú vẹt Mít bay về, đậu trên kệ, và cứ lặp đi lặp lại một câu.",
+       "emotion": "exp_thinking"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "MANH MỐI 1/1",
+       "subtext": "Mít cứ nói: \"HAI HỘP NỮA NHÉ!\"",
+       "at": {
+        "line": "L0010",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "duration": 3.2
+      },
+      {
+       "type": "animal",
+       "prop_id": "mit",
+       "behavior": "flap",
+       "at": {
+        "shot_time": 0.3
+       },
+       "duration": 2.0
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_reveal_01",
+       "at": {
+        "line": "L0010",
+        "edge": "end",
+        "offset": -0.6
+       },
+       "volume": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh07",
+     "camera": {
+      "preset": "cam_wide",
+      "camera_point": "establishing_back"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0011",
+       "speaker": "zoe",
+       "text": "Bạn đã có đủ manh mối. Ai đã mở lồng? Tạm dừng video và đoán đi!",
+       "emotion": "exp_smug"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "TẠM DỪNG VÀ ĐOÁN!",
+       "subtext": "Ai đã mở lồng chim?",
+       "at": {
+        "shot_time": 0.4
+       },
+       "duration": 3.4
+      },
+      {
+       "type": "action",
+       "target": "zoe",
+       "action": "act_think_chin",
+       "at": {
+        "line": "L0011",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "loop": true,
+       "until": {
+        "line": "L0011",
+        "edge": "end",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "shot_time": 0.3
+       },
+       "volume": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh08",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "zoe"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0012",
+       "speaker": "zoe",
+       "text": "Vẹt chỉ nhại câu nó nghe nhiều lần, ở rất gần.",
+       "emotion": "exp_determined"
+      },
+      {
+       "line_id": "L0013",
+       "speaker": "zoe",
+       "text": "\"Hai hộp\" là câu cửa miệng của anh Tùng. Anh không chỉ đứng ở quầy!",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "zoe",
+       "action": "act_point",
+       "at": {
+        "line": "L0013",
+        "word": 8
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_suspense_hit_01",
+       "at": {
+        "line": "L0013",
+        "word": 8
+       },
+       "volume": 0.8
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh09",
+     "camera": {
+      "preset": "cam_reaction",
+      "target": "leo"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0014",
+       "speaker": "leo",
+       "text": "Thôi được rồi... Sáng nào anh cũng lén cho Mít ăn hạt hướng dương.",
+       "emotion": "exp_embarrassed"
+      },
+      {
+       "line_id": "L0015",
+       "speaker": "leo",
+       "text": "Hôm nay vội quá, anh quên cài chốt lồng.",
+       "emotion": "exp_embarrassed"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_scratch_head",
+       "at": {
+        "line": "L0014",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_cover_face",
+       "at": {
+        "line": "L0015",
+        "edge": "end",
+        "offset": -0.4
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh10",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "elena"
+     },
+     "min_duration": 3.0,
+     "lines": [
+      {
+       "line_id": "L0016",
+       "speaker": "elena",
+       "text": "Vậy ra con vẹt quý anh nhất tiệm đấy!",
+       "emotion": "exp_laughing"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "elena",
+       "action": "act_laugh",
+       "at": {
+        "line": "L0016",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "layer": "additive",
+       "loop": true,
+       "until": {
+        "line": "L0016",
+        "edge": "end",
+        "offset": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh11",
+     "camera": {
+      "preset": "cam_wide",
+      "camera_point": "establishing_back"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0017",
+       "speaker": "zoe",
+       "text": "Vụ án khép lại. Còn Mít thì có thêm một người bạn.",
+       "emotion": "exp_very_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "VỤ ÁN KHÉP LẠI",
+       "subtext": "Thám tử Zoe",
+       "at": {
+        "shot_time": 0.6
+       },
+       "duration": 3.0
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_success_01",
+       "at": {
+        "shot_time": 0.5
+       },
+       "volume": 0.8
+      },
+      {
+       "type": "action",
+       "target": "zoe",
+       "action": "act_ual2_yes",
+       "at": {
+        "shot_time": 0.6
+       }
+      },
+      {
+       "type": "action",
+       "target": "elena",
+       "action": "act_clap",
+       "at": {
+        "shot_time": 0.8
+       }
+      },
+      {
+       "type": "action",
+       "target": "leo",
+       "action": "act_wave",
+       "at": {
+        "shot_time": 1.0
+       },
+       "layer": "arm_r"
+      },
+      {
+       "type": "animal",
+       "prop_id": "mit",
+       "behavior": "flap",
+       "at": {
+        "shot_time": 0.5
+       },
+       "duration": 2.5
+      },
+      {
+       "type": "bgm_change",
+       "at": {
+        "shot_time": 0.4
+       },
+       "bgm": {
+        "id": "bgm_victory_01",
+        "volume": 0.35,
+        "fade_in": 0.8
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

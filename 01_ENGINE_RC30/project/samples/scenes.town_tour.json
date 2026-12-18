@@ -1,0 +1,74 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": { "title": "A day in Brightvale", "language": "en", "aspect": "16:9", "resolution": "1080p", "fps": 30, "subtitles": "word" },
+  "narrator": { "voice": "voc_narrator_01", "display_name": "Narrator" },
+  "cast": [
+    { "cast_id": "ari", "character": "chr_ari", "display_name": "ARI", "role": "NEW IN TOWN", "voice": "voc_ari" },
+    { "cast_id": "mina", "character": "chr_mina", "display_name": "MINA", "role": "TOUR GUIDE", "voice": "voc_mina" },
+    { "cast_id": "leo", "character": "chr_leo", "display_name": "LEO", "role": "MAP COLLECTOR", "voice": "voc_ari" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001", "environment": "env_town_square_01", "time_of_day": "morning", "lighting": "lgt_day_soft",
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "placements": [
+        { "cast_id": "ari", "spot": "plaza_center", "facing": { "cast_id": "mina" }, "pose": "act_idle" },
+        { "cast_id": "mina", "spot": "bench_south", "pose": "act_sit", "expression": "exp_happy" },
+        { "cast_id": "leo", "spot": "fountain_north", "facing": { "cast_id": "ari" }, "pose": "act_idle" }
+      ],
+      "props": [ { "prop_id": "leo_map", "prop": "prp_map_01", "held_by": "leo", "hand": "right" } ],
+      "shots": [
+        { "shot_id": "sc001_sh01", "camera": { "preset": "cam_wide", "camera_point": "establishing_high", "move": "push_in" },
+          "lines": [ { "line_id": "L0001", "speaker": "narrator", "text": "Brightvale wakes up early, and so does its town square." } ],
+          "events": [ { "type": "overlay", "at": { "shot_time": 0.3 }, "overlay": "ovl_location_tag", "text": "BRIGHTVALE SQUARE", "subtext": "SATURDAY 9:00 AM", "duration": 2.6 } ] },
+        { "shot_id": "sc001_sh02", "camera": { "preset": "cam_two_shot", "target": "mina", "with": "ari" },
+          "lines": [ { "line_id": "L0002", "speaker": "mina", "text": "Welcome! I will show you the best places in town.", "emotion": "exp_happy" },
+                     { "line_id": "L0003", "speaker": "ari", "text": "Is that a real clock tower?", "emotion": "exp_surprised" } ],
+          "events": [ { "type": "action", "at": { "line": "L0002", "edge": "start" }, "target": "mina", "action": "act_stand_up" },
+                      { "type": "action", "at": { "line": "L0003", "edge": "start" }, "target": "ari", "action": "act_point" } ] },
+        { "shot_id": "sc001_sh03", "camera": { "preset": "cam_medium", "target": "leo" },
+          "lines": [ { "line_id": "L0004", "speaker": "leo", "text": "It is. And I have the map to prove it.", "emotion": "exp_laughing" } ],
+          "events": [ { "type": "overlay", "at": { "shot_time": 0.2 }, "overlay": "ovl_name_tag", "text": "LEO", "subtext": "MAP COLLECTOR", "duration": 2.0 },
+                      { "type": "move", "at": { "line": "L0004", "edge": "end" }, "target": "leo", "to": "library_door", "gait": "act_walk" } ] }
+      ]
+    },
+    {
+      "scene_id": "sc002", "environment": "env_bakery_01", "time_of_day": "noon",
+      "transition_in": { "id": "trn_whip", "duration": 0.3 },
+      "placements": [
+        { "cast_id": "ari", "spot": "shop_center", "facing": { "spot": "counter" }, "pose": "act_idle", "expression": "exp_happy" },
+        { "cast_id": "mina", "spot": "in_line", "pose": "act_idle" }
+      ],
+      "props": [ { "prop_id": "cake", "prop": "prp_cake_01", "slot": "counter_top" }, { "prop_id": "cup", "prop": "prp_cup_01", "slot": "booth_table" } ],
+      "shots": [
+        { "shot_id": "sc002_sh01", "camera": { "preset": "cam_wide", "camera_point": "establishing_back" },
+          "lines": [ { "line_id": "L0005", "speaker": "narrator", "text": "First stop: the bakery on the corner." } ],
+          "events": [ { "type": "move", "at": { "shot_time": 0.5 }, "target": "ari", "to": "counter", "gait": "act_walk" } ] },
+        { "shot_id": "sc002_sh02", "camera": { "preset": "cam_close_up", "target": "ari", "move": "push_in" },
+          "lines": [ { "line_id": "L0006", "speaker": "ari", "text": "One cinnamon roll, please!", "emotion": "exp_laughing" } ] },
+        { "shot_id": "sc002_sh03", "camera": { "preset": "cam_medium", "target": "mina" },
+          "lines": [ { "line_id": "L0007", "speaker": "mina", "text": "Let us sit by the window.", "emotion": "exp_happy" } ],
+          "events": [ { "type": "sit", "at": { "line": "L0007", "edge": "end" }, "target": "mina", "spot": "booth" } ] }
+      ]
+    },
+    {
+      "scene_id": "sc003", "environment": "env_park_01", "time_of_day": "evening", "lighting": "lgt_evening_warm",
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "placements": [
+        { "cast_id": "ari", "spot": "pond_bench", "pose": "act_sit" },
+        { "cast_id": "mina", "spot": "pond_bench", "pose": "act_sit", "expression": "exp_happy" },
+        { "cast_id": "leo", "spot": "dock_end", "facing": { "angle_deg": 180 }, "pose": "act_idle", "expression": "exp_surprised" }
+      ],
+      "props": [ { "prop_id": "leo_map2", "prop": "prp_map_01", "held_by": "leo", "hand": "right" } ],
+      "shots": [
+        { "shot_id": "sc003_sh01", "camera": { "preset": "cam_wide", "camera_point": "establishing_high", "move": "orbit_left" },
+          "lines": [ { "line_id": "L0008", "speaker": "narrator", "text": "By sunset, the tour ended at the pond." } ],
+          "events": [ { "type": "overlay", "at": { "shot_time": 0.3 }, "overlay": "ovl_location_tag", "text": "WILLOW POND", "subtext": "6:40 PM", "duration": 2.4 } ] },
+        { "shot_id": "sc003_sh02", "camera": { "preset": "cam_close_up", "target": "leo", "move": "handheld" },
+          "lines": [ { "line_id": "L0009", "speaker": "leo", "text": "Guys! The map has a secret page!", "emotion": "exp_surprised" } ],
+          "events": [ { "type": "action", "at": { "line": "L0009", "word": 1 }, "target": "leo", "action": "act_jump" },
+                      { "type": "overlay", "at": { "line": "L0009", "edge": "end" }, "overlay": "ovl_mission_panel", "text": "FIND THE SECRET PAGE", "subtext": "NEXT EPISODE", "duration": 2.4 } ] }
+      ]
+    }
+  ]
+}

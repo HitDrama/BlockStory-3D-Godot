@@ -1,0 +1,470 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "I Found 1,000,000 Robux in Blockville",
+  "language": "en",
+  "aspect": "9:16",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word",
+  "caption_style": "punch",
+  "caption_words": 2,
+  "voice_speed": 1.2
+ },
+ "director": {
+  "pace": "fast",
+  "cut_every": 1.7,
+  "hero": "tim",
+  "auto_acting": true
+ },
+ "narrator": {
+  "voice": "voc_hero_fast_01",
+  "display_name": "Tim"
+ },
+ "cast": [
+  {
+   "cast_id": "tim",
+   "character": "chr_tim",
+   "display_name": "TIM",
+   "role": "ME",
+   "voice": "voc_hero_fast_01"
+  },
+  {
+   "cast_id": "tony",
+   "character": "chr_tony",
+   "display_name": "OFFICER TONY",
+   "role": "CITY POLICE",
+   "voice": "voc_narrator_01"
+  },
+  {
+   "cast_id": "ava",
+   "character": "chr_ava",
+   "display_name": "AVA",
+   "role": "BANK TELLER",
+   "voice": "voc_woman_01"
+  },
+  {
+   "cast_id": "joe",
+   "character": "chr_grandpa_joe",
+   "display_name": "GRANDPA JOE",
+   "role": "???",
+   "voice": "voc_man_01"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "Found it",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "sidewalk_north",
+     "facing": {
+      "spot": "crosswalk_north"
+     },
+     "pose": "act_idle",
+     "expression": "exp_shocked"
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   },
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "tim",
+      "move": "push_in"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "I found a wallet on Main Street."
+      },
+      {
+       "line_id": "L0002",
+       "speaker": "narrator",
+       "text": "With one million Robux inside."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_location_tag",
+       "text": "BLOCKVILLE",
+       "subtext": "MAIN STREET",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.6
+      },
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_startled",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_reveal_01",
+       "at": {
+        "line": "L0002",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.6
+      }
+     ]
+    }
+   ],
+   "bgm": {
+    "id": "bgm_light_comedy_01",
+    "volume": 0.24,
+    "fade_in": 0.3
+   }
+  },
+  {
+   "scene_id": "sc002",
+   "title": "The bank",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "ava",
+     "spot": "bank_door",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "bank_door",
+     "facing": {
+      "cast_id": "ava"
+     },
+     "pose": "act_idle",
+     "expression": "exp_happy"
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   },
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "tim",
+      "with": "ava"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "tim",
+       "text": "Is this yours?",
+       "emotion": "exp_happy"
+      },
+      {
+       "line_id": "L0004",
+       "speaker": "ava",
+       "text": "Sir, this is a bank. Not a lost and found.",
+       "emotion": "exp_annoyed"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "ava",
+       "action": "act_cross_arms",
+       "at": {
+        "line": "L0004",
+        "edge": "start",
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "title": "The police",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "tony",
+     "spot": "police_door",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_determined"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "police_door",
+     "facing": {
+      "cast_id": "tony"
+     },
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   },
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_over_shoulder",
+      "target": "tony",
+      "with": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "tony",
+       "text": "A million Robux? Nobody in Blockville is that rich.",
+       "emotion": "exp_suspicious"
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "overlay": "ovl_name_tag",
+       "text": "OFFICER TONY",
+       "subtext": "CITY POLICE",
+       "at": {
+        "shot_time": 0.2
+       },
+       "duration": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc004",
+   "title": "The park",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "joe",
+     "spot": "park_bench_1",
+     "facing": {
+      "cast_id": "tim"
+     },
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "tim",
+     "spot": "park_fountain",
+     "facing": {
+      "cast_id": "joe"
+     },
+     "pose": "act_idle",
+     "expression": "exp_curious"
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   },
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_medium",
+      "target": "joe",
+      "with": "tim"
+     },
+     "min_duration": 1.6,
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "joe",
+       "text": "That's mine. I dropped it in 1985.",
+       "emotion": "exp_smile"
+      },
+      {
+       "line_id": "L0007",
+       "speaker": "tim",
+       "text": "NINETEEN EIGHTY FIVE?!",
+       "emotion": "exp_shocked"
+      }
+     ],
+     "events": [
+      {
+       "type": "sfx",
+       "sound": "sfx_comedy_hit_01",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.7
+      },
+      {
+       "type": "camera_shake",
+       "at": {
+        "line": "L0007",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "intensity": 0.35,
+       "duration": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc005",
+   "title": "The news",
+   "environment": "env_city_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_day_soft",
+   "weather": "wth_clear",
+   "ambient": {
+    "id": "amb_street_day_01",
+    "volume": 0.3
+   },
+   "transition_in": {
+    "id": "trn_zoom",
+    "duration": 0.25
+   },
+   "placements": [
+    {
+     "cast_id": "tim",
+     "spot": "news_door",
+     "facing": {
+      "spot": "crosswalk_north"
+     },
+     "pose": "act_idle",
+     "expression": "exp_very_happy"
+    }
+   ],
+   "background": {
+    "traffic": 4,
+    "pedestrians": 6,
+    "birds": 4
+   },
+   "shots": [
+    {
+     "shot_id": "sc005_sh01",
+     "camera": {
+      "preset": "cam_low_angle",
+      "target": "tim"
+     },
+     "min_duration": 2.2,
+     "hold_after": 0.5,
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "narrator",
+       "text": "Now I'm on the news. And Grandpa wants a reward."
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "target": "tim",
+       "action": "act_cheer",
+       "at": {
+        "line": "L0008",
+        "edge": "start",
+        "offset": 0.0
+       }
+      },
+      {
+       "type": "sfx",
+       "sound": "sfx_success_01",
+       "at": {
+        "line": "L0008",
+        "edge": "start",
+        "offset": 0.0
+       },
+       "volume": 0.5
+      },
+      {
+       "type": "overlay",
+       "overlay": "ovl_mission_panel",
+       "text": "PART 2",
+       "subtext": "Follow for more",
+       "at": {
+        "line": "L0008",
+        "edge": "end",
+        "offset": -0.2
+       },
+       "duration": 1.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

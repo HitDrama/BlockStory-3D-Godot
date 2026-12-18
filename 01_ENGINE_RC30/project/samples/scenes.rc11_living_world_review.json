@@ -1,0 +1,241 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {
+    "title": "RC11 - Living World Review",
+    "language": "vi",
+    "aspect": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "subtitles": "none"
+  },
+  "cast": [
+    {
+      "cast_id": "ari",
+      "character": "chr_ari",
+      "display_name": "Ari",
+      "role": "Character review",
+      "voice": "voc_ari"
+    },
+    {
+      "cast_id": "mina",
+      "character": "chr_mina",
+      "display_name": "Mina",
+      "role": "Character review",
+      "voice": "voc_mina"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "title": "Pho co xe va nguoi di duong",
+      "environment": "env_street_01",
+      "time_of_day": "morning",
+      "weather": "wth_clear",
+      "lighting": "lgt_day_soft",
+      "background": {
+        "birds": 8,
+        "traffic": 6,
+        "pedestrians": 4,
+        "wind": 0.25,
+        "seed": 111
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "sidewalk_a",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "bus_stop_bench",
+          "pose": "act_sit",
+          "expression": "exp_neutral"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": {
+            "preset": "cam_establishing",
+            "target": "sidewalk_b",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "title": "Cong vien co vit va mat nuoc",
+      "environment": "env_park_01",
+      "time_of_day": "afternoon",
+      "weather": "wth_windy",
+      "lighting": "lgt_cinema_park",
+      "background": {
+        "birds": 8,
+        "pedestrians": 3,
+        "waterbirds": 4,
+        "water_ripples": true,
+        "wind": 0.6,
+        "seed": 112
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "pond_bench",
+          "pose": "act_sit",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "path_bench",
+          "pose": "act_sit",
+          "expression": "exp_neutral"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": {
+            "preset": "cam_establishing",
+            "target": "dock_end",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "pond_bench",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc002_sh03",
+          "camera": {
+            "preset": "cam_high_angle",
+            "target": "dock_end",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        }
+      ]
+    },
+    {
+      "scene_id": "sc003",
+      "title": "Sieu thi co khach nen",
+      "environment": "env_supermarket_01",
+      "time_of_day": "afternoon",
+      "weather": "wth_clear",
+      "lighting": "lgt_cinema_market",
+      "background": {
+        "birds": 0,
+        "traffic": 0,
+        "pedestrians": 4,
+        "seed": 113
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "shelf_01",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "shelf_02",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc003_sh01",
+          "camera": {
+            "preset": "cam_establishing",
+            "target": "store_front",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc003_sh02",
+          "camera": {
+            "preset": "cam_two_shot",
+            "target": "ari",
+            "depth_of_field": false,
+            "with": "mina"
+          },
+          "min_duration": 4.0
+        }
+      ]
+    },
+    {
+      "scene_id": "sc004",
+      "title": "Pho trong mua",
+      "environment": "env_street_01",
+      "time_of_day": "evening",
+      "weather": "wth_rain_heavy",
+      "lighting": "lgt_evening_warm",
+      "background": {
+        "birds": 0,
+        "traffic": 4,
+        "pedestrians": 1,
+        "wind": 0.7,
+        "seed": 114
+      },
+      "placements": [
+        {
+          "cast_id": "ari",
+          "spot": "sidewalk_a",
+          "pose": "act_idle",
+          "expression": "exp_neutral"
+        },
+        {
+          "cast_id": "mina",
+          "spot": "bus_stop_bench",
+          "pose": "act_sit",
+          "expression": "exp_neutral"
+        }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc004_sh01",
+          "camera": {
+            "preset": "cam_establishing",
+            "target": "sidewalk_b",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        },
+        {
+          "shot_id": "sc004_sh02",
+          "camera": {
+            "preset": "cam_wide",
+            "target": "ari",
+            "depth_of_field": false
+          },
+          "min_duration": 4.0
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "auto_ambient": true,
+    "auto_foley": true,
+    "auto_sfx": true,
+    "music_duck_db": -10
+  }
+}

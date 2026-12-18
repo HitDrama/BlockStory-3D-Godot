@@ -1,0 +1,277 @@
+{
+ "schema": "blockstory.scenes/1",
+ "project": {
+  "title": "RC19 — Layered actions (walk + wave)",
+  "language": "vi",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "none"
+ },
+ "director": {
+  "camera_safety": true,
+  "quality_review": true,
+  "protect_action_time": true,
+  "master_audio": true
+ },
+ "cast": [
+  {
+   "cast_id": "dad",
+   "character": "chr_marco",
+   "display_name": "Bố Minh",
+   "voice": "voc_ari",
+   "appearance": {
+    "body_type": "muscular",
+    "height_scale": 1.1,
+    "shirt": "#314e70",
+    "shirt_style": "tshirt",
+    "hair_color": "#30221d",
+    "sleeves": "short",
+    "accessories": []
+   }
+  },
+  {
+   "cast_id": "grandma",
+   "character": "chr_elena",
+   "display_name": "Bà Mai",
+   "voice": "voc_mina",
+   "appearance": {
+    "body_type": "elder",
+    "height_scale": 0.85,
+    "shirt_style": "apron",
+    "shirt": "#82609d",
+    "hair_style": "bun",
+    "hair_color": "#dddddd",
+    "accessories": [
+     "glasses"
+    ]
+   }
+  },
+  {
+   "cast_id": "child",
+   "character": "chr_ari",
+   "display_name": "Nam",
+   "voice": "voc_ari",
+   "appearance": {
+    "body_type": "child",
+    "height_scale": 0.65,
+    "shirt": "#e3aa40"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "title": "RC19: vừa đi vừa vẫy tay",
+   "environment": "env_park_01",
+   "time_of_day": "noon",
+   "lighting": "lgt_rc12_day",
+   "world": {
+    "items": [
+     {
+      "id": "world_route_table",
+      "piece": "world_table",
+      "position": [
+       12,
+       0,
+       10
+      ],
+      "color": "#aa8356"
+     }
+    ],
+    "stand_spots": [
+     {
+      "id": "world_route_start",
+      "position": [
+       9.0,
+       0,
+       10
+      ],
+      "facing_deg": 90
+     },
+     {
+      "id": "world_route_end",
+      "position": [
+       15.0,
+       0,
+       10
+      ],
+      "facing_deg": -90
+     },
+     {
+      "id": "world_child_spot",
+      "position": [
+       12,
+       0,
+       7.0
+      ],
+      "facing_deg": 0
+     }
+    ]
+   },
+   "placements": [
+    {
+     "cast_id": "dad",
+     "spot": "world_route_start",
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    },
+    {
+     "cast_id": "child",
+     "spot": "world_child_spot",
+     "pose": "act_idle",
+     "expression": "exp_neutral"
+    }
+   ],
+   "props": [],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_wide",
+      "target": "dad",
+      "depth_of_field": false
+     },
+     "min_duration": 7,
+     "events": [
+      {
+       "type": "move",
+       "target": "dad",
+       "to": "world_route_end",
+       "gait": "act_walk",
+       "at": {
+        "shot_time": 0.3
+       }
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_wave",
+       "layer": "arm_r",
+       "loop": true,
+       "at": {
+        "shot_time": 1.0
+       },
+       "until": {
+        "shot_time": 4.2
+       },
+       "blend_in": 0.35,
+       "blend_out": 0.45
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_look_around",
+       "layer": "head",
+       "at": {
+        "shot_time": 4.0
+       },
+       "until": {
+        "shot_time": 6.5
+       },
+       "loop": true
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_cheer",
+       "layer": "upper",
+       "loop": true,
+       "at": {
+        "shot_time": 0.8
+       },
+       "until": {
+        "shot_time": 3.6
+       }
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_laugh",
+       "layer": "additive",
+       "loop": true,
+       "at": {
+        "shot_time": 3.4
+       },
+       "until": {
+        "shot_time": 6.4
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_full",
+      "target": "dad",
+      "depth_of_field": false
+     },
+     "min_duration": 5,
+     "events": [
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_hands_on_hips",
+       "at": {
+        "shot_time": 0.2
+       },
+       "loop": true,
+       "until": {
+        "shot_time": 4.8
+       }
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_point",
+       "layer": "arm_l",
+       "at": {
+        "shot_time": 1.0
+       },
+       "blend_in": 0.3,
+       "blend_out": 0.4
+      },
+      {
+       "type": "action",
+       "target": "dad",
+       "action": "act_nod",
+       "layer": "head",
+       "at": {
+        "shot_time": 2.6
+       }
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_full",
+      "target": "child",
+      "depth_of_field": false
+     },
+     "min_duration": 4,
+     "events": [
+      {
+       "type": "move",
+       "target": "child",
+       "to": "world_route_start",
+       "gait": "act_run",
+       "at": {
+        "shot_time": 0.3
+       }
+      },
+      {
+       "type": "action",
+       "target": "child",
+       "action": "act_raise_hand",
+       "layer": "arm_r",
+       "at": {
+        "shot_time": 0.6
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

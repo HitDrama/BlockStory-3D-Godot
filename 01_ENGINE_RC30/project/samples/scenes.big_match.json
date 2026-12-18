@@ -1,0 +1,716 @@
+{
+ "schema": "blockstory.scenes/1",
+ "narrator": {
+  "voice": "voc_narrator_01",
+  "display_name": "Narrator"
+ },
+ "project": {
+  "title": "Big match",
+  "language": "en",
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 30,
+  "subtitles": "word"
+ },
+ "cast": [
+  {
+   "cast_id": "ari",
+   "character": "chr_ari",
+   "display_name": "ARI",
+   "role": "PLAYER",
+   "voice": "voc_ari"
+  },
+  {
+   "cast_id": "mina",
+   "character": "chr_mina",
+   "display_name": "MINA",
+   "role": "CAPTAIN",
+   "voice": "voc_mina"
+  },
+  {
+   "cast_id": "leo",
+   "character": "chr_leo",
+   "display_name": "LEO",
+   "role": "RIVAL",
+   "voice": "voc_ari"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sc001",
+   "environment": "env_park_01",
+   "time_of_day": "morning",
+   "weather": "wth_clear",
+   "background": {
+    "pedestrians": 2,
+    "birds": 6,
+    "seed": 12
+   },
+   "transition_in": {
+    "id": "trn_fade_in",
+    "duration": 1.0
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "park_path",
+     "pose": "act_idle",
+     "expression": "exp_worried"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "playground",
+     "pose": "act_idle",
+     "expression": "exp_annoyed",
+     "facing": {
+      "cast_id": "ari"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc001_sh01",
+     "camera": {
+      "preset": "cam_establishing",
+      "target": "playground"
+     },
+     "min_duration": 3.6,
+     "lines": [
+      {
+       "line_id": "L0001",
+       "speaker": "narrator",
+       "text": "Saturday morning. The big match is today."
+      }
+     ],
+     "events": [
+      {
+       "type": "overlay",
+       "at": {
+        "shot_time": 0.6
+       },
+       "overlay": "ovl_location_tag",
+       "text": "MAPLE PARK",
+       "subtext": "Saturday, 8:00 AM",
+       "duration": 2.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh02",
+     "camera": {
+      "preset": "cam_tracking",
+      "target": "ari"
+     },
+     "min_duration": 4.5,
+     "lines": [
+      {
+       "line_id": "L0002",
+       "speaker": "ari",
+       "text": "I can't be late! Not today!",
+       "emotion": "exp_worried"
+      }
+     ],
+     "events": [
+      {
+       "type": "move",
+       "at": {
+        "shot_time": 0.1
+       },
+       "target": "ari",
+       "to": "playground",
+       "gait": "act_run"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.4
+       },
+       "vfx": "vfx_speed_lines",
+       "target": "ari",
+       "duration": 3.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh03",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "mina",
+      "with": "ari"
+     },
+     "lines": [
+      {
+       "line_id": "L0003",
+       "speaker": "mina",
+       "text": "You're late. Again.",
+       "emotion": "exp_annoyed"
+      },
+      {
+       "line_id": "L0004",
+       "speaker": "ari",
+       "text": "Sorry! I was thinking about breakfast.",
+       "emotion": "exp_embarrassed"
+      }
+     ],
+     "events": [
+      {
+       "type": "look_at",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "mina",
+       "look": {
+        "cast_id": "ari"
+       }
+      },
+      {
+       "type": "look_at",
+       "at": {
+        "shot_time": 0.0
+       },
+       "target": "ari",
+       "look": {
+        "cast_id": "mina"
+       }
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.2
+       },
+       "vfx": "vfx_sweat",
+       "target": "ari",
+       "duration": 2.6
+      },
+      {
+       "type": "action",
+       "at": {
+        "line": "L0004",
+        "edge": "start"
+       },
+       "target": "ari",
+       "action": "act_scratch_head"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh04",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari",
+      "with": "mina"
+     },
+     "lines": [
+      {
+       "line_id": "L0005",
+       "speaker": "ari",
+       "text": "My grandma's banh chung. So good.",
+       "emotion": "exp_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.1
+       },
+       "vfx": "vfx_thought_bubble",
+       "target": "ari",
+       "item": "prp_banh_chung_01",
+       "duration": 3.0
+      },
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.1
+       },
+       "target": "ari",
+       "action": "act_think_chin"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc001_sh05",
+     "camera": {
+      "preset": "cam_over_shoulder",
+      "target": "mina",
+      "with": "ari"
+     },
+     "lines": [
+      {
+       "line_id": "L0006",
+       "speaker": "mina",
+       "text": "Banh chung? Focus, Ari!",
+       "emotion": "exp_angry"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.15
+       },
+       "vfx": "vfx_anger",
+       "target": "mina",
+       "duration": 2.2
+      },
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.15
+       },
+       "target": "mina",
+       "action": "act_hands_on_hips"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc002",
+   "environment": "env_sports_yard_01",
+   "time_of_day": "afternoon",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 4,
+    "seed": 21
+   },
+   "transition_in": {
+    "id": "trn_whip",
+    "duration": 0.4
+   },
+   "placements": [
+    {
+     "cast_id": "leo",
+     "spot": "court_center",
+     "pose": "act_hands_on_hips",
+     "expression": "exp_smug",
+     "facing": {
+      "cast_id": "ari"
+     }
+    },
+    {
+     "cast_id": "ari",
+     "spot": "court_center",
+     "pose": "act_idle",
+     "expression": "exp_determined",
+     "facing": {
+      "cast_id": "leo"
+     }
+    },
+    {
+     "cast_id": "mina",
+     "spot": "court_center",
+     "pose": "act_idle",
+     "expression": "exp_determined",
+     "facing": {
+      "cast_id": "leo"
+     }
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "ball",
+     "prop": "prp_basketball_01",
+     "held_by": "ari",
+     "hand": "right"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc002_sh01",
+     "camera": {
+      "preset": "cam_low_angle",
+      "target": "leo"
+     },
+     "lines": [
+      {
+       "line_id": "L0007",
+       "speaker": "leo",
+       "text": "Ready to lose, little team?",
+       "emotion": "exp_smug"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.1
+       },
+       "vfx": "vfx_text_overlay",
+       "text": "The big match",
+       "duration": 1.8,
+       "position": "top_center"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh02",
+     "camera": {
+      "preset": "cam_three_shot",
+      "target": "mina",
+      "group": [
+       "ari",
+       "leo"
+      ]
+     },
+     "lines": [
+      {
+       "line_id": "L0008",
+       "speaker": "mina",
+       "text": "Ten seconds left. We need one point.",
+       "emotion": "exp_determined"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_countdown",
+       "value_from": 10,
+       "value_to": 0,
+       "duration": 3.4,
+       "position": "top_right"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh03",
+     "camera": {
+      "preset": "cam_punch_zoom",
+      "target": "ari",
+      "punch_at": 0.25
+     },
+     "min_duration": 2.6,
+     "lines": [
+      {
+       "line_id": "L0009",
+       "speaker": "ari",
+       "text": "Watch this!",
+       "emotion": "exp_excited"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.3
+       },
+       "vfx": "vfx_exclaim",
+       "target": "ari",
+       "duration": 1.6
+      },
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 1.2
+       },
+       "target": "ari",
+       "action": "act_throw"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh04",
+     "camera": {
+      "preset": "cam_orbit",
+      "target": "ari"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0010",
+       "speaker": "narrator",
+       "text": "Three, two, one... he scored!"
+      }
+     ],
+     "events": [
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.4
+       },
+       "target": "ari",
+       "action": "act_celebrate",
+       "loop": true,
+       "until": {
+        "line": "L0010",
+        "edge": "end"
+       }
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.4
+       },
+       "vfx": "vfx_sparkle",
+       "target": "ari",
+       "duration": 3.4
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.3
+       },
+       "vfx": "vfx_chart",
+       "text": "Score",
+       "values": [
+        21,
+        20
+       ],
+       "labels": [
+        "Ari & Mina",
+        "Leo"
+       ],
+       "duration": 3.4,
+       "position": "left"
+      }
+     ]
+    },
+    {
+     "shot_id": "sc002_sh05",
+     "camera": {
+      "preset": "cam_reaction",
+      "target": "leo",
+      "with": "ari"
+     },
+     "min_duration": 2.0,
+     "lines": [
+      {
+       "line_id": "L0011",
+       "speaker": "leo",
+       "text": "No way!",
+       "emotion": "exp_shocked"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_surprise",
+       "target": "leo",
+       "duration": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc003",
+   "environment": "env_park_01",
+   "time_of_day": "dawn",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 3,
+    "seed": 5
+   },
+   "transition_in": {
+    "id": "trn_flashback",
+    "duration": 1.2
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "playground",
+     "pose": "act_idle",
+     "expression": "exp_tired"
+    }
+   ],
+   "props": [
+    {
+     "prop_id": "ball2",
+     "prop": "prp_basketball_01",
+     "held_by": "ari",
+     "hand": "right"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc003_sh01",
+     "camera": {
+      "preset": "cam_high_angle",
+      "target": "ari"
+     },
+     "lines": [
+      {
+       "line_id": "L0012",
+       "speaker": "narrator",
+       "text": "Every morning, for a whole month, he practiced alone."
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_flashback",
+       "duration": 30
+      },
+      {
+       "type": "action",
+       "at": {
+        "shot_time": 0.3
+       },
+       "target": "ari",
+       "action": "act_throw",
+       "loop": true
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 1.0
+       },
+       "vfx": "vfx_sweat",
+       "target": "ari",
+       "duration": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc004",
+   "environment": "env_sports_yard_01",
+   "time_of_day": "sunset",
+   "weather": "wth_clear",
+   "background": {
+    "birds": 6,
+    "seed": 21
+   },
+   "transition_in": {
+    "id": "trn_day_to_night",
+    "duration": 3.0
+   },
+   "placements": [
+    {
+     "cast_id": "ari",
+     "spot": "court_bench",
+     "pose": "act_sit",
+     "expression": "exp_very_happy"
+    },
+    {
+     "cast_id": "mina",
+     "spot": "court_bench",
+     "pose": "act_sit",
+     "expression": "exp_happy"
+    }
+   ],
+   "shots": [
+    {
+     "shot_id": "sc004_sh01",
+     "camera": {
+      "preset": "cam_crane",
+      "target": "court_bench"
+     },
+     "min_duration": 4.2,
+     "lines": [
+      {
+       "line_id": "L0013",
+       "speaker": "narrator",
+       "text": "The sun went down on a perfect day."
+      }
+     ],
+     "events": []
+    },
+    {
+     "shot_id": "sc004_sh02",
+     "camera": {
+      "preset": "cam_two_shot",
+      "target": "mina",
+      "with": "ari"
+     },
+     "min_duration": 4.0,
+     "lines": [
+      {
+       "line_id": "L0014",
+       "speaker": "mina",
+       "text": "Coach just texted us. Look!",
+       "emotion": "exp_excited"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.3
+       },
+       "vfx": "vfx_phone_screen",
+       "text": "Coach",
+       "lines": [
+        "Great game today!",
+        "Prize money is yours.",
+        "> Thanks, coach!"
+       ],
+       "duration": 3.6,
+       "position": "right"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 1.2
+       },
+       "vfx": "vfx_heart",
+       "target": "mina",
+       "duration": 2.6
+      }
+     ]
+    },
+    {
+     "shot_id": "sc004_sh03",
+     "camera": {
+      "preset": "cam_medium_close",
+      "target": "ari",
+      "with": "mina"
+     },
+     "min_duration": 3.6,
+     "lines": [
+      {
+       "line_id": "L0015",
+       "speaker": "ari",
+       "text": "Prize money? Then... banh chung for everyone!",
+       "emotion": "exp_very_happy"
+      }
+     ],
+     "events": [
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.0
+       },
+       "vfx": "vfx_money",
+       "value_from": 0,
+       "value_to": 500000,
+       "text": "đ",
+       "duration": 2.4,
+       "position": "top_left"
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 0.2
+       },
+       "vfx": "vfx_idea",
+       "target": "ari",
+       "duration": 1.4
+      },
+      {
+       "type": "vfx",
+       "at": {
+        "shot_time": 1.6
+       },
+       "vfx": "vfx_thought_bubble",
+       "target": "ari",
+       "item": "prp_banh_chung_01",
+       "duration": 2.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

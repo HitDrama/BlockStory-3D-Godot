@@ -1,0 +1,174 @@
+{
+ "schema": "blockstory.asset_pack/1",
+ "pack": {
+  "pack_id": "demo_robot",
+  "name": {
+   "vi": "Robot Bíp + đồ vật GLB mẫu",
+   "en": "Beep robot + sample GLB props"
+  },
+  "version": "1.0.0",
+  "author": "BlockStory",
+  "description": "Gói tài nguyên GLB mẫu cho V0.18"
+ },
+ "assets": [
+  {
+   "id": "chr_usr_robot",
+   "type": "character",
+   "file": "robot.glb",
+   "name": {
+    "vi": "Robot Bíp",
+    "en": "Beep the robot"
+   },
+   "license": {
+    "spdx": "CC0-1.0",
+    "author": "BlockStory",
+    "source": "Tạo bằng bs_dev/gen_demo_pack.py (tài sản tự làm)"
+   },
+   "ai_hint": "Robot thân kim loại (GLB tách phần theo rig blocky_v1), đầu khối có mặt biểu cảm; làm được mọi hành động như nhân vật khác.",
+   "tags": [
+    "robot",
+    "sci-fi"
+   ],
+   "forward": "+Z",
+   "height_m": 1.9,
+   "rig_map": "blockstory_parts",
+   "keep_face": true,
+   "appearance": {
+    "skin": "#b8c4cf",
+    "hair_style": "bald",
+    "eye_color": "#1f6fa8"
+   }
+  },
+  {
+   "id": "prp_usr_street_lamp",
+   "type": "prop",
+   "file": "street_lamp.glb",
+   "name": {
+    "vi": "Cột đèn cổ",
+    "en": "Old street lamp"
+   },
+   "license": {
+    "spdx": "CC0-1.0",
+    "author": "BlockStory",
+    "source": "Tạo bằng bs_dev/gen_demo_pack.py (tài sản tự làm)"
+   },
+   "ai_hint": "Cột đèn đường cao 3,2 m, bóng sáng; đặt cạnh vỉa hè.",
+   "tags": [
+    "street",
+    "light"
+   ],
+   "forward": "+Z",
+   "height_m": 3.2
+  },
+  {
+   "id": "prp_usr_windmill",
+   "type": "prop",
+   "file": "windmill.glb",
+   "name": {
+    "vi": "Cối xay gió",
+    "en": "Windmill"
+   },
+   "license": {
+    "spdx": "CC0-1.0",
+    "author": "BlockStory",
+    "source": "Tạo bằng bs_dev/gen_demo_pack.py (tài sản tự làm)"
+   },
+   "ai_hint": "Cối xay gió nhỏ cao 4 m, cánh quay liên tục (hoạt ảnh 'spin' trong GLB).",
+   "tags": [
+    "farm",
+    "animated"
+   ],
+   "forward": "+Z",
+   "height_m": 4.0,
+   "anim": "spin"
+  },
+  {
+   "id": "prp_usr_mailbox",
+   "type": "prop",
+   "generator": {
+    "kind": "blockstory_parts",
+    "parts": [
+     {
+      "shape": "box",
+      "size": [
+       0.1,
+       0.9,
+       0.1
+      ],
+      "center": [
+       0,
+       0.45,
+       0
+      ],
+      "color": "#3a4252"
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.42,
+       0.34,
+       0.56
+      ],
+      "center": [
+       0,
+       1.02,
+       0
+      ],
+      "color": "#d0322b"
+     },
+     {
+      "shape": "cylinder",
+      "radius": 0.21,
+      "height": 0.56,
+      "center": [
+       0,
+       1.19,
+       0
+      ],
+      "axis": "z",
+      "color": "#d0322b"
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.04,
+       0.22,
+       0.12
+      ],
+      "center": [
+       0.23,
+       1.25,
+       0.1
+      ],
+      "color": "#f2b51c"
+     },
+     {
+      "shape": "sphere",
+      "radius": 0.04,
+      "center": [
+       0,
+       1.05,
+       0.29
+      ],
+      "color": "#3a4252"
+     }
+    ]
+   },
+   "name": {
+    "vi": "Hòm thư đỏ",
+    "en": "Red mailbox"
+   },
+   "license": {
+    "spdx": "CC0-1.0",
+    "author": "BlockStory",
+    "source": "Tạo bằng bs_dev/gen_demo_pack.py (tài sản tự làm)"
+   },
+   "ai_hint": "Hòm thư đỏ trên cột (tạo bằng generator khai báo, không cần file 3D).",
+   "tags": [
+    "street",
+    "small"
+   ],
+   "height_m": 1.3
+  }
+ ]
+}

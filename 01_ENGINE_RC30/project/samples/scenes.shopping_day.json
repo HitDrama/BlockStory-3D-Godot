@@ -1,0 +1,94 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": {"title": "Shopping day", "language": "en", "aspect": "16:9", "resolution": "1080p", "fps": 30, "subtitles": "word"},
+  "narrator": {"voice": "voc_narrator_01", "display_name": "Narrator"},
+  "cast": [
+    {"cast_id": "ari", "character": "chr_ari", "display_name": "ARI", "role": "SHOPPER", "voice": "voc_ari"},
+    {"cast_id": "mina", "character": "chr_mina", "display_name": "MINA", "role": "CASHIER", "voice": "voc_mina"},
+    {"cast_id": "leo", "character": "chr_leo", "display_name": "LEO", "role": "CART DRIVER", "voice": "voc_ari"}
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001",
+      "environment": "env_supermarket_01",
+      "time_of_day": "morning",
+      "transition_in": {"id": "trn_fade_black", "duration": 0.6},
+      "placements": [
+        {"cast_id": "ari", "spot": "shelf_02", "pose": "act_idle"},
+        {"cast_id": "mina", "spot": "cashier_01", "pose": "act_idle", "expression": "exp_happy"},
+        {"cast_id": "leo", "spot": "cart_handle", "pose": "act_idle"}
+      ],
+      "props": [
+        {"prop_id": "basket", "prop": "prp_shopping_basket_01", "held_by": "ari", "hand": "left"},
+        {"prop_id": "cash", "prop": "prp_cash_01", "held_by": "ari", "hand": "right"},
+        {"prop_id": "water", "prop": "prp_water_bottle_01", "slot": "shelf_02_item"},
+        {"prop_id": "cart", "prop": "prp_shopping_cart_01", "spot": "cart_bay", "facing_deg": 0}
+      ],
+      "shots": [
+        {"shot_id": "sc001_sh01", "camera": {"preset": "cam_wide", "camera_point": "front_wide"}, "min_duration": 4.5,
+         "lines": [{"line_id": "L0001", "speaker": "narrator", "text": "Saturday morning. The supermarket is busy."}],
+         "events": [
+           {"type": "overlay", "at": {"shot_time": 0.3}, "overlay": "ovl_location_tag", "text": "SUPERMARKET", "subtext": "9:00 AM", "duration": 2.5},
+           {"type": "prop_attach", "at": {"shot_time": 0.4}, "target": "leo", "prop_id": "cart", "hand": "both"},
+           {"type": "move", "at": {"shot_time": 1.0}, "target": "leo", "to": "cart_stop"}
+         ]},
+        {"shot_id": "sc001_sh02", "camera": {"preset": "cam_medium", "target": "ari"}, "min_duration": 3.2,
+         "lines": [{"line_id": "L0002", "speaker": "ari", "text": "Cold water for the hot weekend.", "emotion": "exp_happy"}],
+         "events": [
+           {"type": "prop_detach", "at": {"line": "L0002", "edge": "start"}, "target": "ari", "prop_id": "cash", "to": "basket"},
+           {"type": "prop_attach", "at": {"line": "L0002", "word": 3}, "target": "ari", "prop_id": "water", "hand": "right"},
+           {"type": "prop_detach", "at": {"line": "L0002", "edge": "end", "offset": 0.3}, "target": "ari", "prop_id": "water", "to": "basket"}
+         ]},
+        {"shot_id": "sc001_sh03", "camera": {"preset": "cam_medium", "target": "leo"}, "min_duration": 6.0,
+         "lines": [{"line_id": "L0003", "speaker": "leo", "text": "This cart is faster than my car!", "emotion": "exp_excited"}],
+         "events": [
+           {"type": "move", "at": {"shot_time": 0.2}, "target": "ari", "to": "checkout_01", "gait": "act_walk_fast"},
+           {"type": "action", "at": {"line": "L0003", "edge": "end"}, "target": "leo", "action": "act_laugh"}
+         ]},
+        {"shot_id": "sc001_sh04", "camera": {"preset": "cam_two_shot", "target": "mina", "with": "ari"},
+         "lines": [
+           {"line_id": "L0004", "speaker": "mina", "text": "Good morning! Is that everything?", "emotion": "exp_happy"},
+           {"line_id": "L0005", "speaker": "ari", "text": "Yes, just the water. Here you go."}
+         ],
+         "events": [
+           {"type": "prop_detach", "at": {"line": "L0004", "edge": "end"}, "target": "ari", "prop_id": "basket", "to": "checkout_01_belt"},
+           {"type": "prop_attach", "at": {"line": "L0005", "edge": "start"}, "target": "ari", "prop_id": "cash", "hand": "right"},
+           {"type": "prop_attach", "at": {"line": "L0005", "word": 5}, "target": "mina", "prop_id": "cash", "hand": "right"}
+         ]},
+        {"shot_id": "sc001_sh05", "camera": {"preset": "cam_close_up", "target": "mina"},
+         "lines": [{"line_id": "L0006", "speaker": "mina", "text": "Thank you! Have a nice day!", "emotion": "exp_happy"}],
+         "events": [
+           {"type": "action", "at": {"line": "L0006", "edge": "end"}, "target": "mina", "action": "act_wave"}
+         ]}
+      ]
+    },
+    {
+      "scene_id": "sc002",
+      "environment": "env_market_street_01",
+      "time_of_day": "morning",
+      "transition_in": {"id": "trn_fade_black", "duration": 0.6},
+      "placements": [
+        {"cast_id": "ari", "spot": "sidewalk_south", "pose": "act_idle"},
+        {"cast_id": "leo", "spot": "road_west", "pose": "act_idle"}
+      ],
+      "props": [
+        {"prop_id": "bike", "prop": "prp_bicycle_01", "spot": "sidewalk_south", "facing_deg": 90},
+        {"prop_id": "car", "prop": "prp_car_sedan_01", "spot": "road_west", "facing_deg": 90}
+      ],
+      "shots": [
+        {"shot_id": "sc002_sh01", "camera": {"preset": "cam_wide", "camera_point": "street_establishing"}, "min_duration": 5.0,
+         "lines": [{"line_id": "L0007", "speaker": "narrator", "text": "Ari rides home, and Leo drives to work."}],
+         "events": [
+           {"type": "sit", "at": {"shot_time": 0.2}, "target": "ari", "prop_id": "bike"},
+           {"type": "sit", "at": {"shot_time": 0.2}, "target": "leo", "prop_id": "car"},
+           {"type": "prop_move", "at": {"shot_time": 1.2}, "prop_id": "car", "to": "road_east", "speed": 0.5},
+           {"type": "prop_move", "at": {"shot_time": 1.4}, "prop_id": "bike", "to": "boba_door", "speed": 0.4}
+         ]},
+        {"shot_id": "sc002_sh02", "camera": {"preset": "cam_medium", "target": "ari"},
+         "lines": [{"line_id": "L0008", "speaker": "ari", "text": "Bye, Leo! Drive slowly!", "emotion": "exp_happy"}]},
+        {"shot_id": "sc002_sh03", "camera": {"preset": "cam_medium", "target": "leo"},
+         "lines": [{"line_id": "L0009", "speaker": "leo", "text": "Slowly? I am late again!", "emotion": "exp_nervous"}]}
+      ]
+    }
+  ]
+}

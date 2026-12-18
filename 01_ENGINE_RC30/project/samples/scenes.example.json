@@ -1,0 +1,114 @@
+{
+  "schema": "blockstory.scenes/1",
+  "project": { "title": "I said NO to the most popular girl", "language": "en", "aspect": "16:9", "resolution": "1080p", "fps": 30, "subtitles": "word" },
+  "narrator": { "voice": "voc_narrator_01", "display_name": "Narrator" },
+  "cast": [
+    { "cast_id": "ari", "character": "chr_ari", "display_name": "ARI", "role": "THE NEW KID", "voice": "voc_ari",
+      "appearance": { "shirt": "#f4f4f4", "accessories": ["tophat"] } },
+    { "cast_id": "mina", "character": "chr_mina", "display_name": "MINA", "role": "THE MOST POPULAR ONE", "voice": "voc_mina" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "sc001", "title": "First day", "environment": "env_classroom_01", "time_of_day": "morning",
+      "lighting": "lgt_day_soft", "weather": "wth_clear",
+      "ambient": { "id": "amb_classroom_01", "volume": 0.5 },
+      "bgm": { "id": "bgm_light_comedy_01", "volume": 0.35, "fade_in": 1.0 },
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "placements": [
+        { "cast_id": "ari", "spot": "door", "facing": { "spot": "front_center" }, "pose": "act_idle", "expression": "exp_neutral" },
+        { "cast_id": "mina", "spot": "desk_02", "facing": { "angle_deg": 0 }, "pose": "act_sit", "expression": "exp_neutral" }
+      ],
+      "props": [
+        { "prop_id": "ari_bag", "prop": "prp_backpack_01", "held_by": "ari", "hand": "right", "color": "#3d75c5" },
+        { "prop_id": "mina_book", "prop": "prp_book_01", "slot": "desk_02_top" }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc001_sh01",
+          "camera": { "preset": "cam_wide", "camera_point": "establishing_back", "move": "push_in" },
+          "lines": [ { "line_id": "L0001", "speaker": "narrator", "text": "On my first day, the whole class turned to look at me." } ],
+          "events": [
+            { "type": "overlay", "at": { "shot_time": 0.4 }, "overlay": "ovl_location_tag", "text": "CLASSROOM 6B", "subtext": "MONDAY 8:02 AM", "duration": 2.5 },
+            { "type": "sfx", "at": { "shot_time": 0.2 }, "sound": "sfx_door_open_01", "volume": 0.8 },
+            { "type": "move", "at": { "line": "L0001", "edge": "start", "offset": 0.3 }, "target": "ari", "to": "front_center", "path": "door_to_front", "gait": "act_walk" }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh02",
+          "camera": { "preset": "cam_medium", "target": "ari", "move": "static" },
+          "lines": [ { "line_id": "L0002", "speaker": "ari", "text": "Uh... hi everyone.", "emotion": "exp_scared" } ],
+          "events": [
+            { "type": "overlay", "at": { "shot_time": 0.2 }, "overlay": "ovl_name_tag", "text": "ARI", "subtext": "THE NEW KID", "duration": 2.0 },
+            { "type": "action", "at": { "line": "L0002", "word": 2 }, "target": "ari", "action": "act_wave" }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh03",
+          "camera": { "preset": "cam_over_shoulder", "target": "mina", "with": "ari", "side": 1 },
+          "transition_in": { "id": "trn_whip", "duration": 0.25 },
+          "lines": [
+            { "line_id": "L0003", "speaker": "mina", "text": "Nice hat. Sit with me at lunch.", "emotion": "exp_happy" },
+            { "line_id": "L0004", "speaker": "narrator", "text": "Everyone gasped. Nobody ever said no to Mina." }
+          ],
+          "events": [
+            { "type": "look_at", "at": { "shot_time": 0 }, "target": "mina", "look": { "cast_id": "ari" } },
+            { "type": "action", "at": { "line": "L0003", "edge": "start" }, "target": "mina", "action": "act_point" },
+            { "type": "overlay", "at": { "line": "L0004", "edge": "start" }, "overlay": "ovl_mission_panel", "text": "REJECT THE MOST POPULAR ONE", "subtext": "REWARD: ???", "duration": 2.8 },
+            { "type": "bgm_change", "at": { "line": "L0004", "edge": "start" }, "bgm": { "id": "bgm_tension_01", "volume": 0.35, "fade_in": 0.5 } }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh04",
+          "camera": { "preset": "cam_close_up", "target": "ari", "move": "push_in" },
+          "lines": [ { "line_id": "L0005", "speaker": "ari", "text": "No thanks.", "emotion": "exp_neutral", "delivery": { "pause_before": 0.6 } } ],
+          "hold_after": 0.8,
+          "events": [
+            { "type": "action", "at": { "line": "L0005", "edge": "end" }, "target": "ari", "action": "act_shrug" }
+          ]
+        },
+        {
+          "shot_id": "sc001_sh05",
+          "camera": { "preset": "cam_close_up", "target": "mina", "move": "handheld" },
+          "min_duration": 1.6,
+          "events": [
+            { "type": "expression", "at": { "shot_time": 0 }, "target": "mina", "expression": "exp_surprised" },
+            { "type": "camera_shake", "at": { "shot_time": 0.1 }, "intensity": 0.4, "duration": 0.5 },
+            { "type": "sfx", "at": { "shot_time": 0.05 }, "sound": "sfx_book_drop_01" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "sc002", "title": "After school", "environment": "env_street_01", "time_of_day": "evening",
+      "lighting": "lgt_evening_warm",
+      "ambient": { "id": "amb_street_day_01", "volume": 0.45 },
+      "bgm": { "id": "bgm_light_comedy_01", "volume": 0.3 },
+      "transition_in": { "id": "trn_fade_black", "duration": 0.6 },
+      "continuity": "reset",
+      "placements": [
+        { "cast_id": "ari", "spot": "sidewalk_a", "facing": { "angle_deg": 90 }, "pose": "act_idle" },
+        { "cast_id": "mina", "spot": "bus_stop_bench", "facing": { "cast_id": "ari" }, "pose": "act_sit", "expression": "exp_confused" }
+      ],
+      "shots": [
+        {
+          "shot_id": "sc002_sh01",
+          "camera": { "preset": "cam_wide", "camera_point": "street_establishing" },
+          "lines": [ { "line_id": "L0006", "speaker": "narrator", "text": "But after school, she was waiting for me." } ],
+          "events": [ { "type": "overlay", "at": { "shot_time": 0.3 }, "overlay": "ovl_location_tag", "text": "MAPLE STREET", "subtext": "4:18 PM", "duration": 2.5 } ]
+        },
+        {
+          "shot_id": "sc002_sh02",
+          "camera": { "preset": "cam_two_shot", "target": "mina", "with": "ari" },
+          "lines": [
+            { "line_id": "L0007", "speaker": "mina", "text": "Why did you say no?", "emotion": "exp_confused" },
+            { "line_id": "L0008", "speaker": "ari", "text": "Because a system told me to.", "emotion": "exp_happy" }
+          ],
+          "events": [
+            { "type": "action", "at": { "line": "L0007", "edge": "start" }, "target": "mina", "action": "act_stand_up" },
+            { "type": "action", "at": { "line": "L0008", "edge": "end", "offset": 0.1 }, "target": "ari", "action": "act_jump" }
+          ]
+        }
+      ]
+    }
+  ]
+}
